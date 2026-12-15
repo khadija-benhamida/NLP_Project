@@ -1,0 +1,5 @@
+{
+ "seed": 42,
+ "n_test": null,
+ "decision": "all 500 test dialogues (3 references each); no subset, so no id list needed"
+}

@@ -1,0 +1,6 @@
+# Global settings. Never change these after the final test run.
+seed: 42
+dataset: knkarthick/dialogsum
+
+eval:
+  n_test: null   # null = all 500 test dialogues (decision recorded in outputs/test_subset_decision.json)
