@@ -1,0 +1,412 @@
+{
+ "per_split": [
+  {
+   "split": "train",
+   "n_dialogues": 12460,
+   "n_reference_rows": 12460,
+   "words_per_dialogue": {
+    "mean": 121.49,
+    "median": 107.0,
+    "p90": 206.0,
+    "min": 31.0,
+    "max": 952.0
+   },
+   "turns_per_dialogue": {
+    "mean": 9.49,
+    "median": 9.0,
+    "p90": 14.0,
+    "min": 2.0,
+    "max": 61.0
+   },
+   "words_per_reference": {
+    "mean": 20.65,
+    "median": 19.0,
+    "p90": 34.0,
+    "min": 3.0,
+    "max": 139.0
+   },
+   "sentences_per_reference_mean": 1.91,
+   "compression_ratio_ref_over_dialogue": 0.17,
+   "share_backchannel_turns": 0.054,
+   "share_dialogues_with_more_than_2_speakers": 0.01,
+   "share_refs_starting_with_a_tag": 0.717,
+   "share_refs_not_starting_with_a_tag (names or other)": 0.283,
+   "novel_unigram_rate_in_refs": 0.315,
+   "novel_bigram_rate_in_refs": 0.702,
+   "top_word_after_leading_tag": [
+    [
+     "tells",
+     1506
+    ],
+    [
+     "and",
+     1155
+    ],
+    [
+     "wants",
+     725
+    ],
+    [
+     "asks",
+     674
+    ],
+    [
+     "is",
+     563
+    ],
+    [
+     "helps",
+     347
+    ],
+    [
+     "thinks",
+     284
+    ],
+    [
+     "invites",
+     219
+    ],
+    [
+     "has",
+     179
+    ],
+    [
+     "suggests",
+     130
+    ],
+    [
+     "will",
+     109
+    ],
+    [
+     "calls",
+     102
+    ]
+   ],
+   "n_distinct_topics": 7434,
+   "top_topics": [
+    [
+     "shopping",
+     174
+    ],
+    [
+     "job interview",
+     161
+    ],
+    [
+     "daily casual talk",
+     125
+    ],
+    [
+     "phone call",
+     89
+    ],
+    [
+     "order food",
+     79
+    ],
+    [
+     "interview",
+     77
+    ],
+    [
+     "social meeting",
+     56
+    ],
+    [
+     "business talk",
+     48
+    ],
+    [
+     "see a doctor",
+     46
+    ],
+    [
+     "weather",
+     42
+    ]
+   ]
+  },
+  {
+   "split": "validation",
+   "n_dialogues": 500,
+   "n_reference_rows": 500,
+   "words_per_dialogue": {
+    "mean": 119.96,
+    "median": 106.5,
+    "p90": 202.1,
+    "min": 35.0,
+    "max": 459.0
+   },
+   "turns_per_dialogue": {
+    "mean": 9.38,
+    "median": 9.0,
+    "p90": 15.0,
+    "min": 2.0,
+    "max": 29.0
+   },
+   "words_per_reference": {
+    "mean": 18.69,
+    "median": 17.0,
+    "p90": 31.0,
+    "min": 4.0,
+    "max": 59.0
+   },
+   "sentences_per_reference_mean": 1.77,
+   "compression_ratio_ref_over_dialogue": 0.156,
+   "share_backchannel_turns": 0.051,
+   "share_dialogues_with_more_than_2_speakers": 0.01,
+   "share_refs_starting_with_a_tag": 0.754,
+   "share_refs_not_starting_with_a_tag (names or other)": 0.246,
+   "novel_unigram_rate_in_refs": 0.329,
+   "novel_bigram_rate_in_refs": 0.723,
+   "top_word_after_leading_tag": [
+    [
+     "and",
+     60
+    ],
+    [
+     "tells",
+     49
+    ],
+    [
+     "asks",
+     40
+    ],
+    [
+     "wants",
+     29
+    ],
+    [
+     "helps",
+     22
+    ],
+    [
+     "is",
+     18
+    ],
+    [
+     "invites",
+     8
+    ],
+    [
+     "thinks",
+     8
+    ],
+    [
+     "buys",
+     7
+    ],
+    [
+     "interviews",
+     6
+    ],
+    [
+     "has",
+     5
+    ],
+    [
+     "suggests",
+     5
+    ]
+   ],
+   "n_distinct_topics": 455,
+   "top_topics": [
+    [
+     "job interview",
+     11
+    ],
+    [
+     "go shopping",
+     6
+    ],
+    [
+     "see a doctor",
+     4
+    ],
+    [
+     "book a room",
+     4
+    ],
+    [
+     "shopping",
+     4
+    ],
+    [
+     "order food",
+     3
+    ],
+    [
+     "ask for directions",
+     3
+    ],
+    [
+     "social casual talk",
+     3
+    ],
+    [
+     "holidays",
+     2
+    ],
+    [
+     "at the restaurant",
+     2
+    ]
+   ]
+  },
+  {
+   "split": "test",
+   "n_dialogues": 500,
+   "n_reference_rows": 1500,
+   "words_per_dialogue": {
+    "mean": 124.76,
+    "median": 110.0,
+    "p90": 212.1,
+    "min": 33.0,
+    "max": 726.0
+   },
+   "turns_per_dialogue": {
+    "mean": 9.71,
+    "median": 9.0,
+    "p90": 14.1,
+    "min": 2.0,
+    "max": 65.0
+   },
+   "words_per_reference": {
+    "mean": 17.03,
+    "median": 15.0,
+    "p90": 28.0,
+    "min": 3.0,
+    "max": 84.0
+   },
+   "sentences_per_reference_mean": 1.61,
+   "compression_ratio_ref_over_dialogue": 0.137,
+   "share_backchannel_turns": 0.061,
+   "share_dialogues_with_more_than_2_speakers": 0.008,
+   "share_refs_starting_with_a_tag": 0.711,
+   "share_refs_not_starting_with_a_tag (names or other)": 0.289,
+   "novel_unigram_rate_in_refs": 0.353,
+   "novel_bigram_rate_in_refs": 0.766,
+   "top_word_after_leading_tag": [
+    [
+     "and",
+     190
+    ],
+    [
+     "is",
+     139
+    ],
+    [
+     "wants",
+     90
+    ],
+    [
+     "asks",
+     79
+    ],
+    [
+     "tells",
+     59
+    ],
+    [
+     "helps",
+     29
+    ],
+    [
+     "has",
+     27
+    ],
+    [
+     "introduces",
+     24
+    ],
+    [
+     "orders",
+     21
+    ],
+    [
+     "will",
+     20
+    ],
+    [
+     "thinks",
+     15
+    ],
+    [
+     "gives",
+     14
+    ]
+   ],
+   "n_distinct_topics": 1154,
+   "top_topics": [
+    [
+     "shopping",
+     19
+    ],
+    [
+     "job interview",
+     15
+    ],
+    [
+     "borrow money",
+     9
+    ],
+    [
+     "order food",
+     9
+    ],
+    [
+     "restaurant service",
+     7
+    ],
+    [
+     "holiday plan",
+     6
+    ],
+    [
+     "ask for help",
+     6
+    ],
+    [
+     "birthday party",
+     5
+    ],
+    [
+     "phone call",
+     5
+    ],
+    [
+     "picnic",
+     5
+    ]
+   ]
+  }
+ ],
+ "test_extra": {
+  "human_ceiling_each_ref_vs_other_two": {
+   "rouge1": 59.61,
+   "rouge2": 34.11,
+   "rougeL": 51.84
+  },
+  "topic_agreement_between_the_3_annotators": {
+   "all_3_topics_identical": 0.04,
+   "2_distinct_topics": 0.26,
+   "3_distinct_topics": 0.7
+  },
+  "std_of_reference_length_within_a_dialogue": 2.72
+ },
+ "validation_extra": {
+  "extractive_oracle": {
+   "best_single_turn": {
+    "rouge1": 33.47,
+    "rouge2": 16.85,
+    "rougeL": 28.35
+   },
+   "best_two_turns": {
+    "rouge1": 38.43,
+    "rouge2": 18.21,
+    "rougeL": 31.11
+   }
+  }
+ }
+}

@@ -10,3 +10,18 @@
 - [x] Test rows grouped by dialogue (`test_0_1/2/3` -> `test_0`)
 - [ ] Read the 15 sample dialogues in `outputs/data_overview.md` by hand (tags, phrasing, odd spacing, names vs tags)
 - [x] Dataset licence checked on the card: cc-by-nc-sa-4.0 (cite it in the report)
+
+## 3. Data analysis
+- [x] `scripts/00_data_analysis.py` run; results in `outputs/data_stats.md`; section 1 of `report/report.md` filled
+- [ ] Read section 1.3 of the report together and check each claim against the samples
+- [ ] Section 1.5 (opinions in the conversations): fill after the 80 polarity labels
+
+## 4. Evaluation harness and baselines
+- [x] Multi-reference ROUGE, bootstrap CIs, prediction files (`id`, `prediction`), cost log, test guard, offline tests
+- [x] 4 baselines on validation (`outputs/results_validation.md`); section 2.1 and 4.1 of the report updated
+
+## 5. Written decisions
+- [x] `PROTOCOL.md` (splits, selection rule, noise rule, manual-evaluation rubric); `FAILURES.md` started
+- [ ] Both read `PROTOCOL.md` and agree; fix it before any model run
+
+## Next: the models (transformer first run on Colab: dry-run, then full fine-tuning; classical system in parallel)

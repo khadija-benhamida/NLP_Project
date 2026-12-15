@@ -1,0 +1,191 @@
+# Summarizing and Searching Conversations: Classical Methods vs. Pretrained Transformers
+
+ESILV, Natural Language Processing mini-project. Team: [Student A], [Student B]. Deadline: 31 January 2027.
+
+> HOW TO USE THIS FILE. This is the living report. Each time a step is finished, its section is filled with the real numbers and the matching box "Brief requires" is ticked. Lines starting with `>` are notes for us and are removed in the final version. Limit of the final PDF: 10 pages plus appendices, in English. Build the Word version with `python report/build_docx.py`.
+
+## Report map and progress
+
+| Section (brief 6.1) | Page budget | Status |
+|---|---|---|
+| 1. Data analysis | 1 | Drafted (Part A statistics done; opinions in the conversations still to do) |
+| 2. Systems: Part A (baselines, classical, transformer) and Part B (polarity, search, setting, synthesis) | 3 | Baselines written; the rest not started |
+| 3. Experimental setup | 1 | Protocol written (splits, selection rule, metric, extra evaluation); hardware and versions to add |
+| 4. Results (Part A table, extra evaluation, Part B scores, costs, examples) | 3 | Validation baselines done; test table at the end |
+| 5. Strengths and weaknesses | 1 | Not started |
+| 6. Conclusion and who did what | 1 | Not started |
+| Appendices: guidelines, licences, AI-use disclosure, ids and seeds, how to reproduce | no limit | Started |
+
+---
+
+## 1. Data analysis
+
+> Brief requires: [x] lengths  [x] style of the references  [ ] opinions found in the conversations (after the 80 polarity labels)  [x] what makes the tasks difficult.
+
+### 1.1 Dataset
+We use the public Hugging Face dataset `knkarthick/dialogsum` (Chen et al., 2021, Findings of ACL), licence on the dataset card: CC BY-NC-SA 4.0. Each dialogue is a short two-person conversation with speakers anonymised as `#Person1#` and `#Person2#`, a human summary and a free-text topic. The splits match the brief: train 12,460 dialogues (1 reference), validation 500 dialogues (1 reference), test 1,500 rows which are 500 dialogues with 3 different human references each (ids such as `test_0_1`, `test_0_2`, `test_0_3` are the same dialogue). We group the test rows by dialogue, so the evaluation unit is the dialogue and every score uses its 3 references.
+
+### 1.2 Statistics
+
+| Statistic | train | validation | test |
+|---|---|---|---|
+| Dialogues | 12460 | 500 | 500 |
+| Reference summaries (rows) | 12460 | 500 | 1500 |
+| Words per dialogue (mean / median / p90 / max) | 121.49 / 107.0 / 206.0 / 952.0 | 119.96 / 106.5 / 202.1 / 459.0 | 124.76 / 110.0 / 212.1 / 726.0 |
+| Turns per dialogue (mean / median) | 9.49 / 9.0 | 9.38 / 9.0 | 9.71 / 9.0 |
+| Words per summary (mean / median / min / max) | 20.65 / 19.0 / 3.0 / 139.0 | 18.69 / 17.0 / 4.0 / 59.0 | 17.03 / 15.0 / 3.0 / 84.0 |
+| Sentences per summary (mean) | 1.91 | 1.77 | 1.61 |
+| Compression ratio (summary / dialogue words) | 0.17 | 0.156 | 0.137 |
+| Share of back-channel turns | 0.054 | 0.051 | 0.061 |
+| Share of dialogues with more than 2 speakers | 0.01 | 0.01 | 0.008 |
+| Share of summaries starting with a tag | 0.717 | 0.754 | 0.711 |
+| Novel unigrams in summaries | 0.315 | 0.329 | 0.353 |
+| Novel bigrams in summaries | 0.702 | 0.723 | 0.766 |
+| Distinct topics | 7434 | 455 | 1154 |
+
+Source: `scripts/00_data_analysis.py` (descriptive statistics only, nothing was tuned on them). "Back-channel" turns are very short turns such as "Yes." or "Thank you.". "Novel" means a summary word (or word pair) that does not occur in the dialogue.
+
+### 1.3 Observations
+- **Short inputs, very short outputs.** A dialogue has about 120 words and 9 to 10 turns (90% are under about 210 words, with a long tail up to 952 words). A summary has 17 to 21 words and under two sentences, so the compression ratio is only 14 to 17%.
+- **Test summaries are shorter than train summaries** (17.0 against 20.7 words on average; validation is in between with 18.7). We only observe this difference and do not know its cause. It means the length setting chosen on validation may be slightly too long for the test set.
+- **Style of the references.** 71 to 75% of summaries start with a speaker tag; the others mostly start with a name taken from the dialogue (for example "Nathan", "Sarah" in the samples we read). The most frequent word after the leading tag is "tells", then "and" (as in "#Person1# and #Person2# ..."), "wants", "asks", "is", "helps". Summaries are third person, in the present tense, and tag-based.
+- **Summaries are abstractive.** In the test set 35% of summary words and 77% of summary word pairs do not appear in the dialogue. An extractive oracle that picks the best single turn with the reference reaches only ROUGE-1/2/L = 33.5 / 16.9 / 28.4 on validation (38.4 / 18.2 / 31.1 with the best pair of turns; computed against a single reference, so not directly comparable with test scores). Any method that only copies turns is limited by this ceiling.
+- **Humans do not fully agree.** Scoring each test reference against the other two gives ROUGE-1/2/L = 59.6 / 34.1 / 51.8. Even humans share only about 60% of their unigrams, so no system should be expected to approach 100. Caveat: systems are scored against all 3 references, a human reference against only 2, so these numbers are indicative.
+- **Back-channel turns are rare** (5 to 6% of turns) but they are noise for sentence-ranking methods. Almost all dialogues have exactly two speakers (99%).
+- **Topics are noisy.** There are 7,434 distinct topics in train and 1,154 in the 500 test dialogues. In the test set the 3 annotators give the same topic for only 4% of dialogues, and 3 different topics for 70%. The `topic` field is therefore a weak signal and cannot be used as ground truth in Part B.
+- **Text noise.** In the sample we read, some dialogues contain tokenisation artefacts ("I ' m", "pro - duction") and some references contain typos. This affects tokenisation and word-based matching.
+
+### 1.4 What makes the tasks difficult
+- **Part A.** References are abstractive and third person while the dialogue is first and second person, so copying turns scores low and needs a pronoun rewrite. The meaning is spread over several turns, and the human references differ from each other, so ROUGE is a noisy measure and cannot detect invented facts.
+- **Part B.** There is no label for opinion polarity or relevance, so we must define polarity and annotate ourselves. Everyday dialogues are mostly transactional, so many probably express no opinion (to be checked in section 1.5 after annotation). The free topic field cannot be trusted. Synthesis must give exact counts and stay faithful to the retrieved conversations.
+
+### 1.5 Opinions found in the conversations
+> TO DO after annotating the 80 dialogues: distribution of positive / negative / neutral / mixed, examples of each, hard cases (politeness, irony, stance change), and the annotator agreement (Cohen's kappa).
+
+### 1.6 Design decisions that follow from the data
+- Target 1 to 2 sentences and about 15 to 25 words per summary, with the exact cap chosen on validation.
+- Convert first and second person to the speaker tags (rule-based rewrite for the classical system).
+- Drop back-channel turns before ranking turns.
+- Input limit of 512 tokens covers well over 90% of dialogues for the transformer.
+- Do not use the `topic` field as ground truth for Part B.
+
+---
+
+## 2. Systems
+
+> Brief requires: each system described component by component (preprocessing, representation, selection or generation, post-processing), detailed enough to reproduce, with the reason for each choice.
+
+### 2.1 Part A: baselines
+The brief requires at least one trivial baseline; it shows what the real systems add. We use four, all with parameters taken from the train split only, and no model:
+- **Lead-1 and Lead-2:** the first one or two turns, written as `#Person1#: text`. They test the idea that the beginning of a dialogue states its purpose.
+- **First N words:** the first N = 23 words of the dialogue (N is the mean train summary length, tags counted as words). It controls for length: it has the length of a real summary but no structure.
+- **Constant summary:** one fixed sentence returned for every dialogue, namely the train summary with the best average unigram F1 against 500 other train summaries ("#Person2# tells #Person1# about the details of the job #Person1# is interested in and tells #Person1# how to apply for it."). It measures how much ROUGE comes from style and tag vocabulary alone, without reading the dialogue.
+
+### 2.2 Part A: System 1, classical
+> TO DO: back-channel filter, supervised turn selector (features, labels from train overlap), MMR, third-person rewrite, ablations (sumy methods, with/without rewrite, with/without filter). Say why each choice.
+
+### 2.3 Part A: System 2, pretrained transformer
+> TO DO: model and source and licence, input format, fine-tuning settings, decoding, data-efficiency curve, inference-only small LLM and its prompt.
+
+### 2.4 Part B: polarity, search, setting, synthesis
+> TO DO: polarity definition (whose opinion, about what, how mixed is labelled), classical vs transformer polarity, lexical vs semantic search, third criterion (setting), how criteria are combined (filter or boost), synthesis with exact counts and cited ids.
+
+---
+
+## 3. Experimental setup
+
+> Brief requires: data used for tuning and for testing, settings, hardware, annotation guidelines.
+
+- **Seed:** 42 for every random choice. **Test set:** all 500 test dialogues (3 references each), no subset, the same for all systems.
+- **No tuning on test.** All choices (methods, prompts, thresholds, hyperparameters) are made on train and validation. The test split is run once, at the end, with a `--final` flag that the scripts require.
+- **Part B development** uses train only; the search collection is validation plus test (1,000 dialogues).
+- **Use of each split.** Train: learning, baseline parameters. Validation: choosing methods, prompts, thresholds, hyperparameters and decoding settings. Test: one final evaluation.
+- **Model selection.** The best setting is the one with the highest mean of ROUGE-1, ROUGE-2 and ROUGE-L on validation. Validation has one reference and test has three, so only the ranking of settings is used, not the absolute scores. Because ROUGE F1 rewards matching the reference length, every table shows the average summary length. If two settings differ by less than their 95% bootstrap confidence interval, we keep the simpler or cheaper one.
+- **Metric.** ROUGE-1, ROUGE-2 and ROUGE-L (`rouge_score`, stemming on, F1 x 100). With several references the best-matching reference is kept for each dialogue, then scores are averaged over dialogues. 95% confidence intervals come from a bootstrap over dialogues (1,000 resamples, seed 42).
+- **Complementary evaluation.** (a) Blind manual scoring of 30 random test dialogues by both of us on correctness, coverage and fluency (1 to 5), with the summaries of all systems and a hidden human reference shuffled together; agreement is the quadratic-weighted Cohen's kappa. (b) A faithfulness proxy: the share of names and numbers in a summary that appear in the dialogue (it misses paraphrases and is vacuous when a summary contains no name or number).
+- **Cost.** Hardware, time and parameters of every run are logged in `outputs/costs.csv`.
+> TO DO: hardware for each run, library versions, annotation guidelines (appendix A). The full protocol is in `PROTOCOL.md`.
+
+---
+
+## 4. Results
+
+> Brief requires: Part A one table systems x metrics + the extra evaluation; Part B annotator agreement, polarity scores, precision of each search method, verification of the syntheses; costs; at least one success and one failure per system.
+
+### 4.1 Part A: main table (test, 500 dialogues, 3 references)
+> TO DO (at the very end, once): rows = baselines, classical, transformer (+ extras), human ceiling; columns = ROUGE-1, ROUGE-2, ROUGE-L, average length, faithfulness. Produced by `python scripts/06_evaluate_all.py --split test --final --ci`.
+
+**Development results on validation (500 dialogues, 1 reference; mean with 95% bootstrap CI).** These numbers are not test results and are used only to understand the metric and to set the bar for the real systems.
+
+| System | ROUGE-1 | ROUGE-2 | ROUGE-L | Avg. words |
+|---|---|---|---|---|
+| Lead-1 | 22.39 [21.25, 23.54] | 6.06 [5.26, 6.91] | 19.72 [18.72, 20.79] | 11.8 |
+| Lead-2 | 28.15 [27.24, 29.17] | 7.52 [6.77, 8.29] | 21.88 [21.06, 22.78] | 25.9 |
+| First 23 words | 28.46 [27.59, 29.49] | 7.66 [6.93, 8.41] | 22.56 [21.80, 23.40] | 23.0 |
+| Constant summary | 26.22 [25.49, 26.95] | 2.20 [1.82, 2.57] | 18.64 [18.06, 19.22] | 21.0 |
+| (Reference 1, for length) | | | | 20.9 |
+
+What this shows:
+- **Length drives ROUGE.** Lead-1 is clearly worse only because it is short (11.8 words against about 21 for a reference); Lead-2 and first-23-words have a reference-like length and score alike (their intervals overlap).
+- **ROUGE-1 mostly rewards shared vocabulary.** The constant sentence, which never reads the dialogue, reaches ROUGE-1 = 26.2, 93% of Lead-2's 28.2. Tags and function words alone explain most of it. ROUGE-2 separates much better (2.2 for the constant against 7.5 for Lead-2), so we will read ROUGE-2 and the manual evaluation more closely than ROUGE-1 when comparing real systems.
+- **The bar to beat** is therefore about ROUGE-1 28.5, ROUGE-2 7.7 and ROUGE-L 22.6 (first 23 words). For reference, the extractive oracle of section 1.3 reaches ROUGE-1 33.5 with the best single turn.
+- **Faithfulness** of the baselines is 1.0 because they copy dialogue text or contain no names or numbers, so the proxy says nothing about them. It will matter for generated summaries.
+
+### 4.2 Part A: complementary evaluation
+> TO DO: blind manual scoring of 20-30 test dialogues by both of us (correctness, coverage, fluency), agreement; faithfulness check (names and numbers found in the dialogue).
+
+### 4.3 Part A: ablations and data-efficiency curve
+> TO DO.
+
+### 4.4 Part B: polarity
+> TO DO: Cohen's kappa on 30 double-labelled dialogues, how disagreements were resolved, accuracy, macro-F1 and confusion matrix of each method on 80 labelled dialogues.
+
+### 4.5 Part B: search
+> TO DO: at least 6 requests (written before looking at results); P@5 and P@10 per request and method.
+
+### 4.6 Part B: synthesis check
+> TO DO: for each request, whether every statement is supported and whether the counts are correct; errors found.
+
+### 4.7 Costs
+> TO DO: for each system, hardware, training time, inference time, model size or trainable parameters.
+
+### 4.8 Examples
+> TO DO: at least one success and one failure per system, with the dialogue id and an explanation.
+
+---
+
+## 5. Strengths and weaknesses
+> TO DO: per method, illustrated with our own results and examples.
+
+## 6. Conclusion
+> TO DO: classical vs transformer across both parts (quality, cost, faithfulness, effort).
+
+## 7. Who did what
+> TO DO: one short paragraph per student.
+
+---
+
+## Appendices
+
+### A. Annotation guidelines
+> TO DO: copy from the guidelines file once final.
+
+### B. Models, datasets and licences
+- Dataset: DialogSum, `knkarthick/dialogsum`, CC BY-NC-SA 4.0 (dataset card). Chen, Y., Liu, Y., Chen, L., Zhang, Y. (2021). DialogSum: A Real-Life Scenario Dialogue Summarization Dataset. Findings of ACL.
+> TO DO: every model (source, licence), library and tutorial used.
+
+### C. Use of an AI assistant (required by the brief)
+> TO DO: describe how an AI assistant was used for code or text, and how we checked it.
+
+### D. Seeds and ids
+- Seed 42. Test set = all 500 dialogues (`outputs/test_subset_decision.json`).
+
+### E. How to reproduce
+```
+python -m venv .venv && .venv\Scripts\Activate.ps1 && pip install -r requirements.txt
+python tests/test_smoke.py
+python scripts/00a_explore_data.py
+python scripts/00_data_analysis.py
+python scripts/01_run_baselines.py            # baselines on validation
+python scripts/06_evaluate_all.py --split validation --ci
+```

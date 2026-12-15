@@ -1,6 +1,6 @@
 # Summarizing and searching conversations (ESILV NLP mini-project)
 
-Current scope: **steps 1 and 2 of Part A only** (setup, then load and understand the data).
+Current scope: **steps 1 to 3 of Part A** (setup, load the data, data analysis) plus the living report in `report/`.
 Data: `knkarthick/dialogsum` (Hugging Face, public, licence on the dataset card: cc-by-nc-sa-4.0).
 Brief: `docs/enonce-mini-projet.pdf`. Later steps (baselines, classical system, transformer, Part B) are not in this
 folder yet; earlier drafts of them are kept outside the project in `dialogsum-project_archive_later_steps`.
@@ -23,7 +23,31 @@ Downloads DialogSum, checks the split sizes (train 12,460 / validation 500 / tes
 references), groups the test rows by dialogue (`test_0_1/2/3` -> `test_0`), prints the licence from the dataset
 card, and writes `outputs/data_overview.md` (10 train dialogues and 5 test dialogues to read by hand).
 
+## Step 3: data analysis
+```powershell
+python scripts/00_data_analysis.py
+```
+Writes `outputs/data_stats.json` and `outputs/data_stats.md`: lengths, compression, back-channel share, reference
+style, abstractiveness, topic noise, human ceiling (test) and extractive oracle (validation). Descriptive only.
+
+## Steps 4 and 5: evaluation harness, baselines, protocol
+```powershell
+python scripts/01_run_baselines.py                       # lead-1, lead-2, first-N-words, constant summary (validation)
+python scripts/06_evaluate_all.py --split validation --ci   # table with 95% bootstrap CIs -> outputs/results_validation.md
+```
+- Harness: `src/dsproj/metrics.py` (multi-reference ROUGE, bootstrap CIs, paired bootstrap, faithfulness proxy),
+  `costs.py` (hardware/time/parameters -> `outputs/costs.csv`), `manual_eval.py` (blind scoring + kappa).
+- Test split: every script refuses it without `--final`. Run it once, at the end: `06_evaluate_all.py --split test --final --ci`.
+- Decisions fixed before the models: `PROTOCOL.md`. Bad outputs go in `FAILURES.md` from day one.
+- Manual evaluation (at the end): `07_make_manual_eval.py` then `08_score_manual_eval.py`.
+
+## The report (`report/`)
+`report/report.md` is the living report, structured like the brief's section 6.1 with a "Brief requires" checklist and
+`TO DO` notes per section. Fill it as each step finishes. Build Word: `python report/build_docx.py`
+(add `--no-notes` for the final version).
+
 ## Layout
-- `src/dsproj/`: `utils.py` (config, seed, paths), `data.py` (parse turns, group the 3 test references)
-- `scripts/`: `00a_explore_data.py` | `tests/`: offline smoke test | `outputs/`: data overview, test-set decision
+- `src/dsproj/`: `utils.py`, `data.py` (turns, grouping), `metrics.py` (ROUGE, human ceiling), `classical.py`, `rewrite.py` (used by the analysis; the full classical system comes later)
+- `scripts/`: `00a_explore_data.py`, `00_data_analysis.py` | `tests/`: offline smoke test | `outputs/`: overview, stats, test-set decision
+- `report/`: living report (md + docx builder)
 - `docs/`: brief and project summary

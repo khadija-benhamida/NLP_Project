@@ -1,5 +1,8 @@
-# Steps 1-2 only (setup, data loading and exploration). More libraries are added in later steps.
+﻿# Steps 1-3 (setup, data exploration, data analysis). More libraries are added in later steps.
 datasets
 pandas
 numpy
 pyyaml
+scikit-learn
+rouge-score
+python-docx

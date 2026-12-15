@@ -1,0 +1,5 @@
+system,phase,seconds,hardware,params,notes
+baseline_lead1,inference_validation,0.0,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",0,n=500
+baseline_lead2,inference_validation,0.0,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",0,n=500
+baseline_first23words,inference_validation,0.0,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",0,n=500
+baseline_constant,inference_validation,0.0,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",0,n=500
