@@ -29,8 +29,8 @@
 - [x] Scripts restored and updated for transformers 5.27 (`warmup_ratio` removed -> `warmup_steps`; `dtype`)
 - [x] CPU: flan-t5-small fine-tuned on 32 examples, predictions on 10, scored; guards refuse the test split
 - [x] CPU: decoder-only prompting script tested (SmolLM2-135M-Instruct, 1-shot, 4 dialogues)
-- [ ] Colab T4: run `notebooks/T0_gpu_dryrun.ipynb`; note samples/s and the full-run time estimate
-- [ ] Copy `outputs/runs/dryrun_gpu*.json` back into the repo
+- [x] Colab T4 (fp32): 7.69 training examples/s on 1,000 examples -> full run (12,460 x 3 epochs) about 81 min; inference 0.53 s/dialogue (`outputs/runs/T0_gpu_measured.json`)
+- [x] `--ckpt_root` (checkpoints on Drive) and `--resume` added and tested on CPU
 ### Next
 - [ ] T1 zero-shot flan-t5-base on all validation | T2 full fine-tuning | T3 decoding grid on validation
 - [ ] T4 data curve (500, 2,000) | T5 small vs base | T6 decoder-only prompting | T7 final test | T8 analysis

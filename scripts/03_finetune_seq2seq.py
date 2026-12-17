@@ -14,6 +14,7 @@ import _path  # noqa: F401
 import argparse
 import json
 import random
+from pathlib import Path
 
 from dsproj.costs import hardware, timed
 from dsproj.data import load_items
@@ -30,6 +31,10 @@ ap.add_argument("--grad_accum", type=int, default=1, help="raise it if the GPU r
 ap.add_argument("--precision", choices=["auto", "fp32", "fp16", "bf16"], default="auto")
 ap.add_argument("--lora", action="store_true", help="LoRA instead of full fine-tuning (needs peft); merged at the end")
 ap.add_argument("--out", required=True)
+ap.add_argument("--ckpt_root", default=None,
+                help="where checkpoints are written (default: ./checkpoints). On Colab use a Drive folder so a "
+                     "disconnect does not lose them, e.g. /content/drive/MyDrive/nlp_project/checkpoints")
+ap.add_argument("--resume", action="store_true", help="continue from the last checkpoint in <ckpt_root>/<out> if any")
 a = ap.parse_args()
 
 import torch
@@ -52,7 +57,14 @@ cfg = load_config()
 seed = set_seed()
 tcfg = cfg["transformer"]
 precision = pick_precision(a.precision, a.model)
-ckpt_dir = ROOT / "checkpoints" / a.out
+ckpt_dir = (Path(a.ckpt_root) if a.ckpt_root else ROOT / "checkpoints") / a.out
+resume_from = None
+if a.resume:
+    if ckpt_dir.exists() and any(ckpt_dir.glob("checkpoint-*")):
+        resume_from = True
+        print(f"resuming from the last checkpoint in {ckpt_dir}")
+    else:
+        print(f"--resume given but no checkpoint in {ckpt_dir}: starting from scratch")
 
 tok = AutoTokenizer.from_pretrained(a.model)
 model = AutoModelForSeq2SeqLM.from_pretrained(a.model)
@@ -104,8 +116,9 @@ trainer = Seq2SeqTrainer(model=model, args=args, train_dataset=dtrain, eval_data
                          callbacks=[EarlyStoppingCallback(early_stopping_patience=1)])
 params = f"{n_total / 1e6:.0f}M total / {n_trainable / 1e6:.2f}M trainable"
 with timed(a.out, "train", params=params,
-           notes=f"{a.model} n_train={len(dtrain)} epochs={a.epochs} lr={a.lr} bs={a.bs}x{a.grad_accum} {precision} lora={a.lora}"):
-    result = trainer.train()
+           notes=f"{a.model} n_train={len(dtrain)} epochs={a.epochs} lr={a.lr} bs={a.bs}x{a.grad_accum} {precision} "
+                 f"lora={a.lora} resumed={bool(resume_from)}"):
+    result = trainer.train(resume_from_checkpoint=resume_from)
 
 final_model = trainer.model.merge_and_unload() if a.lora else trainer.model
 final_model.save_pretrained(str(ckpt_dir))
