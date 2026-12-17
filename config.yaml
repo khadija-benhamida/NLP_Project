@@ -4,3 +4,8 @@ dataset: knkarthick/dialogsum
 
 eval:
   n_test: null   # null = all 500 test dialogues (decision recorded in outputs/test_subset_decision.json)
+
+transformer:
+  prefix: "Summarize the following dialogue: "   # same prefix for zero-shot and fine-tuning
+  max_source_len: 512    # tokens; covers well over 90% of dialogues (p90 is about 210 words)
+  max_target_len: 64     # tokens; train summaries average about 21 words

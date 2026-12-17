@@ -19,6 +19,8 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--split", default="validation", choices=["validation", "test"])
 ap.add_argument("--final", action="store_true")
 ap.add_argument("--ci", action="store_true", help="add 95%% bootstrap confidence intervals")
+ap.add_argument("--systems", nargs="*", default=None, help="only these systems (default: every prediction file)")
+ap.add_argument("--skip", default="dryrun", help="skip systems whose name starts with this (default: dryrun)")
 a = ap.parse_args()
 require_final(a.split, a.final)
 
@@ -28,6 +30,9 @@ dlg = {it["id"]: it["dialogue"] for it in items}
 n_refs = sorted({len(r) for r in refs.values()})
 rows = []
 for path in sorted((out_dir() / "predictions").glob(f"*__{a.split}.json")):
+    name = path.name.split("__")[0]
+    if (a.systems and name not in a.systems) or (not a.systems and a.skip and name.startswith(a.skip)):
+        continue
     preds = load_predictions(path)
     if set(preds) != set(refs):
         print(f"WARNING {path.name}: {len(preds)} predictions for {len(refs)} dialogues; scoring the common ids only")
@@ -46,12 +51,13 @@ if a.split == "test":
     rows.append({"system": "(human ceiling: each ref vs the other two)", "n": len(refs), **human_ceiling(refs)})
 
 cols = ["system", *METRICS, "faithfulness", "avg_words", "n"]
-with open(out_dir() / f"results_{a.split}.csv", "w", newline="", encoding="utf-8") as f:
+stem = f"results_{a.split}" if not a.systems else f"results_{a.split}_selection"  # a selection never overwrites the full table
+with open(out_dir() / f"{stem}.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=cols)
     w.writeheader()
     w.writerows(rows)
 md = [f"Split: {a.split} ({len(refs)} dialogues, {n_refs} reference(s) each; F1 x 100)", "",
       "| " + " | ".join(cols) + " |", "|" + "---|" * len(cols)]
 md += ["| " + " | ".join(str(r.get(c, "")) for c in cols) + " |" for r in rows]
-(out_dir() / f"results_{a.split}.md").write_text("\n".join(md), encoding="utf-8")
+(out_dir() / f"{stem}.md").write_text("\n".join(md), encoding="utf-8")
 print("\n".join(md))

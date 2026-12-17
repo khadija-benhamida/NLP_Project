@@ -1,0 +1,1 @@
+You summarize short dialogues between two people. Write a summary of one to three sentences in the third person, in the style of the examples. Refer to the speakers with their tags exactly as written (#Person1#, #Person2#). Only use facts stated in the dialogue: do not add names, numbers or details that are not there. Output only the summary.

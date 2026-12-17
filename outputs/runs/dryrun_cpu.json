@@ -1,0 +1,27 @@
+{
+ "out": "dryrun_cpu",
+ "model": "google/flan-t5-small",
+ "lora": false,
+ "precision": "fp32",
+ "hardware": "CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",
+ "params_total_M": 77.0,
+ "params_trainable_M": 76.96,
+ "n_train": 32,
+ "n_val": 50,
+ "epochs": 1.0,
+ "lr": 0.0003,
+ "batch": 8,
+ "truncated_train_inputs": 0,
+ "train_runtime_s": 68.9,
+ "train_samples_per_second": 0.47,
+ "final_train_loss": 2.1332,
+ "eval_loss_per_epoch": [
+  [
+   1.0,
+   1.5386
+  ]
+ ],
+ "best_eval_loss": 1.5385677814483643,
+ "best_checkpoint": "C:\\Users\\khadi\\OneDrive\\Desktop\\NLP project\\dialogsum-project\\checkpoints\\dryrun_cpu\\checkpoint-4",
+ "estimated_minutes_for_full_train_3_epochs": 1339.8
+}

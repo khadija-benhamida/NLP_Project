@@ -3,3 +3,7 @@ baseline_lead1,inference_validation,0.0,"CPU (Intel64 Family 6 Model 154 Steppin
 baseline_lead2,inference_validation,0.0,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",0,n=500
 baseline_first23words,inference_validation,0.0,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",0,n=500
 baseline_constant,inference_validation,0.0,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",0,n=500
+dryrun_cpu,train,69.6,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",77M total / 76.96M trainable,google/flan-t5-small n_train=32 epochs=1.0 lr=0.0003 bs=8x1 fp32 lora=False
+dryrun_cpu,inference_validation,21.8,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",77M,beams=4 lp=1.0 max_new=60 n=10
+dryrun_zeroshot_small,inference_validation,13.2,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",77M,beams=4 lp=1.0 max_new=60 n=10
+dryrun_llm_1shot,inference_validation,7.9,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",135M,shots=1 n=4

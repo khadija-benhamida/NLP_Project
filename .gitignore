@@ -10,3 +10,5 @@ checkpoints/
 outputs/tmp/
 
 docs/
+outputs/predictions/dryrun_*
+outputs/results_*_selection.*

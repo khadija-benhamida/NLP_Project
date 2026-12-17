@@ -24,4 +24,13 @@
 - [x] `PROTOCOL.md` (splits, selection rule, noise rule, manual-evaluation rubric); `FAILURES.md` started
 - [ ] Both read `PROTOCOL.md` and agree; fix it before any model run
 
-## Next: the models (transformer first run on Colab: dry-run, then full fine-tuning; classical system in parallel)
+## Transformer part (Student B)
+### T0 dry-run
+- [x] Scripts restored and updated for transformers 5.27 (`warmup_ratio` removed -> `warmup_steps`; `dtype`)
+- [x] CPU: flan-t5-small fine-tuned on 32 examples, predictions on 10, scored; guards refuse the test split
+- [x] CPU: decoder-only prompting script tested (SmolLM2-135M-Instruct, 1-shot, 4 dialogues)
+- [ ] Colab T4: run `notebooks/T0_gpu_dryrun.ipynb`; note samples/s and the full-run time estimate
+- [ ] Copy `outputs/runs/dryrun_gpu*.json` back into the repo
+### Next
+- [ ] T1 zero-shot flan-t5-base on all validation | T2 full fine-tuning | T3 decoding grid on validation
+- [ ] T4 data curve (500, 2,000) | T5 small vs base | T6 decoder-only prompting | T7 final test | T8 analysis

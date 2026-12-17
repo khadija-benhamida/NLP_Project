@@ -41,6 +41,21 @@ python scripts/06_evaluate_all.py --split validation --ci   # table with 95% boo
 - Decisions fixed before the models: `PROTOCOL.md`. Bad outputs go in `FAILURES.md` from day one.
 - Manual evaluation (at the end): `07_make_manual_eval.py` then `08_score_manual_eval.py`.
 
+## Part A, System 2 (transformer)
+| Script | Use |
+|---|---|
+| `03_finetune_seq2seq.py` | fine-tune Flan-T5 / BART on train (best checkpoint by validation loss); `--lora` optional |
+| `04_predict_seq2seq.py` | summaries from a checkpoint or a hub model (zero-shot); decoding settings tuned on validation |
+| `05_run_llm_prompting.py` | small decoder-only instruction model, zero- or few-shot (prompt in `prompts/summarize.txt`) |
+
+Each run writes `outputs/runs/<name>.json` (settings, losses, speed, time estimate) and a row in `outputs/costs.csv`.
+Precision is chosen automatically: T5 in fp32 on a Colab T4, bf16 on A100/L4, fp32 on CPU.
+Systems whose name starts with `dryrun` are ignored by `06_evaluate_all.py` unless named with `--systems`.
+
+**T0 dry-run (done on CPU, 18 Dec 2026):** `flan-t5-small`, 32 examples, 1 epoch: training, saving, prediction,
+scoring, cost log and both test-split guards work. CPU speed is about 0.5 examples/s, so real training needs a GPU.
+GPU part: open `notebooks/T0_gpu_dryrun.ipynb` in Colab (File > Open notebook > GitHub, or upload it).
+
 ## The report (`report/`)
 `report/report.md` is the living report, structured like the brief's section 6.1 with a "Brief requires" checklist and
 `TO DO` notes per section. Fill it as each step finishes. Build Word: `python report/build_docx.py`

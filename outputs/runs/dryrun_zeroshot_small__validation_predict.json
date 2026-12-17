@@ -1,0 +1,19 @@
+{
+ "name": "dryrun_zeroshot_small",
+ "ckpt": "google/flan-t5-small",
+ "split": "validation",
+ "n": 10,
+ "hardware": "CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",
+ "params_M": 77.0,
+ "beams": 4,
+ "length_penalty": 1.0,
+ "max_new_tokens": 60,
+ "no_repeat": 3,
+ "seconds": 13.3,
+ "seconds_per_dialogue": 1.329,
+ "rouge1": 26.2,
+ "rouge2": 9.8,
+ "rougeL": 21.2,
+ "faithfulness": 1.0,
+ "avg_words": 8.6
+}

@@ -1,0 +1,19 @@
+{
+ "name": "dryrun_cpu",
+ "ckpt": "checkpoints/dryrun_cpu",
+ "split": "validation",
+ "n": 10,
+ "hardware": "CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",
+ "params_M": 77.0,
+ "beams": 4,
+ "length_penalty": 1.0,
+ "max_new_tokens": 60,
+ "no_repeat": 3,
+ "seconds": 21.8,
+ "seconds_per_dialogue": 2.184,
+ "rouge1": 35.88,
+ "rouge2": 14.35,
+ "rougeL": 28.37,
+ "faithfulness": 0.8,
+ "avg_words": 12.4
+}
