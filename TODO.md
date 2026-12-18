@@ -33,8 +33,11 @@
 - [x] `--ckpt_root` (checkpoints on Drive) and `--resume` added and tested on CPU
 ### T1 + T2 + T3 (one Colab notebook: `notebooks/T1_T2_T3_train.ipynb`, about 2 h in total, resumable)
 - [x] `09_decode_sweep.py` written and tested on CPU (model loaded once, one-at-a-time sweep, paired CI best-vs-default, no test option)
-- [ ] Run the notebook on Colab (T4): T1 zero-shot, T2 full fine-tuning (about 80-90 min), T3 decoding sweep
-- [ ] Copy `results_T1_T2_T3.zip` into the repo (outputs/runs, costs.csv, predictions), commit, then fill report 2.3 / 4.1 / 4.2
-- [ ] Log 3+ bad outputs in `FAILURES.md` (the notebook prints zero-shot vs fine-tuned side by side)
+- [x] Notebook run on Colab (T4): T1 zero-shot and T2 fine-tuning done; validation ROUGE-1/2/L 30.1/11.3/25.7 and 45.1/21.5/37.9 (report 4.1)
+- [ ] Copy `results_T1_T2_T3.zip` into the repo (outputs/runs, costs.csv, predictions), commit; add the T3 sweep table to the report
+- [ ] T2 cost record is empty (`train_runtime_s` 0.0: the last run resumed finished training). Recover the time from the first run's output or `trainer_state.json` on Drive; otherwise report about 80-90 min as an estimate
+- [ ] Count garbled speaker tags (e.g. `#Prerson2#`) over the 500 validation predictions and report the rate
+- [x] First failures logged in `FAILURES.md` (dev_0, dev_1, dev_2, dev_10, dev_101, dev_104); add one per system for the final report
+- [ ] Each student: complete appendix C (what you wrote, changed, rejected) and be able to explain every part
 ### Next
 - [ ] T4 data curve (500, 2,000) | T5 small vs base | T6 decoder-only prompting | T7 final test | T8 analysis

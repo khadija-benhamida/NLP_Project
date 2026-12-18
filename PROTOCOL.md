@@ -17,7 +17,8 @@ report says so. A bug found after the test run is fixed and re-run only if the f
 - **Selection score = mean of ROUGE-1, ROUGE-2 and ROUGE-L F1 on validation.** Validation has 1 reference, test has 3, so
   absolute validation scores are lower than test scores; only the ranking of settings is used.
 - **ROUGE rewards length matching**, so every table also shows the average summary length next to the references'
-  (about 17 words in test). A setting that wins only because it is longer or shorter is noted, not hidden.
+  (about 17 words in test, not counting the `#Person#` tags; the result tables split on spaces and count the tags,
+  where a reference has about 20.9 words on validation). A setting that wins only because it is longer or shorter is noted, not hidden.
 - **Noise rule:** if two settings differ by less than the 95% bootstrap confidence interval (`06_evaluate_all.py --ci`,
   or `paired_bootstrap` in `metrics.py`), choose the simpler or cheaper one.
 - **Transformer system (T2/T3):** the training hyperparameters are fixed in advance (Flan-T5-base, lr 3e-4, batch 16,

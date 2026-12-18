@@ -66,7 +66,7 @@ Source: `scripts/00_data_analysis.py` (descriptive statistics only, nothing was 
 - Target 1 to 2 sentences and about 15 to 25 words per summary, with the exact cap chosen on validation.
 - Convert first and second person to the speaker tags (rule-based rewrite for the classical system).
 - Drop back-channel turns before ranking turns.
-- Input limit of 512 tokens covers well over 90% of dialogues for the transformer.
+- Input limit of 512 tokens for the transformer: 255 of the 12,460 train inputs (2.0%) are longer and get truncated, so 98% fit.
 - Do not use the `topic` field as ground truth for Part B.
 
 ---
@@ -85,7 +85,11 @@ The brief requires at least one trivial baseline; it shows what the real systems
 > TO DO: back-channel filter, supervised turn selector (features, labels from train overlap), MMR, third-person rewrite, ablations (sumy methods, with/without rewrite, with/without filter). Say why each choice.
 
 ### 2.3 Part A: System 2, pretrained transformer
-> TO DO: model and source and licence, input format, fine-tuning settings, decoding, data-efficiency curve, inference-only small LLM and its prompt.
+- **Model:** `google/flan-t5-base` from the Hugging Face Hub (encoder-decoder, 247.6M parameters, instruction-tuned T5; licence Apache 2.0 according to the model card, to be re-checked before submission). Full fine-tuning, no adapters.
+- **Input:** the prefix "Summarize the following dialogue: " followed by the raw dialogue with its `#Person1#` / `#Person2#` tags, truncated to 512 tokens (2.0% of train inputs). Target: the reference summary, at most 64 tokens. Same prefix for the zero-shot run and for fine-tuning.
+- **Fine-tuning:** all 12,460 train dialogues, 3 epochs, learning rate 3e-4, batch size 16, 5% warm-up, weight decay 0.01, seed 42, fp32 on a Colab T4 (T5 is unstable in fp16 and the T4 has no native bf16). The epoch with the lowest validation loss is kept: epoch 2 (0.964; epoch 1 1.008, epoch 3 0.977). The hyperparameters were fixed in advance and not tuned.
+- **Decoding:** beam search with 4 beams, no repeated trigram, at most 60 new tokens (default). Beams, length penalty, maximum length and no-repeat are tuned on validation only with `scripts/09_decode_sweep.py` (result to be added).
+> TO DO: data-efficiency curve (500 / 2,000 / all), model size, inference-only small LLM and its prompt.
 
 ### 2.4 Part B: polarity, search, setting, synthesis
 > TO DO: polarity definition (whose opinion, about what, how mixed is labelled), classical vs transformer polarity, lexical vs semantic search, third criterion (setting), how criteria are combined (filter or boost), synthesis with exact counts and cited ids.
@@ -123,13 +127,20 @@ The brief requires at least one trivial baseline; it shows what the real systems
 | Lead-2 | 28.15 [27.24, 29.17] | 7.52 [6.77, 8.29] | 21.88 [21.06, 22.78] | 25.9 |
 | First 23 words | 28.46 [27.59, 29.49] | 7.66 [6.93, 8.41] | 22.56 [21.80, 23.40] | 23.0 |
 | Constant summary | 26.22 [25.49, 26.95] | 2.20 [1.82, 2.57] | 18.64 [18.06, 19.22] | 21.0 |
+| Flan-T5-base, zero-shot | 30.06 [28.88, 31.36] | 11.27 [10.23, 12.36] | 25.66 [24.47, 26.87] | 15.5 |
+| Flan-T5-base, fine-tuned (default decoding) | 45.06 [43.91, 46.34] | 21.54 [20.16, 22.86] | 37.89 [36.60, 39.15] | 22.9 |
 | (Reference 1, for length) | | | | 20.9 |
+
+Word counts in this table split on spaces and count the `#Person1#` tags as words (so a reference averages 20.9 on validation and 22.9 on train). The statistics of section 1.2 do not count the tags (20.65 on train); both conventions describe the same text.
 
 What this shows:
 - **Length drives ROUGE.** Lead-1 is clearly worse only because it is short (11.8 words against about 21 for a reference); Lead-2 and first-23-words have a reference-like length and score alike (their intervals overlap).
 - **ROUGE-1 mostly rewards shared vocabulary.** The constant sentence, which never reads the dialogue, reaches ROUGE-1 = 26.2, 93% of Lead-2's 28.2. Tags and function words alone explain most of it. ROUGE-2 separates much better (2.2 for the constant against 7.5 for Lead-2), so we will read ROUGE-2 and the manual evaluation more closely than ROUGE-1 when comparing real systems.
 - **The bar to beat** is therefore about ROUGE-1 28.5, ROUGE-2 7.7 and ROUGE-L 22.6 (first 23 words). For reference, the extractive oracle of section 1.3 reaches ROUGE-1 33.5 with the best single turn.
-- **Faithfulness** of the baselines is 1.0 because they copy dialogue text or contain no names or numbers, so the proxy says nothing about them. It will matter for generated summaries.
+- **Faithfulness** of the baselines is 1.0 because they copy dialogue text or contain no names or numbers, so the proxy says nothing about them. It matters for generated summaries.
+- **Fine-tuning is the large step.** Fine-tuned Flan-T5-base gains about 15 ROUGE-1 points over the zero-shot model and over the best baseline, with non-overlapping confidence intervals, and it also scores above the extractive oracle of section 1.3 (33.5 / 16.9 / 28.4 for one turn), which fits the observation that the references are abstractive. These are development numbers (one reference), not the final result.
+- **Zero-shot fails on format, not on content.** On the 8 first validation dialogues the zero-shot model often drops the `#` of the tags (`Person1`), or copies a speaker's words in the first person ("#Person1#: Let's go workout..."). Fine-tuning fixes both.
+- **The faithfulness proxy falls from 0.95 to 0.85 after fine-tuning.** One cause we have seen is a garbled tag (`#Prerson2#`, `#Porn1#` for dev_2), which the proxy counts as an invented name. We have not yet counted how often this happens over the 500 dialogues.
 
 ### 4.2 Part A: complementary evaluation
 > TO DO: blind manual scoring of 20-30 test dialogues by both of us (correctness, coverage, fluency), agreement; faithfulness check (names and numbers found in the dialogue).
@@ -175,7 +186,11 @@ What this shows:
 > TO DO: every model (source, licence), library and tutorial used.
 
 ### C. Use of an AI assistant (required by the brief)
-> TO DO: describe how an AI assistant was used for code or text, and how we checked it.
+We used an AI coding assistant (Claude Code, Anthropic) during the project, as required by section 8 of the brief to declare.
+- **What it did:** wrote and revised most of the code in this repository (data loading, the ROUGE evaluation harness with confidence intervals, the baselines, the fine-tuning, prediction and decoding-sweep scripts, the Colab notebooks, the tests), drafted `PROTOCOL.md`, the README and the structure and first drafts of this report, and suggested the experiment plan (zero-shot, fine-tuning, data-efficiency curve, decoding tuning).
+- **What it did not do:** it was not used as a system in the project (no closed API produces any summary or label); all systems run on open models that we ran ourselves. The models were run by us in Colab; the numbers in this report are copied from the output of our own runs.
+- **How we checked it:** we ran the offline tests and every script, compared the outputs with the dataset (for example the split sizes, and details of generated summaries against their dialogues), and read generated summaries ourselves.
+> TO DO (each student): add what you personally wrote, changed or rejected, and confirm that you can explain every part of the code and of the report.
 
 ### D. Seeds and ids
 - Seed 42. Test set = all 500 dialogues (`outputs/test_subset_decision.json`).

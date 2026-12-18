@@ -1,9 +1,13 @@
 # Summarizing and searching conversations (ESILV NLP mini-project)
 
-Current scope: **steps 1 to 3 of Part A** (setup, load the data, data analysis) plus the living report in `report/`.
+Current scope: **Part A**: data analysis, evaluation harness, baselines and the transformer system (Flan-T5-base),
+plus the living report in `report/`. The classical system and Part B are not in this repository yet.
 Data: `knkarthick/dialogsum` (Hugging Face, public, licence on the dataset card: cc-by-nc-sa-4.0).
-Brief: `docs/enonce-mini-projet.pdf`. Later steps (baselines, classical system, transformer, Part B) are not in this
-folder yet; earlier drafts of them are kept outside the project in `dialogsum-project_archive_later_steps`.
+Brief: `docs/enonce-mini-projet.pdf` (kept locally, not in the repository). Use of an AI coding assistant is declared
+in appendix C of the report, as the brief requires.
+
+Validation results so far (500 dialogues, 1 reference, not test results): best baseline ROUGE-1/2/L 28.5 / 7.7 / 22.6,
+Flan-T5-base zero-shot 30.1 / 11.3 / 25.7, fine-tuned 45.1 / 21.5 / 37.9 (details in `report/report.md`, section 4.1).
 
 ## Step 1: setup and sanity check
 ```powershell
