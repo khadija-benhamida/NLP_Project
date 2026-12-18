@@ -31,6 +31,10 @@
 - [x] CPU: decoder-only prompting script tested (SmolLM2-135M-Instruct, 1-shot, 4 dialogues)
 - [x] Colab T4 (fp32): 7.69 training examples/s on 1,000 examples -> full run (12,460 x 3 epochs) about 81 min; inference 0.53 s/dialogue (`outputs/runs/T0_gpu_measured.json`)
 - [x] `--ckpt_root` (checkpoints on Drive) and `--resume` added and tested on CPU
+### T1 + T2 + T3 (one Colab notebook: `notebooks/T1_T2_T3_train.ipynb`, about 2 h in total, resumable)
+- [x] `09_decode_sweep.py` written and tested on CPU (model loaded once, one-at-a-time sweep, paired CI best-vs-default, no test option)
+- [ ] Run the notebook on Colab (T4): T1 zero-shot, T2 full fine-tuning (about 80-90 min), T3 decoding sweep
+- [ ] Copy `results_T1_T2_T3.zip` into the repo (outputs/runs, costs.csv, predictions), commit, then fill report 2.3 / 4.1 / 4.2
+- [ ] Log 3+ bad outputs in `FAILURES.md` (the notebook prints zero-shot vs fine-tuned side by side)
 ### Next
-- [ ] T1 zero-shot flan-t5-base on all validation | T2 full fine-tuning | T3 decoding grid on validation
 - [ ] T4 data curve (500, 2,000) | T5 small vs base | T6 decoder-only prompting | T7 final test | T8 analysis

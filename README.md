@@ -46,6 +46,7 @@ python scripts/06_evaluate_all.py --split validation --ci   # table with 95% boo
 |---|---|
 | `03_finetune_seq2seq.py` | fine-tune Flan-T5 / BART on train (best checkpoint by validation loss); `--lora` optional |
 | `04_predict_seq2seq.py` | summaries from a checkpoint or a hub model (zero-shot); decoding settings tuned on validation |
+| `09_decode_sweep.py` | tune decoding settings of one model on validation (model loaded once; no test option) |
 | `05_run_llm_prompting.py` | small decoder-only instruction model, zero- or few-shot (prompt in `prompts/summarize.txt`) |
 
 Each run writes `outputs/runs/<name>.json` (settings, losses, speed, time estimate) and a row in `outputs/costs.csv`.
@@ -54,7 +55,11 @@ Systems whose name starts with `dryrun` are ignored by `06_evaluate_all.py` unle
 
 **T0 dry-run (done on CPU, 18 Dec 2026):** `flan-t5-small`, 32 examples, 1 epoch: training, saving, prediction,
 scoring, cost log and both test-split guards work. CPU speed is about 0.5 examples/s, so real training needs a GPU.
-GPU part: open `notebooks/T0_gpu_dryrun.ipynb` in Colab (File > Open notebook > GitHub, or upload it).
+GPU part: `notebooks/T0_gpu_dryrun.ipynb` (done, Colab T4: 7.7 training examples/s, full run about 81 min).
+
+**T1 + T2 + T3:** open `notebooks/T1_T2_T3_train.ipynb` in Colab (File > Open notebook > GitHub > this repo) and run
+the cells in order: zero-shot reference, full fine-tuning of Flan-T5-base (checkpoints on Google Drive, resumable),
+decoding sweep, final validation table. About 2 hours on a free T4. Download `results_T1_T2_T3.zip` at the end.
 
 ## The report (`report/`)
 `report/report.md` is the living report, structured like the brief's section 6.1 with a "Brief requires" checklist and
