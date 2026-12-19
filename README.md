@@ -7,7 +7,9 @@ Brief: `docs/enonce-mini-projet.pdf` (kept locally, not in the repository). Use 
 in appendix C of the report, as the brief requires.
 
 Validation results so far (500 dialogues, 1 reference, not test results): best baseline ROUGE-1/2/L 28.5 / 7.7 / 22.6,
-Flan-T5-base zero-shot 30.1 / 11.3 / 25.7, fine-tuned 45.1 / 21.5 / 37.9 (details in `report/report.md`, section 4.1).
+Flan-T5-base zero-shot 30.1 / 11.3 / 25.7, fine-tuned 45.1 / 21.5 / 37.9 with default decoding and 49.4 / 24.1 / 41.5
+with the decoding tuned on validation (details in `report/report.md`, section 4.1).
+Frozen decoding for the final test run: `--beams 4 --length_penalty 1.0 --max_new_tokens 60 --no_repeat 0`.
 
 ## Step 1: setup and sanity check
 ```powershell

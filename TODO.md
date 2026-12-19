@@ -36,8 +36,10 @@
 - [x] Notebook run on Colab (T4): T1 zero-shot and T2 fine-tuning done; validation ROUGE-1/2/L 30.1/11.3/25.7 and 45.1/21.5/37.9 (report 4.1)
 - [ ] Copy `results_T1_T2_T3.zip` into the repo (outputs/runs, costs.csv, predictions), commit; add the T3 sweep table to the report
 - [x] T2 cost recovered from the Colab `costs.csv` (now in `outputs/costs.csv`): training 4,973 s = 82.9 min on a Tesla T4, fp32, 247.6M trainable parameters; inference on 500 validation dialogues 147.8 s (zero-shot: 141.7 s). The `train_runtime_s: 0.0` in the run json comes from a later resumed run and is not the cost
-- [ ] Still missing from the repo: `outputs/runs/*` and `outputs/predictions/*` of T1-T3 (only the cost file arrived). Re-extract the zip keeping its folders into the project, or upload those files
-- [ ] Count garbled speaker tags (e.g. `#Prerson2#`) over the 500 validation predictions and report the rate
+- [x] T1-T3 predictions and run files are in the repo; T3 sweep: best = beams 4, lp 1.0, max 60, no n-gram blocking (ROUGE-1/2/L 49.4/24.1/41.5 on validation, +4.3 ROUGE-1 over the default, CI excludes 0)
+- [x] Garbled speaker tags counted: 30.6% of summaries with default decoding, 4.8% with `no_repeat=0`
+- [ ] Optional: test combinations of settings (sweep was one-at-a-time) and look at the 24 remaining malformed tags; consider a tag check after generation
+- [ ] The T2 run json (`t5base_full.json`) still shows `train_runtime_s` 0.0; the cost is in `costs.csv` (4,973 s)
 - [x] First failures logged in `FAILURES.md` (dev_0, dev_1, dev_2, dev_10, dev_101, dev_104); add one per system for the final report
 - [ ] Each student: complete appendix C (what you wrote, changed, rejected) and be able to explain every part
 ### Next

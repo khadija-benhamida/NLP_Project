@@ -1,0 +1,19 @@
+{
+ "name": "t5base_full",
+ "ckpt": "/content/drive/MyDrive/nlp_project/checkpoints/t5base_full",
+ "split": "validation",
+ "n": 500,
+ "hardware": "Tesla T4",
+ "params_M": 247.6,
+ "beams": 4,
+ "length_penalty": 1.0,
+ "max_new_tokens": 60,
+ "no_repeat": 3,
+ "seconds": 134.5,
+ "seconds_per_dialogue": 0.269,
+ "rouge1": 45.06,
+ "rouge2": 21.54,
+ "rougeL": 37.89,
+ "faithfulness": 0.8506,
+ "avg_words": 22.9
+}

@@ -1,0 +1,148 @@
+{
+ "ckpt": "/content/drive/MyDrive/nlp_project/checkpoints/t5base_full",
+ "mode": "oat",
+ "n": 500,
+ "hardware": "Tesla T4",
+ "default": "beams=4 lp=1.0 max=60 nr=3",
+ "best": "beams=4 lp=1.0 max=60 nr=0",
+ "best_vs_default": {
+  "rouge1": {
+   "diff": 4.3,
+   "ci": [
+    3.13,
+    5.4
+   ],
+   "p_a_better": 1.0
+  },
+  "rouge2": {
+   "diff": 2.55,
+   "ci": [
+    1.29,
+    3.73
+   ],
+   "p_a_better": 1.0
+  },
+  "rougeL": {
+   "diff": 3.61,
+   "ci": [
+    2.45,
+    4.71
+   ],
+   "p_a_better": 1.0
+  }
+ },
+ "results": [
+  {
+   "setting": "beams=4 lp=1.0 max=60 nr=3",
+   "beams": 4,
+   "length_penalty": 1.0,
+   "max_new_tokens": 60,
+   "no_repeat": 3,
+   "rouge1": 45.06,
+   "rouge2": 21.54,
+   "rougeL": 37.89,
+   "mean_rouge": 34.83,
+   "avg_words": 22.9,
+   "faithfulness": 0.8506,
+   "seconds_per_dialogue": 0.29
+  },
+  {
+   "setting": "beams=1 lp=1.0 max=60 nr=3",
+   "beams": 1,
+   "length_penalty": 1.0,
+   "max_new_tokens": 60,
+   "no_repeat": 3,
+   "rouge1": 42.53,
+   "rouge2": 19.91,
+   "rougeL": 36.78,
+   "mean_rouge": 33.07,
+   "avg_words": 19.7,
+   "faithfulness": 0.3893,
+   "seconds_per_dialogue": 0.121
+  },
+  {
+   "setting": "beams=2 lp=1.0 max=60 nr=3",
+   "beams": 2,
+   "length_penalty": 1.0,
+   "max_new_tokens": 60,
+   "no_repeat": 3,
+   "rouge1": 45.13,
+   "rouge2": 21.29,
+   "rougeL": 38.03,
+   "mean_rouge": 34.82,
+   "avg_words": 22.2,
+   "faithfulness": 0.6163,
+   "seconds_per_dialogue": 0.175
+  },
+  {
+   "setting": "beams=6 lp=1.0 max=60 nr=3",
+   "beams": 6,
+   "length_penalty": 1.0,
+   "max_new_tokens": 60,
+   "no_repeat": 3,
+   "rouge1": 44.49,
+   "rouge2": 21.54,
+   "rougeL": 37.4,
+   "mean_rouge": 34.48,
+   "avg_words": 22.9,
+   "faithfulness": 0.9087,
+   "seconds_per_dialogue": 0.401
+  },
+  {
+   "setting": "beams=4 lp=0.8 max=60 nr=3",
+   "beams": 4,
+   "length_penalty": 0.8,
+   "max_new_tokens": 60,
+   "no_repeat": 3,
+   "rouge1": 45.26,
+   "rouge2": 21.55,
+   "rougeL": 38.11,
+   "mean_rouge": 34.97,
+   "avg_words": 22.2,
+   "faithfulness": 0.849,
+   "seconds_per_dialogue": 0.282
+  },
+  {
+   "setting": "beams=4 lp=1.2 max=60 nr=3",
+   "beams": 4,
+   "length_penalty": 1.2,
+   "max_new_tokens": 60,
+   "no_repeat": 3,
+   "rouge1": 44.65,
+   "rouge2": 21.2,
+   "rougeL": 37.44,
+   "mean_rouge": 34.43,
+   "avg_words": 23.7,
+   "faithfulness": 0.8518,
+   "seconds_per_dialogue": 0.283
+  },
+  {
+   "setting": "beams=4 lp=1.0 max=40 nr=3",
+   "beams": 4,
+   "length_penalty": 1.0,
+   "max_new_tokens": 40,
+   "no_repeat": 3,
+   "rouge1": 44.7,
+   "rouge2": 21.12,
+   "rougeL": 37.64,
+   "mean_rouge": 34.49,
+   "avg_words": 20.4,
+   "faithfulness": 0.8445,
+   "seconds_per_dialogue": 0.206
+  },
+  {
+   "setting": "beams=4 lp=1.0 max=60 nr=0",
+   "beams": 4,
+   "length_penalty": 1.0,
+   "max_new_tokens": 60,
+   "no_repeat": 0,
+   "rouge1": 49.35,
+   "rouge2": 24.08,
+   "rougeL": 41.5,
+   "mean_rouge": 38.31,
+   "avg_words": 21.8,
+   "faithfulness": 0.9594,
+   "seconds_per_dialogue": 0.288
+  }
+ ]
+}
