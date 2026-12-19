@@ -158,7 +158,15 @@ What this shows:
 > TO DO: for each request, whether every statement is supported and whether the counts are correct; errors found.
 
 ### 4.7 Costs
-> TO DO: for each system, hardware, training time, inference time, model size or trainable parameters.
+Measured on Colab (Tesla T4, free tier) and on the laptop CPU; inference times are for the 500 validation dialogues with 4 beams (from `outputs/costs.csv`).
+
+| System | Hardware | Training time | Inference (500 dialogues) | Parameters |
+|---|---|---|---|---|
+| Baselines (Lead-1/2, first N words, constant) | laptop CPU | none | under 1 s | none |
+| Flan-T5-base, zero-shot | Tesla T4 | none | 141.7 s (0.28 s per dialogue) | 248M |
+| Flan-T5-base, fine-tuned (3 epochs, fp32) | Tesla T4 | 4,973 s (82.9 min) | 147.8 s (0.30 s per dialogue) | 248M, all trainable |
+
+> TO DO: the classical system, the small decoder-only model, the data-efficiency runs, and the final test-set inference.
 
 ### 4.8 Examples
 > TO DO: at least one success and one failure per system, with the dialogue id and an explanation.

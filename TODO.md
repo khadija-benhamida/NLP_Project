@@ -35,7 +35,8 @@
 - [x] `09_decode_sweep.py` written and tested on CPU (model loaded once, one-at-a-time sweep, paired CI best-vs-default, no test option)
 - [x] Notebook run on Colab (T4): T1 zero-shot and T2 fine-tuning done; validation ROUGE-1/2/L 30.1/11.3/25.7 and 45.1/21.5/37.9 (report 4.1)
 - [ ] Copy `results_T1_T2_T3.zip` into the repo (outputs/runs, costs.csv, predictions), commit; add the T3 sweep table to the report
-- [ ] T2 cost record is empty (`train_runtime_s` 0.0: the last run resumed finished training). Recover the time from the first run's output or `trainer_state.json` on Drive; otherwise report about 80-90 min as an estimate
+- [x] T2 cost recovered from the Colab `costs.csv` (now in `outputs/costs.csv`): training 4,973 s = 82.9 min on a Tesla T4, fp32, 247.6M trainable parameters; inference on 500 validation dialogues 147.8 s (zero-shot: 141.7 s). The `train_runtime_s: 0.0` in the run json comes from a later resumed run and is not the cost
+- [ ] Still missing from the repo: `outputs/runs/*` and `outputs/predictions/*` of T1-T3 (only the cost file arrived). Re-extract the zip keeping its folders into the project, or upload those files
 - [ ] Count garbled speaker tags (e.g. `#Prerson2#`) over the 500 validation predictions and report the rate
 - [x] First failures logged in `FAILURES.md` (dev_0, dev_1, dev_2, dev_10, dev_101, dev_104); add one per system for the final report
 - [ ] Each student: complete appendix C (what you wrote, changed, rejected) and be able to explain every part
