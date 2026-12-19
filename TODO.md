@@ -42,5 +42,10 @@
 - [ ] The T2 run json (`t5base_full.json`) still shows `train_runtime_s` 0.0; the cost is in `costs.csv` (4,973 s)
 - [x] First failures logged in `FAILURES.md` (dev_0, dev_1, dev_2, dev_10, dev_101, dev_104); add one per system for the final report
 - [ ] Each student: complete appendix C (what you wrote, changed, rejected) and be able to explain every part
+### T4 + T6 (one Colab notebook: `notebooks/T4_T6_curve_and_llm.ipynb`, about 45-60 min, skips finished steps)
+- [x] `10_data_curve.py` (scores every point from its prediction file; plot) and short few-shot examples in `05` tested on CPU
+- [ ] Run the notebook: Flan-T5-base on 500 and 2,000 examples + zero-shot with the frozen decoding; Qwen2.5-1.5B-Instruct zero-shot and 3-shot (0.5B optional)
+- [ ] Extract `results_T4_T6.zip` into the project folder, then add the curve (report 4.3) and the LLM rows (4.1, 4.7)
+- [ ] Check the Qwen2.5 licences on the model cards (appendix B)
 ### Next
-- [ ] T4 data curve (500, 2,000) | T5 small vs base | T6 decoder-only prompting | T7 final test | T8 analysis
+- [ ] T5 small vs base (optional) | T7 final test | T8 analysis

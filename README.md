@@ -53,6 +53,7 @@ python scripts/06_evaluate_all.py --split validation --ci   # table with 95% boo
 | `03_finetune_seq2seq.py` | fine-tune Flan-T5 / BART on train (best checkpoint by validation loss); `--lora` optional |
 | `04_predict_seq2seq.py` | summaries from a checkpoint or a hub model (zero-shot); decoding settings tuned on validation |
 | `09_decode_sweep.py` | tune decoding settings of one model on validation (model loaded once; no test option) |
+| `10_data_curve.py` | data-efficiency curve (0 / 500 / 2,000 / 12,460 training examples): table and plot |
 | `05_run_llm_prompting.py` | small decoder-only instruction model, zero- or few-shot (prompt in `prompts/summarize.txt`) |
 
 Each run writes `outputs/runs/<name>.json` (settings, losses, speed, time estimate) and a row in `outputs/costs.csv`.

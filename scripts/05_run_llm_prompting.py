@@ -25,6 +25,8 @@ ap.add_argument("--shots", type=int, default=0)
 ap.add_argument("--bs", type=int, default=8)
 ap.add_argument("--max_new_tokens", type=int, default=60)
 ap.add_argument("--limit", type=int, default=None)
+ap.add_argument("--max_shot_words", type=int, default=120,
+                help="few-shot examples are drawn only from train dialogues up to this length (keeps prompts short)")
 a = ap.parse_args()
 require_final(a.split, a.final)
 if a.split == "test" and a.limit:
@@ -35,7 +37,10 @@ import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
 instruction = (ROOT / "prompts" / "summarize.txt").read_text(encoding="utf-8").strip()
-shots = random.Random(seed).sample(load_items("train"), a.shots) if a.shots else []
+pool = [it for it in load_items("train") if len(it["dialogue"].split()) <= a.max_shot_words]
+shots = random.Random(seed).sample(pool, a.shots) if a.shots else []
+if shots:
+    print("few-shot examples (train ids):", [s["id"] for s in shots])
 dev = "cuda" if torch.cuda.is_available() else "cpu"
 dtype = torch.float32
 if dev == "cuda":
@@ -73,7 +78,8 @@ seconds = time.time() - t0
 save_predictions(a.name, a.split, preds)
 refs = {it["id"]: it["refs"] for it in items}
 dlg = {it["id"]: it["dialogue"] for it in items}
-run = {"name": a.name, "model": a.model, "split": a.split, "shots": a.shots, "n": len(items), "hardware": hardware(),
+run = {"name": a.name, "model": a.model, "split": a.split, "shots": a.shots, "shot_ids": [s["id"] for s in shots],
+       "n": len(items), "hardware": hardware(),
        "params_M": round(n_params / 1e6, 1), "seconds": round(seconds, 1),
        "seconds_per_dialogue": round(seconds / max(len(items), 1), 3), **rouge_scores(preds, refs),
        "faithfulness": faithfulness(preds, dlg), "avg_words": avg_words(preds)}
