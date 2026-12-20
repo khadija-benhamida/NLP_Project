@@ -12,3 +12,11 @@ t5base_full,train,4973.1,Tesla T4,248M total / 247.58M trainable,google/flan-t5-
 t5base_full,inference_validation,147.8,Tesla T4,248M,beams=4 lp=1.0 max_new=60 n=500
 t5base_full,train,16.2,Tesla T4,248M total / 247.58M trainable,google/flan-t5-base n_train=12460 epochs=3.0 lr=0.0003 bs=16x1 fp32 lora=False resumed=True
 t5base_full,inference_validation,134.5,Tesla T4,248M,beams=4 lp=1.0 max_new=60 n=500
+t5base_500,train,316.7,Tesla T4,248M total / 247.58M trainable,google/flan-t5-base n_train=500 epochs=3.0 lr=0.0003 bs=16x1 fp32 lora=False resumed=False
+t5base_500,inference_validation,145.8,Tesla T4,248M,beams=4 lp=1.0 max_new=60 n=500
+t5base_2000,train,876.4,Tesla T4,248M total / 247.58M trainable,google/flan-t5-base n_train=2000 epochs=3.0 lr=0.0003 bs=16x1 fp32 lora=False resumed=False
+t5base_2000,inference_validation,144.5,Tesla T4,248M,beams=4 lp=1.0 max_new=60 n=500
+flan_t5_base_zeroshot_nr0,inference_validation,143.7,Tesla T4,248M,beams=4 lp=1.0 max_new=60 n=500
+qwen15_zeroshot,inference_validation,118.5,Tesla T4,1544M,shots=0 n=500
+qwen15_3shot,inference_validation,165.4,Tesla T4,1544M,shots=3 n=500
+qwen05_3shot,inference_validation,109.2,Tesla T4,494M,shots=3 n=500

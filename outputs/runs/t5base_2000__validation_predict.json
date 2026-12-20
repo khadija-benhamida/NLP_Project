@@ -1,0 +1,19 @@
+{
+ "name": "t5base_2000",
+ "ckpt": "checkpoints/t5base_2000",
+ "split": "validation",
+ "n": 500,
+ "hardware": "Tesla T4",
+ "params_M": 247.6,
+ "beams": 4,
+ "length_penalty": 1.0,
+ "max_new_tokens": 60,
+ "no_repeat": 0,
+ "seconds": 144.5,
+ "seconds_per_dialogue": 0.289,
+ "rouge1": 46.54,
+ "rouge2": 21.33,
+ "rougeL": 38.27,
+ "faithfulness": 0.9613,
+ "avg_words": 22.8
+}

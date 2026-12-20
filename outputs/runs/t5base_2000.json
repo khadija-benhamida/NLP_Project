@@ -1,0 +1,35 @@
+{
+ "out": "t5base_2000",
+ "model": "google/flan-t5-base",
+ "lora": false,
+ "precision": "fp32",
+ "hardware": "Tesla T4",
+ "params_total_M": 247.6,
+ "params_trainable_M": 247.58,
+ "n_train": 2000,
+ "n_val": 500,
+ "epochs": 3.0,
+ "lr": 0.0003,
+ "batch": 16,
+ "truncated_train_inputs": 49,
+ "train_runtime_s": 871.6,
+ "train_samples_per_second": 6.88,
+ "final_train_loss": 1.0477,
+ "eval_loss_per_epoch": [
+  [
+   1.0,
+   1.0972
+  ],
+  [
+   2.0,
+   1.0687
+  ],
+  [
+   3.0,
+   1.082
+  ]
+ ],
+ "best_eval_loss": 1.0687421560287476,
+ "best_checkpoint": "/content/proj/checkpoints/t5base_2000/checkpoint-250",
+ "estimated_minutes_for_full_train_3_epochs": 90.5
+}

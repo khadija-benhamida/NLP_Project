@@ -1,0 +1,2002 @@
+[
+ {
+  "id": "dev_0",
+  "prediction": "#Person2# has trouble breathing due to exercise. #Person1# sends #Person2# to a pulmonary specialist."
+ },
+ {
+  "id": "dev_1",
+  "prediction": "Jimmy and #Person1# agree to switch workouts from legs to arms and stomach."
+ },
+ {
+  "id": "dev_10",
+  "prediction": "#Person1# feels tired of his life while #Person2# thinks he should spread his wings."
+ },
+ {
+  "id": "dev_100",
+  "prediction": "A man parked illegally near a curb without seeing a sign warning him against doing so."
+ },
+ {
+  "id": "dev_101",
+  "prediction": "The woman shows the man a gown from Tang Dynasty. The gown fits well except for the waist which is too tight. The woman suggests another green gown instead."
+ },
+ {
+  "id": "dev_102",
+  "prediction": "#Person1# asks #Person2# where he can use the internet in his room. #Person2# tells him they don't offer it yet but he can go to the web bar on the 12th floor."
+ },
+ {
+  "id": "dev_103",
+  "prediction": "#Person1# buys a digital camera from #Person2#."
+ },
+ {
+  "id": "dev_104",
+  "prediction": "The couple ordered food from a restaurant they found by accident. They decided to share a dish and drink together."
+ },
+ {
+  "id": "dev_105",
+  "prediction": "#Person2# has gone out on a date last night but it ended badly. #Person1# suggests #Person2# should look at the bright side and try to make another date."
+ },
+ {
+  "id": "dev_106",
+  "prediction": "#Person1# complains about the chicken he ordered. #Person2# offers him another dish."
+ },
+ {
+  "id": "dev_107",
+  "prediction": "Billy invites #Person2# to join him and #Person1# at the new bar opening on 17th street. #Person2# brings a date. They decide to make reservations for 9 pm. #Person2# asks about the dress code. #Person1# says it"
+ },
+ {
+  "id": "dev_108",
+  "prediction": "#Person2# rents a Pinto from #Person1#."
+ },
+ {
+  "id": "dev_109",
+  "prediction": "Roman lives in Rome and enjoys his life."
+ },
+ {
+  "id": "dev_11",
+  "prediction": "Hong Kong has bright lights and colorful billboards. People enjoy the bright lights and colorful billboards. However, some people believe that companies spend too much money on advertising."
+ },
+ {
+  "id": "dev_110",
+  "prediction": "Jenny is worried about her failing grade after drawing a blank on the test."
+ },
+ {
+  "id": "dev_111",
+  "prediction": "The conversation revolves around whether the world has improved over time. #Person2# believes it has while #Person1# disagrees."
+ },
+ {
+  "id": "dev_112",
+  "prediction": "#Person2# tells #Person1# that he has no choice but to register for classes since they are already full. #Person2# suggests taking Psychology 101 and Sociology. #Person2# also offers to help #Person1# get into Philosophy by getting a card from the"
+ },
+ {
+  "id": "dev_113",
+  "prediction": "Mary argues with Ann over plans to go to the beach together."
+ },
+ {
+  "id": "dev_114",
+  "prediction": "Neal has studied natural language processing in Singapore. He plans to attend a seminar. #Person1# cannot join him since he has to meet his supervisor."
+ },
+ {
+  "id": "dev_115",
+  "prediction": "Susan informs #Person1# that the manager is busy with a client. #Person1# asks for leave, but it cannot be granted."
+ },
+ {
+  "id": "dev_116",
+  "prediction": "#Person1# buys a new pan from #Person2#."
+ },
+ {
+  "id": "dev_117",
+  "prediction": "Monica applies for the accountant position at ABC Company. She mentions her proficiency in English and willingness to travel internationally."
+ },
+ {
+  "id": "dev_118",
+  "prediction": "A man has a heart attack and his wife calls 911. The paramedics arrive quickly."
+ },
+ {
+  "id": "dev_119",
+  "prediction": "The woman asks the man for information about the next train to New York City. The man informs her that the last train departs at 10:30 am."
+ },
+ {
+  "id": "dev_12",
+  "prediction": "Mr. Zhang has failed his first date again. #Person1# suggests that Mr. Zhang should start exercising to improve his looks."
+ },
+ {
+  "id": "dev_120",
+  "prediction": "Obama has just become president. Both #Person1# and #Person2# are very excited about this news."
+ },
+ {
+  "id": "dev_121",
+  "prediction": "#Person2# explains that most jobs provide unemployment benefits, but some don't. #Person1# asks whether his job qualifies for unemployment benefits."
+ },
+ {
+  "id": "dev_122",
+  "prediction": "#Person1# and #Person2# discuss Oprah Winfrey's charitable work and compare celebrities' spending habits."
+ },
+ {
+  "id": "dev_123",
+  "prediction": "The company offered #Person2# a job. #Person2# accepted it."
+ },
+ {
+  "id": "dev_124",
+  "prediction": "Mr. Adams makes an appointment with David Johnson who has a bad cavity."
+ },
+ {
+  "id": "dev_125",
+  "prediction": "Michael and his wife recently moved into a house which is over 200 years old. The couple hopes to add on a green room and a guest bedroom."
+ },
+ {
+  "id": "dev_126",
+  "prediction": "#Person1# sends a letter to Hainan by registered mail. #Person2# charges #Person1# two yuan plus two yuan extra for over-weighting."
+ },
+ {
+  "id": "dev_127",
+  "prediction": "The company has to ship its products by the end of October due to the high demand and the complications of customs formalities."
+ },
+ {
+  "id": "dev_128",
+  "prediction": "The couple likes the house very much."
+ },
+ {
+  "id": "dev_129",
+  "prediction": "#Person2# enjoys listening to rock and r&b music."
+ },
+ {
+  "id": "dev_13",
+  "prediction": "#Person2# says that women can play any sport, including contact sports."
+ },
+ {
+  "id": "dev_130",
+  "prediction": "The hotel staff tries to locate the lost necklace by searching the guest's room and asking the maid to search the hotel's safe."
+ },
+ {
+  "id": "dev_131",
+  "prediction": "#Person2# has a severe toothache due to a cavity and swelling. #Person1# suggests pulling out the tooth and extracting the nerve and the root."
+ },
+ {
+  "id": "dev_132",
+  "prediction": "Peter Wilson works for Green Peace. He arranges demonstrations against radioactive waste dumping in the Atlantic Ocean."
+ },
+ {
+  "id": "dev_133",
+  "prediction": "#Person1# complains about pain after falling on ice. #Person2# suggests resting until the pain goes away."
+ },
+ {
+  "id": "dev_134",
+  "prediction": "#Person2# rents a car from #Person1#. They agree on a compact car and decide to use it for one day."
+ },
+ {
+  "id": "dev_135",
+  "prediction": "Maria finds that British people are less friendly than those in Spain."
+ },
+ {
+  "id": "dev_136",
+  "prediction": "Mary calls her father to tell him about her son's birthday and her husband's promotion."
+ },
+ {
+  "id": "dev_137",
+  "prediction": "#Person2# believes that lightning strikes are common and advises others to stay indoors during thunderstorms."
+ },
+ {
+  "id": "dev_138",
+  "prediction": "Lucy asks #Person1# for a recommendation letter for her application to the engineering college."
+ },
+ {
+  "id": "dev_139",
+  "prediction": "#Person1# and #Person2# are traveling together on a plane. They talk about their plans and interests."
+ },
+ {
+  "id": "dev_14",
+  "prediction": "#Person2# mentions several cities where it's always warm, such as San Diego and most cities in the southern US."
+ },
+ {
+  "id": "dev_140",
+  "prediction": "It will rain on the weekend in England."
+ },
+ {
+  "id": "dev_141",
+  "prediction": "#Person1# invites #Person2# to join him at an art exhibition."
+ },
+ {
+  "id": "dev_142",
+  "prediction": "#Person1# and #Person2# agree to end their day early due to the evening rush."
+ },
+ {
+  "id": "dev_143",
+  "prediction": "#Person1# asks #Person2# for help buying ingredients to make Chinese food. #Person2# goes to the supermarket to help them."
+ },
+ {
+  "id": "dev_144",
+  "prediction": "#Person2# suggests taking a less heavy route which costs more money but saves them 10-20 minutes."
+ },
+ {
+  "id": "dev_145",
+  "prediction": "Mike visited several Chinese cities including Beijing, Shanghai, Nanjing and Guilin."
+ },
+ {
+  "id": "dev_146",
+  "prediction": "Sarah ends the show by reporting on the results of today's games."
+ },
+ {
+  "id": "dev_147",
+  "prediction": "#Person2# experienced delays due to a plane delay and arrived early in the morning. They booked a car from the airport and found the hotel satisfactory. #Person1# asks #Person2# about their holidays importance."
+ },
+ {
+  "id": "dev_148",
+  "prediction": "Bill climbed the mountain in Nuremberg without proper equipment and ended up losing his legs due to the extreme cold. He then used modern technology to build new legs which he claims are superior to climbing shoes."
+ },
+ {
+  "id": "dev_149",
+  "prediction": "The restaurant serves Chinese food from different regions."
+ },
+ {
+  "id": "dev_15",
+  "prediction": "Julia receives a salary increase from her boss."
+ },
+ {
+  "id": "dev_150",
+  "prediction": "#Person1# asks #Person2# permission to transfer from his department. #Person2# agrees."
+ },
+ {
+  "id": "dev_151",
+  "prediction": "#Person1# reserves a room at the hotel. The cost is $ 308 per night. The room type is nonsmoking."
+ },
+ {
+  "id": "dev_152",
+  "prediction": "#Person1# explains #Person2# the difference between Dividend Deposit and Dividend Participated Deposit. #Person2# asks whether he can buy them here. #Person1# says yes and adds that if #Person2# has a current account with them, the insurance premium can be"
+ },
+ {
+  "id": "dev_153",
+  "prediction": "#Person1# offers #Person2# $ 850 per month while #Person2# insists on $ 1050 per month."
+ },
+ {
+  "id": "dev_154",
+  "prediction": "The company cancels the trip to Hong Kong due to the SARS epidemic. #Person2# suggests taking a break and working out instead."
+ },
+ {
+  "id": "dev_155",
+  "prediction": "The couple complains about public transportation."
+ },
+ {
+  "id": "dev_156",
+  "prediction": "#Person2# remembers a story from her first days in China where she was haggling with a sales clerk. She describes the experience as a \"shouting match\" which she found shocking."
+ },
+ {
+  "id": "dev_157",
+  "prediction": "#Person1# goes shopping again after buying new shoes from Nasi."
+ },
+ {
+  "id": "dev_158",
+  "prediction": "Phyllis Seymour answers the phone. She thanks Allan Parker for his help last week."
+ },
+ {
+  "id": "dev_159",
+  "prediction": "Mike asks his friend about nanometer. Person2 explains it is a length scale which is one billionth of a meter."
+ },
+ {
+  "id": "dev_16",
+  "prediction": "#Person2# is disappointed after being rejected from his job application."
+ },
+ {
+  "id": "dev_160",
+  "prediction": "#Person1# suggests that #Person2# should learn to use a computer program to mix music instead of learning to play an instrument."
+ },
+ {
+  "id": "dev_161",
+  "prediction": "#Person2# tells #Person1# where to buy textbooks and offers to help him buy them if he comes tomorrow."
+ },
+ {
+  "id": "dev_162",
+  "prediction": "#Person1# decides to sky dive despite #Person2#'s warning."
+ },
+ {
+  "id": "dev_163",
+  "prediction": "Emily talks about her difficult work situation with her boss."
+ },
+ {
+  "id": "dev_164",
+  "prediction": "The patient has his blood drawn by the nurse."
+ },
+ {
+  "id": "dev_165",
+  "prediction": "The customer does not want the product because it has no pockets."
+ },
+ {
+  "id": "dev_166",
+  "prediction": "#Person1# shows #Person2# different styles of pullovers."
+ },
+ {
+  "id": "dev_167",
+  "prediction": "#Person2# accepts #Person1#'s offer of 5, 000 yuan per month."
+ },
+ {
+  "id": "dev_168",
+  "prediction": "#Person1# and #Person2# discuss giving a meaningful gift for Christmas."
+ },
+ {
+  "id": "dev_169",
+  "prediction": "#Person1# waits for his president to lower gas prices while #Person2# rides the bus."
+ },
+ {
+  "id": "dev_17",
+  "prediction": "Sara finishes packing and asks her father for help. Her father reminds her to bring his important documents and medications. He also gives her advice on traveling safely."
+ },
+ {
+  "id": "dev_170",
+  "prediction": "#Person1# asks #Person2# to help him prepare for his presentation."
+ },
+ {
+  "id": "dev_171",
+  "prediction": "#Person2# has applied for a loan of 20, 000 RMB. He needs to provide his documents including his residency permit, occupation and salary details."
+ },
+ {
+  "id": "dev_172",
+  "prediction": "The woman works as a stewardess. She loves the sky and enjoys working with people. She has two years of nursing experience."
+ },
+ {
+  "id": "dev_173",
+  "prediction": "Vicky has worked as a secretary for two years. She enjoys working with others."
+ },
+ {
+  "id": "dev_174",
+  "prediction": "#Person2# thinks he has three close friends from his past. He likes people who are honest, dedicated and have integrity."
+ },
+ {
+  "id": "dev_175",
+  "prediction": "#Person2# suggests managers should privately talk with employees who perform unsatisfactorily."
+ },
+ {
+  "id": "dev_176",
+  "prediction": "#Person2# advises #Person1# to read newspapers for information on renting rooms."
+ },
+ {
+  "id": "dev_177",
+  "prediction": "#Person1# buys two tickets for Dark and Stormy Night on Saturday."
+ },
+ {
+  "id": "dev_178",
+  "prediction": "#Person2# asks #Person1# to fix her cousin's bike so she can ride it. #Person1# suggests she should consider getting a different bike instead."
+ },
+ {
+  "id": "dev_179",
+  "prediction": "#Person1# suggests a penthouse room for #Person2#."
+ },
+ {
+  "id": "dev_18",
+  "prediction": "A woman asks a hotel staff member to keep her luggage until 6 pm. The staff member fills out a form and gives the woman a tag."
+ },
+ {
+  "id": "dev_180",
+  "prediction": "#Person1# books a flight to Berlin for #Person2#."
+ },
+ {
+  "id": "dev_181",
+  "prediction": "The speaker bought a print from the Museum of Modern Art in New York."
+ },
+ {
+  "id": "dev_182",
+  "prediction": "#Person2# has limited freedom due to his age restrictions from his parents."
+ },
+ {
+  "id": "dev_183",
+  "prediction": "#Person2# writes an article about a trip he took to the Amazon. He hopes to sell it to a news service."
+ },
+ {
+  "id": "dev_184",
+  "prediction": "Rick is going to Brazil to work for a month. His sister adores him and he promises to buy her presents."
+ },
+ {
+  "id": "dev_185",
+  "prediction": "The woman asks her son for a Father's Day gift. Her son suggests a wallet, but his mother thinks it's too expensive. She then suggests a brown leather wallet for $25.99, but her son still can't afford it. Finally, her son decides to buy a tie"
+ },
+ {
+  "id": "dev_186",
+  "prediction": "#Person1# suggests sharing a taxi with #Person2#."
+ },
+ {
+  "id": "dev_187",
+  "prediction": "#Person1# asks for utensils while eating. #Person2# tells them to use bread as a spoon. #Person3# says he studies international law and business. #Person2# mentions her family owns a firm. #Person1# compliments the food. #Person3# expresses"
+ },
+ {
+  "id": "dev_188",
+  "prediction": "#Person1# orders a custom made skirt from #Person2#. The price is 20 yuan."
+ },
+ {
+  "id": "dev_189",
+  "prediction": "Isabelle doesn't want to teach and thinks that Isabelle is wasting time by trying to teach."
+ },
+ {
+  "id": "dev_19",
+  "prediction": "#Person2# has to rework #Person1#'s presentation."
+ },
+ {
+  "id": "dev_190",
+  "prediction": "#Person2# studies Japanese in the Eastern Asian Language Department. #Person2# thinks the literature course is very helpful."
+ },
+ {
+  "id": "dev_191",
+  "prediction": "The patient has his blood drawn by the nurse."
+ },
+ {
+  "id": "dev_192",
+  "prediction": "The hat parade takes place every year on the first Saturday in May."
+ },
+ {
+  "id": "dev_193",
+  "prediction": "#Person1# complains about #Person2# spending time opening and closing the door. #Person2# apologizes and promises to fix the problem."
+ },
+ {
+  "id": "dev_194",
+  "prediction": "Mark grew up in Calgary, Alberta before moving to Montreal where he spent his first 4 years. He enjoyed reading books during his childhood. His first trip abroad was to Liverpool when he was 14."
+ },
+ {
+  "id": "dev_195",
+  "prediction": "David tells his friend about a terrible day he had while skateboarding in the park."
+ },
+ {
+  "id": "dev_196",
+  "prediction": "Tommy lost his cellphone which he found stolen by a stranger."
+ },
+ {
+  "id": "dev_197",
+  "prediction": "The speaker tries to convince the other person to buy a table they like, but the other person doesn't agree."
+ },
+ {
+  "id": "dev_198",
+  "prediction": "Mabel Hotel offers rooms suitable for a group of 200 people."
+ },
+ {
+  "id": "dev_199",
+  "prediction": "The bicycle has many advantages such as being inexpensive, easy to use, safe, and doesn't break down easily."
+ },
+ {
+  "id": "dev_2",
+  "prediction": "#Person2# has switched from unhealthy foods to fruits, vegetables, and baked chicken."
+ },
+ {
+  "id": "dev_20",
+  "prediction": "#Person1# says that drinking beer makes him/her sound better when singing. #Person2# suggests that drinking beer might help someone learn a new language."
+ },
+ {
+  "id": "dev_200",
+  "prediction": "Sam suggests that #Person1# goes to Rachel's pet store where he/she can find exotic pets."
+ },
+ {
+  "id": "dev_201",
+  "prediction": "The speaker asks about difficulties in doing business in China due to incomplete laws. The listener assures him that they have no problems with their Chinese partners and that the Chinese government is working on improving its laws."
+ },
+ {
+  "id": "dev_202",
+  "prediction": "#Person1# asks #Person2# to change the channel from the current one which has lots of ads to another channel. #Person2# agrees to change the channel."
+ },
+ {
+  "id": "dev_203",
+  "prediction": "The customer asks for his bill after he notices a double charge. The waiter checks the bill."
+ },
+ {
+  "id": "dev_204",
+  "prediction": "Christopher is fed up with his job and plans to spend the weekend at the beach. He invites his friends to join him. They decide to learn how to surf together."
+ },
+ {
+  "id": "dev_205",
+  "prediction": "Doris declines to go to Helen Mall because she is broke."
+ },
+ {
+  "id": "dev_206",
+  "prediction": "#Person1# asks for help from #Person2# regarding the office party. #Person2# suggests splitting the work into food and entertainment. #Person1# prefers American food while #Person2# likes a DJ."
+ },
+ {
+  "id": "dev_207",
+  "prediction": "The pharmacist explains the procedure of getting a prescription filled."
+ },
+ {
+  "id": "dev_208",
+  "prediction": "#Person1# asks his mother permission to watch TV. She says no more today. #Person1# goes to bed after taking out his book."
+ },
+ {
+  "id": "dev_209",
+  "prediction": "The police officer tickets #Person1# for speeding."
+ },
+ {
+  "id": "dev_21",
+  "prediction": "Miss Qi feels much better after her endoscopy. She thanks #Person1# for bringing her magazines."
+ },
+ {
+  "id": "dev_210",
+  "prediction": "Alan's sister was admitted to the hospital last week after having a car accident. Now Alan's only family member is deceased."
+ },
+ {
+  "id": "dev_211",
+  "prediction": "John and #Person1# talk about each other's lives. #Person2# invites #Person1# to shop together."
+ },
+ {
+  "id": "dev_212",
+  "prediction": "Vince suspects someone from WebTracker is spying on them."
+ },
+ {
+  "id": "dev_213",
+  "prediction": "#Person2# suggests they watch a horror movie together."
+ },
+ {
+  "id": "dev_214",
+  "prediction": "#Person1# asks #Person2# to consider giving him a raise. #Person2# suggests he should also take on extra responsibilities."
+ },
+ {
+  "id": "dev_215",
+  "prediction": "Carole lied to her about why she missed the movie."
+ },
+ {
+  "id": "dev_216",
+  "prediction": "#Person2# cannot smoke because he has no vision."
+ },
+ {
+  "id": "dev_217",
+  "prediction": "#Person1# invites #Person2# to eat dumplings. #Person2# suggests trying Mongolian hot pot instead. #Person1# declines due to spiciness. #Person2# recommends Yuanyang pot which serves non-spicy soup bases. #Person1# decides to"
+ },
+ {
+  "id": "dev_218",
+  "prediction": "#Person1# helps #Person2# with the washing up. #Person2# asks #Person1# to peel the onions and wash them."
+ },
+ {
+  "id": "dev_219",
+  "prediction": "Ralph expresses concern about traveling in space due to past disasters. Person 2 reassures him that these risks are minimal compared to earlier forms of transportation."
+ },
+ {
+  "id": "dev_22",
+  "prediction": "Amy feels sick from the cold weather."
+ },
+ {
+  "id": "dev_220",
+  "prediction": "#Person2# thinks #Person1# should choose another coffee table because it does not match the color of their room and it gets dirty easily."
+ },
+ {
+  "id": "dev_221",
+  "prediction": "#Person2# asks for an eye shadow. #Person1# shows her several options before finding the perfect shade."
+ },
+ {
+  "id": "dev_222",
+  "prediction": "#Person1# congratulates #Person2# on his award. #Person2# feels surprised by the recognition."
+ },
+ {
+  "id": "dev_223",
+  "prediction": "#Person1# has not received his credit card bill yet. #Person2# suggests he contact his post office."
+ },
+ {
+  "id": "dev_224",
+  "prediction": "#Person1# pays the bill which includes the doctor's fee and the cost for a 3-day supply of medicine. #Person2# gives #Person1# a certificate to get reimbursed."
+ },
+ {
+  "id": "dev_225",
+  "prediction": "#Person1# finds an apartment advertised in the newspaper. #Person2# is impressed by its affordability."
+ },
+ {
+  "id": "dev_226",
+  "prediction": "#Person2# asks #Person1# to pack her parcel in a proper strong box. #Person1# tells #Person2# to write down her return address."
+ },
+ {
+  "id": "dev_227",
+  "prediction": "#Person1# accepts the working conditions offered by #Person2#."
+ },
+ {
+  "id": "dev_228",
+  "prediction": "#Person2# wants to join #Person1# for the exhibition of Picasso's paintings. However, they cannot afford a car due to the strike and high taxi prices."
+ },
+ {
+  "id": "dev_229",
+  "prediction": "#Person1# and #Person2# met online after turning thirty. They chat about books and music."
+ },
+ {
+  "id": "dev_23",
+  "prediction": "The customer orders food from the restaurant."
+ },
+ {
+  "id": "dev_230",
+  "prediction": "The restaurant owner refuses to accommodate the customer due to lack of space."
+ },
+ {
+  "id": "dev_231",
+  "prediction": "Bobby has a severe pain in his right foot which he cannot walk due to its size and temperature. He needs to go to the lab to get blood tests done."
+ },
+ {
+  "id": "dev_232",
+  "prediction": "Tom works at a supermarket while Sally does yard work."
+ },
+ {
+  "id": "dev_233",
+  "prediction": "The speaker lists four ugly women from ancient China."
+ },
+ {
+  "id": "dev_234",
+  "prediction": "#Person1# feels sick due to allergies. #Person2# thinks #Person1# has an allergy to cats."
+ },
+ {
+  "id": "dev_235",
+  "prediction": "#Person1# asks #Person2# to hurry up because they want to watch the movie. #Person2# complains about #Person1# being impatient and unresponsive."
+ },
+ {
+  "id": "dev_236",
+  "prediction": "#Person1# buys a pan from #Person2#."
+ },
+ {
+  "id": "dev_237",
+  "prediction": "#Person1# asks #Person2# about his/her family members."
+ },
+ {
+  "id": "dev_238",
+  "prediction": "The Johnsons are on their way back. #Person1# invites them for brunch."
+ },
+ {
+  "id": "dev_239",
+  "prediction": "Lincoln makes a reservation at Capital Hotel."
+ },
+ {
+  "id": "dev_24",
+  "prediction": "#Person1# plans to take his annual vacation later this month while #Person2# has yet to take his."
+ },
+ {
+  "id": "dev_240",
+  "prediction": "The customer orders a chef's salad, steak, peas and carrots, potatoes and boiled."
+ },
+ {
+  "id": "dev_241",
+  "prediction": "#Person2# lost his wallet and keys while trying to catch a cab."
+ },
+ {
+  "id": "dev_242",
+  "prediction": "#Person2# says he doesn't like watching soccer matches because he thinks there aren't enough goals."
+ },
+ {
+  "id": "dev_243",
+  "prediction": "Tony Chan reserves a room at the Park Hotel."
+ },
+ {
+  "id": "dev_244",
+  "prediction": "Phil Taylor tells reporter about his experience when he fried chips and caused a fire."
+ },
+ {
+  "id": "dev_245",
+  "prediction": "The customer cancels his reservation due to starting a new job soon. The hotel offers him a free room for the next month if he books a room for two days."
+ },
+ {
+  "id": "dev_246",
+  "prediction": "#Person2# works as a music teacher and has experience in answering phones and sending emails. She is an early riser who prefers less traffic. She has references from her previous job and a professor."
+ },
+ {
+  "id": "dev_247",
+  "prediction": "#Person1# thinks dogs are better than cats. #Person2# doesn't want to get a pet yet."
+ },
+ {
+  "id": "dev_248",
+  "prediction": "#Person1# asks #Person2# to watch a film at the Globe Theatre."
+ },
+ {
+  "id": "dev_249",
+  "prediction": "#Person2# became a cameraman after watching a biography of a famous cameraman. He works mostly with students and film academy members who he finds very interesting."
+ },
+ {
+  "id": "dev_25",
+  "prediction": "The waiter brings #Person1# some paper napkins after he spills his wine."
+ },
+ {
+  "id": "dev_250",
+  "prediction": "Mrs. Wang refuses to lower her price further."
+ },
+ {
+  "id": "dev_251",
+  "prediction": "#Person2# buys paper cuts from #Person1#."
+ },
+ {
+  "id": "dev_252",
+  "prediction": "Jane asks #Person2# to meet her at 1:30 PM after #Person2# 's lunch meeting."
+ },
+ {
+  "id": "dev_253",
+  "prediction": "#Person2# buys a new refrigerator from #Person1#."
+ },
+ {
+  "id": "dev_254",
+  "prediction": "#Person1# argues that computers help children develop thinking skills while #Person2# disagrees, saying that computers make it difficult for children to learn basic skills."
+ },
+ {
+  "id": "dev_255",
+  "prediction": "George and #Person2# decide to climb the Great Wall. They discuss the history of the wall."
+ },
+ {
+  "id": "dev_256",
+  "prediction": "The bread and cheese deli delivers orders over $ 15."
+ },
+ {
+  "id": "dev_257",
+  "prediction": "The 7:59 train arrives at 9:36. The 7:10 and 7:40 trains arrive at 7:10 and 7:40 respectively. A saver return costs 9 pounds while an ordinary return costs 16 pounds."
+ },
+ {
+  "id": "dev_258",
+  "prediction": "#Person2# works in a law firm and has no previous experience. #Person1# offers him a position with a monthly salary of 3000."
+ },
+ {
+  "id": "dev_259",
+  "prediction": "WebTracker employee #Person2# tricks #Person1# by using his own notebook."
+ },
+ {
+  "id": "dev_26",
+  "prediction": "#Person2# cannot send the instruction book via email due to network issues."
+ },
+ {
+  "id": "dev_260",
+  "prediction": "#Person1# enjoys playing video games alone while #Person2# thinks it's good to stay at home sometimes."
+ },
+ {
+  "id": "dev_261",
+  "prediction": "#Person2# invites #Person1# to take a walk around the pond and into the woods."
+ },
+ {
+  "id": "dev_262",
+  "prediction": "#Person1# and #Person2# talk about visiting Beijing together. They discuss the advantages and disadvantages of traveling by subway."
+ },
+ {
+  "id": "dev_263",
+  "prediction": "#Person2# works overtime due to a big project given by his boss. He hopes he gets promoted."
+ },
+ {
+  "id": "dev_264",
+  "prediction": "#Person2# likes dancing while #Person1# enjoys gardening."
+ },
+ {
+  "id": "dev_265",
+  "prediction": "#Person2# says they don't have many plans this weekend while #Person1# hasn't made up his mind yet."
+ },
+ {
+  "id": "dev_266",
+  "prediction": "#Person2# recommends the cheaper option over the expensive one."
+ },
+ {
+  "id": "dev_267",
+  "prediction": "The couple enjoys the beauty of the botanical garden."
+ },
+ {
+  "id": "dev_268",
+  "prediction": "The interviewer asks #Person2# to call back after the interview."
+ },
+ {
+  "id": "dev_269",
+  "prediction": "#Person2# invites #Person1# to the conference next week. #Person2# asks #Person1# where to put the clients. #Person1# suggests the Holiday Inn. #Person2# prefers the Shangri-La Hotel. #Person1# asks #Person2#"
+ },
+ {
+  "id": "dev_27",
+  "prediction": "Bill goes downtown with #Person1# to buy a new filing cabinet and other stationery items."
+ },
+ {
+  "id": "dev_270",
+  "prediction": "#Person2# tells #Person1# that he passed his driving test."
+ },
+ {
+  "id": "dev_271",
+  "prediction": "The museum charges $ 10 for students who receive a 50% discount."
+ },
+ {
+  "id": "dev_272",
+  "prediction": "#Person2# tells #Person1# where to find the bus stop."
+ },
+ {
+  "id": "dev_273",
+  "prediction": "The passengers got off the bus too early."
+ },
+ {
+  "id": "dev_274",
+  "prediction": "The landlord offers to arrange a month-to-month rental agreement."
+ },
+ {
+  "id": "dev_275",
+  "prediction": "#Person1# checks in by getting a boarding pass at the counter."
+ },
+ {
+  "id": "dev_276",
+  "prediction": "Miss Li describes her career goal of working towards a senior management position. She mentions that she has experience in a similar role and enjoys the work."
+ },
+ {
+  "id": "dev_277",
+  "prediction": "The customer asks for internet installation service. The installer says they cannot come until Wednesday. The customer then requests Thursday and Saturday. The installer finally agrees to come on Saturday at 11am."
+ },
+ {
+  "id": "dev_278",
+  "prediction": "#Person1# threatens #Person2# with eviction if they stay past curfew again."
+ },
+ {
+  "id": "dev_279",
+  "prediction": "#Person1# complains about the taste of the soup. #Person2# tells #Person1# to calm down and eat his soup."
+ },
+ {
+  "id": "dev_28",
+  "prediction": "#Person2# recommends drinking warm and fresh water first thing in the morning and yogurt daily."
+ },
+ {
+  "id": "dev_280",
+  "prediction": "#Person1# and #Person2# discuss the differences between chess and xiangqi."
+ },
+ {
+  "id": "dev_281",
+  "prediction": "#Person1# and #Person2# meet again unexpectedly. They agree to shop together on Saturday morning."
+ },
+ {
+  "id": "dev_282",
+  "prediction": "#Person2# suggests renting a handbag from Handbag Hire instead of buying one. The rental costs less than buying one."
+ },
+ {
+  "id": "dev_283",
+  "prediction": "Elsa Tobin sits next to Mike Gerard Hogan who is from New York."
+ },
+ {
+  "id": "dev_284",
+  "prediction": "Jennifer Benzes talks about her experience with divorce and how it affects children. She believes that divorce is the best option for most couples."
+ },
+ {
+  "id": "dev_285",
+  "prediction": "Tina cannot attend the band practice because her guitar broke earlier in the month."
+ },
+ {
+  "id": "dev_286",
+  "prediction": "#Person2# plans to work in genetic research. #Person1# thinks it's a good field."
+ },
+ {
+  "id": "dev_287",
+  "prediction": "#Person1# orders a Cuervo Gold margarita for #Person2#."
+ },
+ {
+  "id": "dev_288",
+  "prediction": "#Person1# asks #Person2# to teach his friend how to read. #Person2# says yes, but first they should learn English."
+ },
+ {
+  "id": "dev_289",
+  "prediction": "Veronica refuses to marry Steven."
+ },
+ {
+  "id": "dev_29",
+  "prediction": "The bride and groom are getting married soon."
+ },
+ {
+  "id": "dev_290",
+  "prediction": "The patient has to undress and stand still while having a chest X-ray taken."
+ },
+ {
+  "id": "dev_291",
+  "prediction": "#Person1# and #Person2# discuss the hot weather and decide to drink Coors Light."
+ },
+ {
+  "id": "dev_292",
+  "prediction": "#Person1# complains about her appearance after shopping at a vintage clothing store."
+ },
+ {
+  "id": "dev_293",
+  "prediction": "#Person2#'s son drowned while swimming with his father and his son. Henry, who took swimming lessons, saved his son from drowning."
+ },
+ {
+  "id": "dev_294",
+  "prediction": "#Person2# prefers to do his own housework while #Person1# suggests hiring someone else."
+ },
+ {
+  "id": "dev_295",
+  "prediction": "#Person2# suggests #Person1# goes to Jimmy's garage where he has a good reputation for fixing older cars."
+ },
+ {
+  "id": "dev_296",
+  "prediction": "#Person2# plans to visit Tate Modern today instead of the London Eye."
+ },
+ {
+  "id": "dev_297",
+  "prediction": "Mrs. Brandon lost her job and her students are nervous about the final."
+ },
+ {
+  "id": "dev_298",
+  "prediction": "#Person2# plays computer games all night long."
+ },
+ {
+  "id": "dev_299",
+  "prediction": "Bill refuses Sue's offer of cake because he has a diet problem. He invites Sue to his party instead."
+ },
+ {
+  "id": "dev_3",
+  "prediction": "#Person2# believes in UFOs and claims he can see them in his dreams. He says aliens from the outer space want to make friends with humans."
+ },
+ {
+  "id": "dev_30",
+  "prediction": "#Person1# and #Person2# decide to take a break after they realize they both feel tired from studying all night."
+ },
+ {
+  "id": "dev_300",
+  "prediction": "The speaker and listener discuss the route they will take during their cross-country journey."
+ },
+ {
+  "id": "dev_301",
+  "prediction": "#Person1# admits he cares too much about details and strives for perfection."
+ },
+ {
+  "id": "dev_302",
+  "prediction": "The couple decides to travel by train. They decide to buy return tickets instead of single ones."
+ },
+ {
+  "id": "dev_303",
+  "prediction": "#Person1# has allergies to alcohol. #Person2# gets a severe allergic reaction when he drinks alcohol."
+ },
+ {
+  "id": "dev_304",
+  "prediction": "The passengers board the train."
+ },
+ {
+  "id": "dev_305",
+  "prediction": "#Person2# explains that #Person1#'s athlete took steroids to make him stronger and faster."
+ },
+ {
+  "id": "dev_306",
+  "prediction": "#Person1# asks #Person2# to watch a Western on another channel. #Person2# says he doesn't want to watch it since he wanted to watch the football game. #Person1# suggests they watch a quiz show instead."
+ },
+ {
+  "id": "dev_307",
+  "prediction": "#Person2# asks #Person1# to keep his luggage while he stays in New York. #Person1# informs him that they cannot check the luggage through to London."
+ },
+ {
+  "id": "dev_308",
+  "prediction": "#Person1# invites #Person2# to watch a live football game. They decide to buy drinks and desserts."
+ },
+ {
+  "id": "dev_309",
+  "prediction": "The landlord asks for $ 1050 per month while the tenant demands less."
+ },
+ {
+  "id": "dev_31",
+  "prediction": "#Person1# asks #Person2# for books on genetic engineering. #Person2# says they don't have any left. #Person1# decides to return another time."
+ },
+ {
+  "id": "dev_310",
+  "prediction": "#Person1# asks #Person2# what kind of music they listen to. #Person2# says they mostly listen to classical music. #Person1# mentions that he likes pop music. #Person2# explains that he became interested in classical music after starting to play the piano."
+ },
+ {
+  "id": "dev_311",
+  "prediction": "Perfect Getaway Tours offers a variety of packages including beach trips, wilderness tours, countryside stays, and spa retreats. #Person2# chooses a countryside stay and requests a horseback ride, fishing, and visits to a vineyard."
+ },
+ {
+  "id": "dev_312",
+  "prediction": "Wang Mei buys a dress from a store near her school. She gives it to #Person2#."
+ },
+ {
+  "id": "dev_313",
+  "prediction": "#Person2# has finished styling #Person1#'s hair."
+ },
+ {
+  "id": "dev_314",
+  "prediction": "#Person1# and #Person2# decide to take a walk in the park."
+ },
+ {
+  "id": "dev_315",
+  "prediction": "#Person2# majors in Japanese and thinks the literature course is very helpful."
+ },
+ {
+  "id": "dev_316",
+  "prediction": "#Person1# invites #Person2# to join them on vacation."
+ },
+ {
+  "id": "dev_317",
+  "prediction": "#Person1# invites #Person2# into his home. #Person2# brings him a bottle of wine. #Person1# offers #Person2# a glass of red wine. #Person2# asks how many guests are coming for dinner tonight. #Person1# informs #Person"
+ },
+ {
+  "id": "dev_318",
+  "prediction": "#Person1# invites #Person2# to try Sichuan Hotpot. #Person2# says yes."
+ },
+ {
+  "id": "dev_319",
+  "prediction": "#Person2# has a bachelor's degree in business administration with a specialization in information management and a master's degree in consumer behavior. He currently works as a customer support manager at Oracle."
+ },
+ {
+  "id": "dev_32",
+  "prediction": "The bus ride to the National Library of China lasts about a quarter of an hour."
+ },
+ {
+  "id": "dev_320",
+  "prediction": "Room service has run into problems and cannot deliver food immediately."
+ },
+ {
+  "id": "dev_321",
+  "prediction": "A traffic officer gives a ticket to a driver who did not follow the rules."
+ },
+ {
+  "id": "dev_322",
+  "prediction": "#Person1# asks #Person2# to get on the bus quickly while #Person2# has no money for a ticket."
+ },
+ {
+  "id": "dev_323",
+  "prediction": "Jack meets his new neighbors. They tell him where he can buy groceries and wash clothes."
+ },
+ {
+  "id": "dev_324",
+  "prediction": "#Person2# exercises every day to keep fit and improve his memory."
+ },
+ {
+  "id": "dev_325",
+  "prediction": "The bus tour has been cancelled due to a delay."
+ },
+ {
+  "id": "dev_326",
+  "prediction": "The customer asks for information about warranties offered by the store and the manufacturer. The salesperson explains both policies and provides instructions on how to obtain the manufacturer's warranty."
+ },
+ {
+  "id": "dev_327",
+  "prediction": "#Person1# goes to IKEA to buy a new bedroom set."
+ },
+ {
+  "id": "dev_328",
+  "prediction": "#Person2# tells #Person1# he has high blood pressure due to overworking. #Person2# advises #Person1# to reduce his workload and eat less bread and potatoes while exercising more."
+ },
+ {
+  "id": "dev_329",
+  "prediction": "#Person2# offers #Person1# a trial order with payment terms. #Person1# refuses."
+ },
+ {
+  "id": "dev_33",
+  "prediction": "Mrs. Brandon tells #Person1# that her students are nervous about their final test."
+ },
+ {
+  "id": "dev_330",
+  "prediction": "Martin asks #Person1# where his physics book is. #Person1# suggests borrowing #Person2#'s book instead. They agree to meet at lunchtime."
+ },
+ {
+  "id": "dev_331",
+  "prediction": "David Parker calls to inquire about an apartment advertised in the paper. The apartment is on Montreal Road, has a living room, a kitchen, a bathroom and a balcony. It is furnished with sofas, a dining table, chairs and some appliances. The rent is $500 per month, including"
+ },
+ {
+  "id": "dev_332",
+  "prediction": "Barbara returns from her trip to Milan and Florence. She has 20 pairs of shoes in her suitcase."
+ },
+ {
+  "id": "dev_333",
+  "prediction": "#Person1# asks #Person2# to lend her $ 50 so she can return the raincoat and buy a leather jacket."
+ },
+ {
+  "id": "dev_334",
+  "prediction": "#Person1# and #Person2# are buying groceries when #Person2# throws the steaks out on the ground outside."
+ },
+ {
+  "id": "dev_335",
+  "prediction": "The speaker has a busy schedule including meetings, lunches, product exhibitions, classes, and a family party."
+ },
+ {
+  "id": "dev_336",
+  "prediction": "#Person1# sets his alarm for 11am but mistakenly thinks it's 10:30am."
+ },
+ {
+  "id": "dev_337",
+  "prediction": "#Person1# orders a suit from #Person2#. #Person2# makes his measurements and gives him a receipt."
+ },
+ {
+  "id": "dev_338",
+  "prediction": "#Person1# and #Person2# talk about their education. #Person1# plans to apply to several universities and #Person2# suggests #Person1# look for financial aid."
+ },
+ {
+  "id": "dev_339",
+  "prediction": "#Person2# explains the company policy regarding cell phones during work."
+ },
+ {
+  "id": "dev_34",
+  "prediction": "John Keat visits Dr. Anderson's office to seek medical advice regarding his ringing in the ears."
+ },
+ {
+  "id": "dev_340",
+  "prediction": "#Person2# bought a laptop which has a wireless internet connection. She uses it to surf the web and edit pictures."
+ },
+ {
+  "id": "dev_341",
+  "prediction": "The news reports on natural disasters in Australia, Africa, Iran, and other places."
+ },
+ {
+  "id": "dev_342",
+  "prediction": "The couple orders food from a restaurant. They both choose steak dishes."
+ },
+ {
+  "id": "dev_343",
+  "prediction": "John buys an ad-blocking app for his computer."
+ },
+ {
+  "id": "dev_344",
+  "prediction": "#Person2# explains that there are 4 kinds of tea based on processing methods. #Person1# asks about the health benefits of different kinds of tea."
+ },
+ {
+  "id": "dev_345",
+  "prediction": "#Person2# tells #Person1# they are on time and that rush hour is almost over. #Person2# asks #Person1# to call the restaurant to ask where they should park their car."
+ },
+ {
+  "id": "dev_346",
+  "prediction": "#Person1# buys a round bottle to keep his fish. #Person2# suggests getting a tank instead."
+ },
+ {
+  "id": "dev_347",
+  "prediction": "Peter asks Mary for help with his math homework. They agree to meet up after dinner."
+ },
+ {
+  "id": "dev_348",
+  "prediction": "Joe plans to stay at home while Alexia is going to travel with her family."
+ },
+ {
+  "id": "dev_349",
+  "prediction": "Lisa drives to work while Net prefers taking the train."
+ },
+ {
+  "id": "dev_35",
+  "prediction": "The hiking group starts a 2-hour hike from sea level to a few hills. #Person2# is excited and eager to race #Person1#."
+ },
+ {
+  "id": "dev_350",
+  "prediction": "#Person2# withdraws 10, 000 RMB from his bank account."
+ },
+ {
+  "id": "dev_351",
+  "prediction": "#Person2# asks #Person1# to fix the printer themselves since #Person2# doesn't know how to do it."
+ },
+ {
+  "id": "dev_352",
+  "prediction": "Mr. Smith proposes allowing clients to join the purchase agreement."
+ },
+ {
+  "id": "dev_353",
+  "prediction": "Mr. Stern makes a reservation through the travel agency. He gets his ticket and pays for them."
+ },
+ {
+  "id": "dev_354",
+  "prediction": "#Person1# offers to help #Person2# light his cigarette while #Person2# is on duty."
+ },
+ {
+  "id": "dev_355",
+  "prediction": "The scooter is small, easy to operate, foldable and easy to carry."
+ },
+ {
+  "id": "dev_356",
+  "prediction": "The weather is pleasant in autumn, while winter is harsh and rainy."
+ },
+ {
+  "id": "dev_357",
+  "prediction": "Alice is late because she missed her bus and got caught in traffic."
+ },
+ {
+  "id": "dev_358",
+  "prediction": "The couple decides to buy tickets from scalpers despite being disappointed by the long queue."
+ },
+ {
+  "id": "dev_359",
+  "prediction": "The librarian refuses to allow #Person2# to check out a magazine."
+ },
+ {
+  "id": "dev_36",
+  "prediction": "Gary asks Caroline to marry him after his first date."
+ },
+ {
+  "id": "dev_360",
+  "prediction": "Mary says goodbye to her friends before returning to the US."
+ },
+ {
+  "id": "dev_361",
+  "prediction": "Trina accepts Jared's proposal."
+ },
+ {
+  "id": "dev_362",
+  "prediction": "Ethan has a bad day at work after sleeping through his alarm and being fired by his boss."
+ },
+ {
+  "id": "dev_363",
+  "prediction": "Monica plans to stay inside after the sandstorm ends to clean her apartment."
+ },
+ {
+  "id": "dev_364",
+  "prediction": "#Person1# suggests asking Elaine out on a date, while #Person2# refuses."
+ },
+ {
+  "id": "dev_365",
+  "prediction": "Helen is studying economics at Chicago University."
+ },
+ {
+  "id": "dev_366",
+  "prediction": "#Person1# invites #Person2# to his party. #Person2# accepts and asks for some chairs."
+ },
+ {
+  "id": "dev_367",
+  "prediction": "#Person2# asks #Person1# for a banker's draft to send to New Delhi."
+ },
+ {
+  "id": "dev_368",
+  "prediction": "The speaker shows how to use the powder, eye-drops and ointment."
+ },
+ {
+  "id": "dev_369",
+  "prediction": "#Person1# bought a car from a car club. #Person2# thinks it sounds cool."
+ },
+ {
+  "id": "dev_37",
+  "prediction": "#Person2# asks for a spare room while #Person1# offers a three-bedroom flat."
+ },
+ {
+  "id": "dev_370",
+  "prediction": "#Person1# orders a double filet steak from #Person2#."
+ },
+ {
+  "id": "dev_371",
+  "prediction": "The guest asks for a new room due to an unworking air conditioner. The staff informs them that they will have to wait until maintenance is done."
+ },
+ {
+  "id": "dev_372",
+  "prediction": "#Person2# speaks fluent English after receiving oral English training and passing CET-6 and GRE."
+ },
+ {
+  "id": "dev_373",
+  "prediction": "#Person1# asks for an estimate of the cost of an order of 100 units. #Person2# says they cannot provide an estimate until they know the size of the order."
+ },
+ {
+  "id": "dev_374",
+  "prediction": "The housekeeper informs #Person1# that they will clean up his room immediately."
+ },
+ {
+  "id": "dev_375",
+  "prediction": "#Person1# asks #Person2# for help finding a cheap plane ticket to China. #Person2# suggests using the internet."
+ },
+ {
+  "id": "dev_376",
+  "prediction": "#Person1# asks #Person2# to get her a pair of black shoes similar to hers. #Person2# says that they no longer have such shoes in stock."
+ },
+ {
+  "id": "dev_377",
+  "prediction": "#Person2# gives #Person1# a \"Dilbert\" tie which has a wire inside."
+ },
+ {
+  "id": "dev_378",
+  "prediction": "The speaker welcomes the visitor who has arrived in Australia."
+ },
+ {
+  "id": "dev_379",
+  "prediction": "#Person2# buys a shirt from #Person1#."
+ },
+ {
+  "id": "dev_38",
+  "prediction": "John Cruise registers a complaint against Sound and Vision over damage to his video recorder."
+ },
+ {
+  "id": "dev_380",
+  "prediction": "#Person2# buys new shoes from #Person1#."
+ },
+ {
+  "id": "dev_381",
+  "prediction": "#Person2# reminds #Person1# that his son is often late for school."
+ },
+ {
+  "id": "dev_382",
+  "prediction": "The woman has a bad cold. She should get out of the office as regularly as possible."
+ },
+ {
+  "id": "dev_383",
+  "prediction": "David has just lost his job and is considering opening a dance school."
+ },
+ {
+  "id": "dev_384",
+  "prediction": "#Person1# and #Person2# talk about each other's lives."
+ },
+ {
+  "id": "dev_385",
+  "prediction": "#Person2# recommends #Person1#'s choice of car based on its size, safety features, and fuel efficiency."
+ },
+ {
+  "id": "dev_386",
+  "prediction": "#Person2# has been working as an auditor for over six years."
+ },
+ {
+  "id": "dev_387",
+  "prediction": "Vicky suggests a different outfit than #Person1#'s original choice."
+ },
+ {
+  "id": "dev_388",
+  "prediction": "#Person2# gives #Person1# a piece of art work."
+ },
+ {
+  "id": "dev_389",
+  "prediction": "#Person1# and #Person2# talk about the end of a marriage built on love."
+ },
+ {
+  "id": "dev_39",
+  "prediction": "#Person1# asks #Person2# for directions to the Rainbow Restaurant. #Person2# gives them."
+ },
+ {
+  "id": "dev_390",
+  "prediction": "Elizabeth speaks French and Spanish fluently. She has experience working with Spanish-speaking customers."
+ },
+ {
+  "id": "dev_391",
+  "prediction": "#Person1# asks for help getting to the Science Museum after being lost for hours. #Person2# directs #Person1# to press a button on a ticket machine, board a train at Platform 4, and get off at State Street Station."
+ },
+ {
+  "id": "dev_392",
+  "prediction": "#Person2# has received the list of guests for the party. #Person1# offers to pick #Person2# up from work."
+ },
+ {
+  "id": "dev_393",
+  "prediction": "#Person2# directs #Person1# to the post office by walking along a road."
+ },
+ {
+  "id": "dev_394",
+  "prediction": "#Person1# plans to travel to Canada by plane and then by boat to Niagara Falls. He also intends to bike around some small fishing villages in Nova Scotia."
+ },
+ {
+  "id": "dev_395",
+  "prediction": "#Person2# feels unhappy because her parents always make decisions without considering her feelings."
+ },
+ {
+  "id": "dev_396",
+  "prediction": "Joe and his family traveled together to a lakeside house with his uncle and aunt. Joe's father drove them, but got tired. They needed bicycles to reach the local shop."
+ },
+ {
+  "id": "dev_397",
+  "prediction": "Nancy Brown books a standard room at the hotel from December 23rd until December 26th."
+ },
+ {
+  "id": "dev_398",
+  "prediction": "The customer returns the gloves because they are too small. The seller offers to exchange the gloves for another pair."
+ },
+ {
+  "id": "dev_399",
+  "prediction": "#Person1# teaches courses in automotive repair. #Person2# registers for the course."
+ },
+ {
+  "id": "dev_4",
+  "prediction": "#Person2# plans to go to the movies this weekend while #Person1# doesn't want to go to school anymore."
+ },
+ {
+  "id": "dev_40",
+  "prediction": "Adam shows #Person1# around his school. The school consists of two parts - junior high and senior high. The senior high school has a new classroom building. There is also a large swimming pool which is only available in summer."
+ },
+ {
+  "id": "dev_400",
+  "prediction": "The company plans to take its accounts system offline for twelve hours this weekend."
+ },
+ {
+  "id": "dev_401",
+  "prediction": "The pharmacy refuses to refill the prescription due to its expiration date."
+ },
+ {
+  "id": "dev_402",
+  "prediction": "#Person2# believes being a working mother is possible by taking care of herself first."
+ },
+ {
+  "id": "dev_403",
+  "prediction": "#Person2# graduated from the Department of Mechanical Engineering and works as a senior mechanical design engineer at CAB Company. He designed a more powerful gasoline engine."
+ },
+ {
+  "id": "dev_404",
+  "prediction": "#Person1# asks #Person2# to take him to the railway station by taxi. #Person2# drives slowly and carefully."
+ },
+ {
+  "id": "dev_405",
+  "prediction": "John asks his wife to buy him a red blouse from the catalogue. She tells him he already has a similar blue blouse."
+ },
+ {
+  "id": "dev_406",
+  "prediction": "#Person2# likes to read literature and economics while #Person1# prefers sleeping."
+ },
+ {
+  "id": "dev_407",
+  "prediction": "#Person1# and #Person2# talk about visiting Beijing together. They discuss the attractions and transportation options available."
+ },
+ {
+  "id": "dev_408",
+  "prediction": "Irene talks to her brother who dated someone last night."
+ },
+ {
+  "id": "dev_409",
+  "prediction": "#Person1# thinks that showbiz stars live a hard life while #Person2# believes that they lead a comfortable life."
+ },
+ {
+  "id": "dev_41",
+  "prediction": "#Person1# asks #Person2# for directions to the central department stall and the national bank. #Person2# gives them."
+ },
+ {
+  "id": "dev_410",
+  "prediction": "#Person1# invites #Person2# to go to the Latin Club on Friday night."
+ },
+ {
+  "id": "dev_411",
+  "prediction": "#Person1# talks about his parents and says he has traits from both of them."
+ },
+ {
+  "id": "dev_412",
+  "prediction": "The basketball game has just begun. The Bulls are leading by a score."
+ },
+ {
+  "id": "dev_413",
+  "prediction": "Billy shows #Person1# how to use an ATM card."
+ },
+ {
+  "id": "dev_414",
+  "prediction": "#Person1# waits on the bus while #Person2# travels by car."
+ },
+ {
+  "id": "dev_415",
+  "prediction": "#Person1# orders food from #Person2#."
+ },
+ {
+  "id": "dev_416",
+  "prediction": "#Person2# asks for a Sharp DVD player. #Person1# says they don't have them anymore but will have them soon."
+ },
+ {
+  "id": "dev_417",
+  "prediction": "The customer cannot use his credit card because it has been declined."
+ },
+ {
+  "id": "dev_418",
+  "prediction": "#Person1# sells subscription packages to various periodicals including cooking magazines, pet care newsletters and more."
+ },
+ {
+  "id": "dev_419",
+  "prediction": "The speaker describes his experience of visiting a flea market in America. He finds it much bigger than he expected and has learned something new about American habits."
+ },
+ {
+  "id": "dev_42",
+  "prediction": "#Person1# tells #Person2# that he has been cheated by someone who pretended to be in need of help."
+ },
+ {
+  "id": "dev_420",
+  "prediction": "#Person2# has difficulty telling his roommates to turn off the Korean soap opera because he doesn't like watching it himself. He suggests telling them they need to sleep or making an agreement for a time when the TV should be turned off. #Person1# shares his experience living in a dorm"
+ },
+ {
+  "id": "dev_421",
+  "prediction": "#Person2# is voting for her favorite candidate."
+ },
+ {
+  "id": "dev_422",
+  "prediction": "The parents buy a new laptop for their daughter."
+ },
+ {
+  "id": "dev_423",
+  "prediction": "At a formal dinner, you should wait for your hostess to put her napkin on her lap before putting yours on your lap."
+ },
+ {
+  "id": "dev_424",
+  "prediction": "#Person1# asks for help finding a ski instructor."
+ },
+ {
+  "id": "dev_425",
+  "prediction": "The woman points out several landmarks including a department store, a theatre, and a post office."
+ },
+ {
+  "id": "dev_426",
+  "prediction": "The waiter finally arrives and serves food."
+ },
+ {
+  "id": "dev_427",
+  "prediction": "#Person2# likes his new job because he gets better pay, shorter commute, training programs and faster task completion."
+ },
+ {
+  "id": "dev_428",
+  "prediction": "Johnny discusses his views on turning the city square into an amusement park with Wendy."
+ },
+ {
+  "id": "dev_429",
+  "prediction": "Micky asks his father for a snack. His father suggests broccoli and carrots but Micky insists on candy."
+ },
+ {
+  "id": "dev_43",
+  "prediction": "#Person1# buys a new pan from #Person2#."
+ },
+ {
+  "id": "dev_430",
+  "prediction": "The passengers decide to take a nap during the delay."
+ },
+ {
+  "id": "dev_431",
+  "prediction": "#Person2# buys a green dress from #Person1#."
+ },
+ {
+  "id": "dev_432",
+  "prediction": "#Person1# helps #Person2# find the book \"Gone with the Wind\" by Margaret Mitchell."
+ },
+ {
+  "id": "dev_433",
+  "prediction": "#Person1# asks #Person2# what time it is. #Person2# tells him it's almost eleven twenty. #Person1# thanks #Person2# and says he has no umbrella. #Person2# offers to lend his umbrella to #Person1#."
+ },
+ {
+  "id": "dev_434",
+  "prediction": "Mary and Ann had planned to go to the beach together but Ann canceled due to her boyfriend making plans."
+ },
+ {
+  "id": "dev_435",
+  "prediction": "#Person1# tells #Person2# that he has never looked at another woman since meeting her."
+ },
+ {
+  "id": "dev_436",
+  "prediction": "#Person1# shows #Person2# a photo of his/her new cat."
+ },
+ {
+  "id": "dev_437",
+  "prediction": "#Person1# buys a watch for #Person2# who is left-handed."
+ },
+ {
+  "id": "dev_438",
+  "prediction": "Rose hopes to have a boy after having three girls in a row."
+ },
+ {
+  "id": "dev_439",
+  "prediction": "#Person1# invites #Person2# to dinner with his friend after he helps her break up with her ex-boyfriend."
+ },
+ {
+  "id": "dev_44",
+  "prediction": "Gary and his girlfriend got mixed up about where they were meeting."
+ },
+ {
+  "id": "dev_440",
+  "prediction": "Susan has cancer of stomach. She lost all her hair after taking atomic cocktail and other medicines."
+ },
+ {
+  "id": "dev_441",
+  "prediction": "The narrator wakes up early to paddle through the wilderness."
+ },
+ {
+  "id": "dev_442",
+  "prediction": "#Person1# pays #Person2# $20, but then realizes he has overcharged him by $2."
+ },
+ {
+  "id": "dev_443",
+  "prediction": "Mary feels sick after catching a cold. She asks her friend for advice."
+ },
+ {
+  "id": "dev_444",
+  "prediction": "#Person1# tells #Person2# a funny joke about a man who brings a car door instead of a suitcase."
+ },
+ {
+  "id": "dev_445",
+  "prediction": "#Person1# informs #Person2# when he/she will arrive at the airport and when they will return."
+ },
+ {
+  "id": "dev_446",
+  "prediction": "Alice is late because she has to work overtime due to a rash."
+ },
+ {
+  "id": "dev_447",
+  "prediction": "#Person1# suggests that #Person2# should borrow someone else's notes or use a tape recorder to take notes during class."
+ },
+ {
+  "id": "dev_448",
+  "prediction": "#Person1#'s alarm doesn't work and he/she has to leave early for school."
+ },
+ {
+  "id": "dev_449",
+  "prediction": "The hotel has a garden, recreation center and music teahouse for guests' relaxation."
+ },
+ {
+  "id": "dev_45",
+  "prediction": "Daniel applies for the position of manager after learning about the company from well-known brands."
+ },
+ {
+  "id": "dev_450",
+  "prediction": "David asks for an agent position from #Person2#. #Person2# suggests they should sell 50, 000 pieces annually."
+ },
+ {
+  "id": "dev_451",
+  "prediction": "#Person2# tells #Person1# how to get to the nearest cinema."
+ },
+ {
+  "id": "dev_452",
+  "prediction": "Bill and Jina exchange greetings during Christmas. Jina receives many cards from her friends around the world. She has Haven's email address."
+ },
+ {
+  "id": "dev_453",
+  "prediction": "Movies are rated by parents based on content."
+ },
+ {
+  "id": "dev_454",
+  "prediction": "A man asks for a single room with a bath. He pays 150 yuan per day including a 10% service charge. The woman checks his information and gives him the key."
+ },
+ {
+  "id": "dev_455",
+  "prediction": "#Person2# complains of severe stomach pain which makes her feel sick. She goes to the ER immediately."
+ },
+ {
+  "id": "dev_456",
+  "prediction": "Taiwan has colder winters than usual."
+ },
+ {
+  "id": "dev_457",
+  "prediction": "#Person2# orders seafood and vegetables from #Person1#."
+ },
+ {
+  "id": "dev_458",
+  "prediction": "Craig studies English at Boston University. He has studied English since he was in high school."
+ },
+ {
+  "id": "dev_459",
+  "prediction": "#Person2# reads Sunday papers to relax after work while #Person1# drinks wine to relieve stress."
+ },
+ {
+  "id": "dev_46",
+  "prediction": "Lucy's dog Rusty went missing after someone left the backyard gate open. #Person1# helps her search for Rusty by walking around the neighborhood."
+ },
+ {
+  "id": "dev_460",
+  "prediction": "#Person1# tells #Person2# that they should avoid the man since he is not a nice person."
+ },
+ {
+  "id": "dev_461",
+  "prediction": "The woman gives #Person1# a rosary. #Person1# finds the meaning behind the joke."
+ },
+ {
+  "id": "dev_462",
+  "prediction": "#Person2# explains the origin of the term \"espresso\" to #Person1#."
+ },
+ {
+  "id": "dev_463",
+  "prediction": "#Person1# and #Person2# both mention they don't travel often due to their busy schedules."
+ },
+ {
+  "id": "dev_464",
+  "prediction": "#Person2# informs #Person1# that they can apply for housing through the A housing office."
+ },
+ {
+  "id": "dev_465",
+  "prediction": "Kate was interrupted by her boyfriend last week."
+ },
+ {
+  "id": "dev_466",
+  "prediction": "The speaker explains that while galaxies move apart due to expansion, they still occasionally collide."
+ },
+ {
+  "id": "dev_467",
+  "prediction": "The couple is looking for a new record player. #Person2# prefers a separate speaker system while #Person1# prefers a combined system."
+ },
+ {
+  "id": "dev_468",
+  "prediction": "#Person2# has a child who looks white and has blonde hair."
+ },
+ {
+  "id": "dev_469",
+  "prediction": "#Person2# tells #Person1# his date of birth and the date of the film."
+ },
+ {
+  "id": "dev_47",
+  "prediction": "#Person1# cannot make a call because his phone doesn't work."
+ },
+ {
+  "id": "dev_470",
+  "prediction": "#Person2# doesn't like the opera because he finds it expensive and hard to understand."
+ },
+ {
+  "id": "dev_471",
+  "prediction": "#Person1# explains how to play golf using a tee."
+ },
+ {
+  "id": "dev_472",
+  "prediction": "Mary remembers meeting #Person1# in the cafeteria."
+ },
+ {
+  "id": "dev_473",
+  "prediction": "The Highland Hotel is described as having good facilities and a nice atmosphere. The guests enjoyed the food and the spa services. However, the internet connection was poor and the minibar was missing."
+ },
+ {
+  "id": "dev_474",
+  "prediction": "The laptop is sold at a discount."
+ },
+ {
+  "id": "dev_475",
+  "prediction": "#Person1# buys a black leather sofa from #Person2#. #Person2# suggests #Person1# buy two floor lamps and cushions."
+ },
+ {
+  "id": "dev_476",
+  "prediction": "#Person2# helps #Person1# with his timesheet by showing him how to fill it out using military time."
+ },
+ {
+  "id": "dev_477",
+  "prediction": "#Person2# got off at the wrong stop and has to walk back."
+ },
+ {
+  "id": "dev_478",
+  "prediction": "#Person1# and #Person2# joke about being healthy. #Person2# makes carrot juice for #Person1#."
+ },
+ {
+  "id": "dev_479",
+  "prediction": "The couple ordered desserts and drinks."
+ },
+ {
+  "id": "dev_48",
+  "prediction": "Basil books a flight from Beijing to Calgary."
+ },
+ {
+  "id": "dev_480",
+  "prediction": "#Person2# decides to join the gym after hearing about its services."
+ },
+ {
+  "id": "dev_481",
+  "prediction": "Rebecca asks Mr. Parsons for advice before he finishes interviewing her. He gives her his business card and tells her to call him back."
+ },
+ {
+  "id": "dev_482",
+  "prediction": "#Person2# asks #Person1# advice on how he can improve his fitness. #Person1# suggests #Person2# try the treadmill or skipping rope. #Person2# says he loves running and doesn't need anything else. #Person1# tells him he cannot wear jeans."
+ },
+ {
+  "id": "dev_483",
+  "prediction": "Susan calls to Mr. Brown to inform him that his son Ted missed the school trip this morning due to getting up late."
+ },
+ {
+  "id": "dev_484",
+  "prediction": "John and his father both want him to study computer engineering. John likes math and science while his father prefers studying medicine."
+ },
+ {
+  "id": "dev_485",
+  "prediction": "Mr. Bradley makes a reservation for a single room with a bath at the hotel. He fills out the necessary forms and gets his key card."
+ },
+ {
+  "id": "dev_486",
+  "prediction": "#Person1# asks #Person2# for directions to the post office. #Person2# tells #Person1# where to go."
+ },
+ {
+  "id": "dev_487",
+  "prediction": "Lisa Lynch says that the job market has turned around since it was very low for 3 years. She sees job growth in most sectors except manufacturing."
+ },
+ {
+  "id": "dev_488",
+  "prediction": "#Person1# decides to buy two Chinese landscape paintings and paint the walls. #Person2# suggests using fresh colors for painting the walls."
+ },
+ {
+  "id": "dev_489",
+  "prediction": "Charlie annoys #Person2#."
+ },
+ {
+  "id": "dev_49",
+  "prediction": "#Person1# suggests #Person2# watch YouTube videos of people speaking in different English accents."
+ },
+ {
+  "id": "dev_490",
+  "prediction": "Tom and Julia just got married."
+ },
+ {
+  "id": "dev_491",
+  "prediction": "#Person1# thinks Bill Gates' home is amazing, but doesn't want to live there himself due to the amount of work involved. #Person2# asks #Person1# what kind of dream home he would like to live in."
+ },
+ {
+  "id": "dev_492",
+  "prediction": "#Person1# orders breakfast for #Person2#."
+ },
+ {
+  "id": "dev_493",
+  "prediction": "#Person1# asks for a table for 8. #Person2# says they are full and offers to combine two tables into one."
+ },
+ {
+  "id": "dev_494",
+  "prediction": "#Person1# reports his boss for sexual harassment after he gets cross with sexist comments from his boss."
+ },
+ {
+  "id": "dev_495",
+  "prediction": "#Person1# decides to quit smoking and comes out of the closet."
+ },
+ {
+  "id": "dev_496",
+  "prediction": "#Person2# denies being married to Joe."
+ },
+ {
+  "id": "dev_497",
+  "prediction": "#Person2# brings her car to #Person1# for repair after realizing that she cannot return it that evening due to a show she must attend."
+ },
+ {
+  "id": "dev_498",
+  "prediction": "The customer has received a book from Amazon. He finds that one page is missing. The customer needs to provide a photo of the missing page and then he will receive a replacement book within 2 days."
+ },
+ {
+  "id": "dev_499",
+  "prediction": "#Person2# works for a company that helps prepare and serve food during parties."
+ },
+ {
+  "id": "dev_5",
+  "prediction": "#Person2# admits he smokes and agrees to stop."
+ },
+ {
+  "id": "dev_50",
+  "prediction": "Tom and his friend plan to hike together in the southern Rocky Mountains."
+ },
+ {
+  "id": "dev_51",
+  "prediction": "#Person1# proposes making a bet by playing a game. #Person2# accepts the challenge."
+ },
+ {
+  "id": "dev_52",
+  "prediction": "The waiter serves #Person2# spicy diced chicken with peanuts. #Person2# compliments the dish."
+ },
+ {
+  "id": "dev_53",
+  "prediction": "The drain is clogged with hair. #Person1# uses acid to dissolve the hair."
+ },
+ {
+  "id": "dev_54",
+  "prediction": "The company cannot ship until mid-October due to a problem with the truck. They agree to ship by September 20th."
+ },
+ {
+  "id": "dev_55",
+  "prediction": "Mr. Brown complains about his children disturbing him while he works."
+ },
+ {
+  "id": "dev_56",
+  "prediction": "Li Na's mother keeps complaining about her daughter's lack of ambition. Li Na doesn't want to upset her mother by asking for help."
+ },
+ {
+  "id": "dev_57",
+  "prediction": "#Person2# enjoyed the food very much and said he has never tasted something like it before. He also said he is on diet so he doesn't want another piece of meat pie."
+ },
+ {
+  "id": "dev_58",
+  "prediction": "#Person1# advises #Person2# against renting a windsurfing equipment."
+ },
+ {
+  "id": "dev_59",
+  "prediction": "Ben says he is \"drifting\" in the pool. #Person1# asks him why he isn't thinking about graduate school."
+ },
+ {
+  "id": "dev_6",
+  "prediction": "#Person1# asks #Person2# to sign documents. #Person2# signs quickly."
+ },
+ {
+  "id": "dev_60",
+  "prediction": "The stepmother tried to make the boy unhappy by pulling out his happiness."
+ },
+ {
+  "id": "dev_61",
+  "prediction": "Water pollution comes from both direct and indirect sources."
+ },
+ {
+  "id": "dev_62",
+  "prediction": "The passengers got off the bus too early and they have to walk now."
+ },
+ {
+  "id": "dev_63",
+  "prediction": "#Person2# asks #Person1# about initial deposits and withdrawals. #Person2# learns about the difference between a Type A and a Type B account."
+ },
+ {
+  "id": "dev_64",
+  "prediction": "#Person2# shows #Person1# the fastest way to get to the gate where the connecting flight departs."
+ },
+ {
+  "id": "dev_65",
+  "prediction": "#Person1# doesn't understand #Person2#'s comment about \"tapered legs\" and suggests going out anyway."
+ },
+ {
+  "id": "dev_66",
+  "prediction": "#Person1# asks #Person2# if they mind sharing a table with them. #Person2# says no."
+ },
+ {
+  "id": "dev_67",
+  "prediction": "Monica Cellar reserves a double room at Wangfujing Grand Hotels for next Saturday and Sunday night."
+ },
+ {
+  "id": "dev_68",
+  "prediction": "The seller offers discounts of 5%, 8% and 15%. The buyer rejects all of them."
+ },
+ {
+  "id": "dev_69",
+  "prediction": "Arden needs help from #Person1# to register a trademark for their product line."
+ },
+ {
+  "id": "dev_7",
+  "prediction": "Karen went to the beach with her parents' friends. She ran on the beach, played volleyball, and swam."
+ },
+ {
+  "id": "dev_70",
+  "prediction": "#Person2# purchased her mp3 from an online store. She prefers online shopping over physical stores due to its convenience and availability around the clock."
+ },
+ {
+  "id": "dev_71",
+  "prediction": "Mr. Wang thanks #Person1# for his hospitality during the trip. #Person1# promises to promote the transaction."
+ },
+ {
+  "id": "dev_72",
+  "prediction": "#Person1# opens a savings account with #Person2#."
+ },
+ {
+  "id": "dev_73",
+  "prediction": "The company needs to implement routine maintenance procedures to avoid costly downtime."
+ },
+ {
+  "id": "dev_74",
+  "prediction": "#Person2# realizes he has parked in the wrong spot and moves his car immediately."
+ },
+ {
+  "id": "dev_75",
+  "prediction": "#Person2# pulls out in front of #Person1#. #Person1# tells #Person2# he needs to learn how to drive. #Person2# says he knows the laws of the road and isn't worried. #Person2# goes to a house to call the police."
+ },
+ {
+  "id": "dev_76",
+  "prediction": "A businessman plans to build a dog park in the city. Some think it's cruel while others believe it's a good idea."
+ },
+ {
+  "id": "dev_77",
+  "prediction": "Laura announces her marriage to Andrea."
+ },
+ {
+  "id": "dev_78",
+  "prediction": "#Person2# went to the doctor after being sick. She has to stop at the drugstore before heading home."
+ },
+ {
+  "id": "dev_79",
+  "prediction": "Tom invites his friends to go to the beach this weekend. However, Sara doesn't want to join them."
+ },
+ {
+  "id": "dev_8",
+  "prediction": "#Person2# likes taking photos out of door and develops and prints his own photos."
+ },
+ {
+  "id": "dev_80",
+  "prediction": "The thief dressed as a woman and removed the victim's left shoe."
+ },
+ {
+  "id": "dev_81",
+  "prediction": "Jim complains more than his colleagues."
+ },
+ {
+  "id": "dev_82",
+  "prediction": "#Person1# applies for a job at the computer center."
+ },
+ {
+  "id": "dev_83",
+  "prediction": "#Person2# feels unhappy lately due to his boss' request."
+ },
+ {
+  "id": "dev_84",
+  "prediction": "#Person1# tells #Person2# that he/she feels proud of graduating from college. #Person2# says that he/she feels sad about leaving college."
+ },
+ {
+  "id": "dev_85",
+  "prediction": "Jayden lends #Person1# $20 to cover his rent. Jayden also offers to cook dinner for him."
+ },
+ {
+  "id": "dev_86",
+  "prediction": "#Person1# is nine years old while #Person2# is ten."
+ },
+ {
+  "id": "dev_87",
+  "prediction": "#Person1# invites #Person2# to talk to Janice. #Person2# declines initially but eventually accepts after drinking more beer."
+ },
+ {
+  "id": "dev_88",
+  "prediction": "Mary won the bid for the statue."
+ },
+ {
+  "id": "dev_89",
+  "prediction": "#Person1# has to drive to school for a meeting this morning, which causes him stress. #Person2# suggests he breathe deeply when feeling upset."
+ },
+ {
+  "id": "dev_9",
+  "prediction": "#Person1# dreams of owning a small cottage in a quiet English village. He doesn't want to renovate it himself; he prefers restoring it to its original state."
+ },
+ {
+  "id": "dev_90",
+  "prediction": "#Person1# disagrees with #Person2# who thinks teachers have the right to accuse students publicly."
+ },
+ {
+  "id": "dev_91",
+  "prediction": "Karen needs help finding a babysitter for her daughter while she flies to LA. Karen asks her friend Karen for help. Karen suggests asking her friend Sara."
+ },
+ {
+  "id": "dev_92",
+  "prediction": "Anna emails to tell Sabrina that the managers meeting has been postponed. Sabrina misses her sister who is teaching in Africa."
+ },
+ {
+  "id": "dev_93",
+  "prediction": "#Person1# feels unwell due to a cold. #Person2# suggests taking cold medicine and getting plenty of rest."
+ },
+ {
+  "id": "dev_94",
+  "prediction": "#Person2# offers to pick up #Person1# from the park."
+ },
+ {
+  "id": "dev_95",
+  "prediction": "#Person2# spent his summer travelling through India. He learned some words from the locals and made new friends."
+ },
+ {
+  "id": "dev_96",
+  "prediction": "#Person2# has an interview scheduled with the manager on Wednesday."
+ },
+ {
+  "id": "dev_97",
+  "prediction": "#Person1# decides to try running outside first after hearing #Person2#'s advice."
+ },
+ {
+  "id": "dev_98",
+  "prediction": "Izek suggests arranging a meeting with his cousin priest who works in the same church where #Person1# plans to conduct research."
+ },
+ {
+  "id": "dev_99",
+  "prediction": "The host allows guests to bring nail guns into the house."
+ }
+]

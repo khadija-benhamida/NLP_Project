@@ -9,9 +9,9 @@ ESILV, Natural Language Processing mini-project. Team: [Student A], [Student B].
 | Section (brief 6.1) | Page budget | Status |
 |---|---|---|
 | 1. Data analysis | 1 | Drafted (Part A statistics done; opinions in the conversations still to do) |
-| 2. Systems: Part A (baselines, classical, transformer) and Part B (polarity, search, setting, synthesis) | 3 | Baselines written; the rest not started |
+| 2. Systems: Part A (baselines, classical, transformer) and Part B (polarity, search, setting, synthesis) | 3 | Baselines and transformer (with data-efficiency runs and the Qwen prompting comparison) written; classical and Part B not started |
 | 3. Experimental setup | 1 | Protocol written (splits, selection rule, metric, extra evaluation); hardware and versions to add |
-| 4. Results (Part A table, extra evaluation, Part B scores, costs, examples) | 3 | Validation baselines done; test table at the end |
+| 4. Results (Part A table, extra evaluation, Part B scores, costs, examples) | 3 | Validation: baselines, transformer, data-efficiency curve, Qwen prompting and costs done; manual evaluation, Part B and the test table to do |
 | 5. Strengths and weaknesses | 1 | Not started |
 | 6. Conclusion and who did what | 1 | Not started |
 | Appendices: guidelines, licences, AI-use disclosure, ids and seeds, how to reproduce | no limit | Started |
@@ -85,11 +85,13 @@ The brief requires at least one trivial baseline; it shows what the real systems
 > TO DO: back-channel filter, supervised turn selector (features, labels from train overlap), MMR, third-person rewrite, ablations (sumy methods, with/without rewrite, with/without filter). Say why each choice.
 
 ### 2.3 Part A: System 2, pretrained transformer
-- **Model:** `google/flan-t5-base` from the Hugging Face Hub (encoder-decoder, 247.6M parameters, instruction-tuned T5; licence Apache 2.0 according to the model card, to be re-checked before submission). Full fine-tuning, no adapters.
+- **Model:** `google/flan-t5-base` from the Hugging Face Hub (encoder-decoder, 247.6M parameters, instruction-tuned T5; licence Apache 2.0 according to the model card, checked on 20 Dec 2026). Full fine-tuning, no adapters.
 - **Input:** the prefix "Summarize the following dialogue: " followed by the raw dialogue with its `#Person1#` / `#Person2#` tags, truncated to 512 tokens (2.0% of train inputs). Target: the reference summary, at most 64 tokens. Same prefix for the zero-shot run and for fine-tuning.
 - **Fine-tuning:** all 12,460 train dialogues, 3 epochs, learning rate 3e-4, batch size 16, 5% warm-up, weight decay 0.01, seed 42, fp32 on a Colab T4 (T5 is unstable in fp16 and the T4 has no native bf16). The epoch with the lowest validation loss is kept: epoch 2 (0.964; epoch 1 1.008, epoch 3 0.977). The hyperparameters were fixed in advance and not tuned.
 - **Decoding:** default beam search with 4 beams, no repeated trigram (`no_repeat_ngram_size=3`), at most 60 new tokens. Beams, length penalty, maximum length and no-repeat were tuned on validation only with `scripts/09_decode_sweep.py`, one setting at a time around the default (8 settings). Chosen setting: **4 beams, length penalty 1.0, 60 tokens, no n-gram blocking**. Its gain over the default is +4.3 ROUGE-1 (95% CI [3.1, 5.4]), +2.6 ROUGE-2 and +3.6 ROUGE-L, so it is not noise. Because the sweep is one-at-a-time, combinations of changed settings were not tested.
-> TO DO: data-efficiency curve (500 / 2,000 / all), model size, inference-only small LLM and its prompt.
+- **Data efficiency:** the same recipe (same hyperparameters, best epoch by validation loss, frozen decoding above) on random samples of 500 and 2,000 train dialogues (seed 42; the two samples are drawn independently, so the smaller one is not necessarily inside the larger). Results in section 4.3.
+- **Inference-only decoder model (no training):** `Qwen/Qwen2.5-1.5B-Instruct` (1.54B parameters) and, as a smaller check, `Qwen/Qwen2.5-0.5B-Instruct` (0.49B), both Apache 2.0, run locally with the model's chat template, greedy decoding, at most 60 new tokens. The system prompt (`prompts/summarize.txt`) asks for one to three third-person sentences, the speaker tags written exactly as `#Person1#` / `#Person2#`, and no fact absent from the dialogue. Zero-shot, then 3-shot: three short train dialogues drawn with seed 42 (`train_9913`, `train_1763`, `train_377`) are given as earlier user/assistant turns, the same three for every dialogue.
+> TO DO (optional): model size (Flan-T5-small vs base).
 
 ### 2.4 Part B: polarity, search, setting, synthesis
 > TO DO: polarity definition (whose opinion, about what, how mixed is labelled), classical vs transformer polarity, lexical vs semantic search, third criterion (setting), how criteria are combined (filter or boost), synthesis with exact counts and cited ids.
@@ -130,6 +132,10 @@ The brief requires at least one trivial baseline; it shows what the real systems
 | Flan-T5-base, zero-shot | 30.06 [28.88, 31.36] | 11.27 [10.23, 12.36] | 25.66 [24.47, 26.87] | 15.5 |
 | Flan-T5-base, fine-tuned (default decoding) | 45.06 [43.91, 46.34] | 21.54 [20.16, 22.86] | 37.89 [36.60, 39.15] | 22.9 |
 | Flan-T5-base, fine-tuned (tuned decoding, no n-gram blocking) | **49.35 [48.05, 50.64]** | **24.08 [22.61, 25.47]** | **41.50 [40.20, 42.74]** | 21.8 |
+| Flan-T5-base, zero-shot, tuned decoding | 31.00 [29.89, 32.14] | 10.86 [9.90, 11.85] | 25.61 [24.57, 26.71] | 24.1 |
+| Qwen2.5-1.5B-Instruct, zero-shot | 28.77 [27.76, 29.81] | 8.98 [8.25, 9.81] | 22.86 [21.99, 23.75] | 22.8 |
+| Qwen2.5-1.5B-Instruct, 3-shot | 34.45 [33.17, 35.69] | 11.94 [10.81, 13.02] | 28.61 [27.50, 29.74] | 16.0 |
+| Qwen2.5-0.5B-Instruct, 3-shot | 29.93 [28.95, 31.03] | 9.20 [8.43, 10.03] | 23.67 [22.76, 24.54] | 25.8 |
 | (Reference 1, for length) | | | | 20.9 |
 
 Word counts in this table split on spaces and count the `#Person1#` tags as words (so a reference averages 20.9 on validation and 22.9 on train). The statistics of section 1.2 do not count the tags (20.65 on train); both conventions describe the same text.
@@ -143,13 +149,27 @@ What this shows:
 - **Zero-shot fails on format, not on content.** On the 8 first validation dialogues the zero-shot model often drops the `#` of the tags (`Person1`), or copies a speaker's words in the first person ("#Person1#: Let's go workout..."). Fine-tuning fixes both.
 - **The faithfulness proxy falls from 0.95 to 0.85 after fine-tuning with the default decoding, and a decoding setting is the likely cause.** Many outputs contain a garbled speaker tag (`#Prerson2#`, `#Porn1#`, `#Por2#`), which the proxy counts as an invented name. We counted them: 153 of 500 summaries (30.6%) with default decoding, against 24 of 500 (4.8%) once `no_repeat_ngram_size` is switched off, and the faithfulness proxy returns to 0.96. A tag such as `#Person1#` is several tokens long and appears several times in one summary, so forbidding repeated trigrams plausibly pushes the model to misspell it. We did not run a controlled test of this mechanism: the evidence is the count above and the sweep, in which only this setting changed. The 24 remaining malformed tags were not examined.
 - **Smaller beams hurt the proxy too:** with 2 beams it falls to 0.62 and with greedy search (1 beam) to 0.39, while ROUGE changes little, which is another reason not to read ROUGE alone.
+- **Prompting a 6x larger decoder model does not replace fine-tuning.** Qwen2.5-1.5B with 3 examples is the best system without training (ROUGE-1 34.5, above the zero-shot Flan-T5 and the best baseline, intervals not overlapping), but it stays 15 ROUGE-1 and 12 ROUGE-2 points below the fine-tuned Flan-T5-base, which has 6 times fewer parameters. Zero-shot, it is no better than the first-23-words baseline (intervals overlap).
+- **The examples mostly teach the format.** Zero-shot, Qwen uses the `#Person1#` tags in only 31 of 500 summaries despite the instruction; it writes "Person1" without `#` or generic subjects ("The woman", "The couple"). With 3 examples, 314 of 500 summaries use the tags and the summaries get shorter (16.0 words, below the reference length, which costs ROUGE recall). Its faithfulness proxy (0.91 3-shot, 0.88 zero-shot) is lower than that of every Flan-T5 run except the default-decoding one (0.85), so invented names are worth checking in the manual evaluation.
+- **The 0.5B model is too small for this task:** with the same 3 examples it scores below the 1.5B model by 4.5 ROUGE-1 and often repeats itself ("Jimmy says he wants to go..." several times on dev_1).
 - **Tuning on validation inflates validation scores slightly;** the final, unbiased number is the one on the test set.
 
 ### 4.2 Part A: complementary evaluation
 > TO DO: blind manual scoring of 20-30 test dialogues by both of us (correctness, coverage, fluency), agreement; faithfulness check (names and numbers found in the dialogue).
 
 ### 4.3 Part A: ablations and data-efficiency curve
-> TO DO.
+Flan-T5-base fine-tuned on 0 (zero-shot), 500, 2,000 and all 12,460 train dialogues, same recipe and decoding (validation, 500 dialogues, 1 reference; `outputs/data_curve.md`, plot in `outputs/data_curve.png`).
+
+| Train dialogues | ROUGE-1 | ROUGE-2 | ROUGE-L | Faithfulness | Avg. words | Training (T4) |
+|---|---|---|---|---|---|---|
+| 0 (zero-shot) | 31.00 [29.89, 32.14] | 10.86 [9.90, 11.85] | 25.61 [24.57, 26.71] | 0.96 | 24.1 | none |
+| 500 | 45.52 [44.45, 46.76] | 20.16 [18.91, 21.42] | 37.47 [36.36, 38.66] | 0.97 | 23.2 | 5.3 min |
+| 2,000 | 46.54 [45.33, 47.75] | 21.33 [19.99, 22.59] | 38.27 [37.04, 39.51] | 0.96 | 22.8 | 14.6 min |
+| 12,460 (all) | 49.35 [48.05, 50.64] | 24.08 [22.61, 25.47] | 41.50 [40.20, 42.74] | 0.96 | 21.8 | 82.9 min |
+
+- **Most of the gain comes from the first 500 examples.** They lift ROUGE-1 by 14.5 points, from 31.0 to 45.5. That is 79% of the full gain, with 4% of the data and 6% of the training time.
+- **Returns then diminish.** Going from 500 to 2,000 adds 1.0 ROUGE-1 (intervals overlap), and from 2,000 to 12,460 a further 2.8 ROUGE-1 and 2.8 ROUGE-2 (intervals do not overlap). The extra data mainly improves wording (ROUGE-2) once the format is learnt.
+- **Caveat:** the decoding was tuned on the full model and reused for the smaller runs, which may slightly favour the full model. The best epoch by validation loss was epoch 2 for all three runs.
 
 ### 4.4 Part B: polarity
 > TO DO: Cohen's kappa on 30 double-labelled dialogues, how disagreements were resolved, accuracy, macro-F1 and confusion matrix of each method on 80 labelled dialogues.
@@ -168,8 +188,14 @@ Measured on Colab (Tesla T4, free tier) and on the laptop CPU; inference times a
 | Baselines (Lead-1/2, first N words, constant) | laptop CPU | none | under 1 s | none |
 | Flan-T5-base, zero-shot | Tesla T4 | none | 141.7 s (0.28 s per dialogue) | 248M |
 | Flan-T5-base, fine-tuned (3 epochs, fp32) | Tesla T4 | 4,973 s (82.9 min) | 147.8 s (0.30 s per dialogue) | 248M, all trainable |
+| Flan-T5-base, fine-tuned on 500 dialogues | Tesla T4 | 317 s (5.3 min) | 145.8 s (0.29 s per dialogue) | 248M, all trainable |
+| Flan-T5-base, fine-tuned on 2,000 dialogues | Tesla T4 | 876 s (14.6 min) | 144.5 s (0.29 s per dialogue) | 248M, all trainable |
+| Qwen2.5-1.5B-Instruct, zero-shot / 3-shot (greedy) | Tesla T4 | none | 118.5 s / 165.4 s (0.24 / 0.33 s per dialogue) | 1.54B |
+| Qwen2.5-0.5B-Instruct, 3-shot (greedy) | Tesla T4 | none | 109.2 s (0.22 s per dialogue) | 0.49B |
 
-> TO DO: the classical system, the small decoder-only model, the data-efficiency runs, and the final test-set inference.
+Qwen uses greedy decoding and Flan-T5 uses 4 beams, so their inference times are not directly comparable. The 3 examples make each Qwen prompt longer, which costs 40% more time than zero-shot.
+
+> TO DO: the classical system and the final test-set inference.
 
 ### 4.8 Examples
 > TO DO: at least one success and one failure per system, with the dialogue id and an explanation.
@@ -194,7 +220,9 @@ Measured on Colab (Tesla T4, free tier) and on the laptop CPU; inference times a
 
 ### B. Models, datasets and licences
 - Dataset: DialogSum, `knkarthick/dialogsum`, CC BY-NC-SA 4.0 (dataset card). Chen, Y., Liu, Y., Chen, L., Zhang, Y. (2021). DialogSum: A Real-Life Scenario Dialogue Summarization Dataset. Findings of ACL.
-> TO DO: every model (source, licence), library and tutorial used.
+- `google/flan-t5-base` (Hugging Face Hub), Apache 2.0 (model card, checked 20 Dec 2026). Chung, H. W. et al. (2022). Scaling Instruction-Finetuned Language Models. arXiv:2210.11416.
+- `Qwen/Qwen2.5-1.5B-Instruct` and `Qwen/Qwen2.5-0.5B-Instruct` (Hugging Face Hub), Apache 2.0 (model cards, checked 20 Dec 2026). Qwen Team (2024). Qwen2.5: A Party of Foundation Models; Yang, A. et al. (2024). Qwen2 Technical Report. arXiv:2407.10671.
+> TO DO: the classical system's libraries and models, every library (with versions) and tutorial used.
 
 ### C. Use of an AI assistant (required by the brief)
 We used an AI coding assistant (Claude Code, Anthropic) during the project, as required by section 8 of the brief to declare.

@@ -1,0 +1,19 @@
+{
+ "name": "flan_t5_base_zeroshot_nr0",
+ "ckpt": "google/flan-t5-base",
+ "split": "validation",
+ "n": 500,
+ "hardware": "Tesla T4",
+ "params_M": 247.6,
+ "beams": 4,
+ "length_penalty": 1.0,
+ "max_new_tokens": 60,
+ "no_repeat": 0,
+ "seconds": 143.7,
+ "seconds_per_dialogue": 0.287,
+ "rouge1": 31.0,
+ "rouge2": 10.86,
+ "rougeL": 25.61,
+ "faithfulness": 0.9634,
+ "avg_words": 24.1
+}

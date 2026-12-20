@@ -1,0 +1,17 @@
+{
+ "name": "qwen15_zeroshot",
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "split": "validation",
+ "shots": 0,
+ "shot_ids": [],
+ "n": 500,
+ "hardware": "Tesla T4",
+ "params_M": 1543.7,
+ "seconds": 118.5,
+ "seconds_per_dialogue": 0.237,
+ "rouge1": 28.77,
+ "rouge2": 8.98,
+ "rougeL": 22.86,
+ "faithfulness": 0.8812,
+ "avg_words": 22.8
+}
