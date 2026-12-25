@@ -1,0 +1,24 @@
+{
+ "options": {
+  "select": "combine"
+ },
+ "validation": {
+  "rouge1": 38.59,
+  "rouge2": 14.9,
+  "rougeL": 31.26,
+  "mean": 28.25,
+  "words": 23.0,
+  "faithfulness": 1.0
+ },
+ "train_seconds": 77.1,
+ "inference_seconds": 18.2,
+ "hardware": "CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",
+ "model_MB": 7.6,
+ "splits": {
+  "n_stats": 4361,
+  "n_models": 8099,
+  "folds": 3,
+  "candidates": 199993,
+  "summaries": 272702
+ }
+}

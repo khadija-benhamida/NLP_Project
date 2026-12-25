@@ -1,26 +1,8 @@
-# Summarizing and Searching Conversations: Classical Methods vs. Pretrained Transformers
+# Summarizing Conversations: Classical Methods vs. a Pretrained Transformer
 
 ESILV, Natural Language Processing mini-project. Team: [Student A], [Student B]. Deadline: 31 January 2027.
 
-> HOW TO USE THIS FILE. This is the living report. Each time a step is finished, its section is filled with the real numbers and the matching box "Brief requires" is ticked. Lines starting with `>` are notes for us and are removed in the final version. Limit of the final PDF: 10 pages plus appendices, in English. Build the Word version with `python report/build_docx.py`.
-
-## Report map and progress
-
-| Section (brief 6.1) | Page budget | Status |
-|---|---|---|
-| 1. Data analysis | 1 | Drafted (Part A statistics done; opinions in the conversations still to do) |
-| 2. Systems: Part A (baselines, classical, transformer) and Part B (polarity, search, setting, synthesis) | 3 | Baselines and transformer (with data-efficiency runs and the Qwen prompting comparison) written; classical and Part B not started |
-| 3. Experimental setup | 1 | Protocol written (splits, selection rule, metric, extra evaluation); hardware and versions to add |
-| 4. Results (Part A table, extra evaluation, Part B scores, costs, examples) | 3 | Validation: baselines, transformer, data-efficiency curve, Qwen prompting and costs done; manual evaluation, Part B and the test table to do |
-| 5. Strengths and weaknesses | 1 | Not started |
-| 6. Conclusion and who did what | 1 | Not started |
-| Appendices: guidelines, licences, AI-use disclosure, ids and seeds, how to reproduce | no limit | Started |
-
----
-
 ## 1. Data analysis
-
-> Brief requires: [x] lengths  [x] style of the references  [ ] opinions found in the conversations (after the 80 polarity labels)  [x] what makes the tasks difficult.
 
 ### 1.1 Dataset
 We use the public Hugging Face dataset `knkarthick/dialogsum` (Chen et al., 2021, Findings of ACL), licence on the dataset card: CC BY-NC-SA 4.0. Each dialogue is a short two-person conversation with speakers anonymised as `#Person1#` and `#Person2#`, a human summary and a free-text topic. The splits match the brief: train 12,460 dialogues (1 reference), validation 500 dialogues (1 reference), test 1,500 rows which are 500 dialogues with 3 different human references each (ids such as `test_0_1`, `test_0_2`, `test_0_3` are the same dialogue). We group the test rows by dialogue, so the evaluation unit is the dialogue and every score uses its 3 references.
@@ -52,80 +34,64 @@ Source: `scripts/00_data_analysis.py` (descriptive statistics only, nothing was 
 - **Summaries are abstractive.** In the test set 35% of summary words and 77% of summary word pairs do not appear in the dialogue. An extractive oracle that picks the best single turn with the reference reaches only ROUGE-1/2/L = 33.5 / 16.9 / 28.4 on validation (38.4 / 18.2 / 31.1 with the best pair of turns; computed against a single reference, so not directly comparable with test scores). Any method that only copies turns is limited by this ceiling.
 - **Humans do not fully agree.** Scoring each test reference against the other two gives ROUGE-1/2/L = 59.6 / 34.1 / 51.8. Even humans share only about 60% of their unigrams, so no system should be expected to approach 100. Caveat: systems are scored against all 3 references, a human reference against only 2, so these numbers are indicative.
 - **Back-channel turns are rare** (5 to 6% of turns) but they are noise for sentence-ranking methods. Almost all dialogues have exactly two speakers (99%).
-- **Topics are noisy.** There are 7,434 distinct topics in train and 1,154 in the 500 test dialogues. In the test set the 3 annotators give the same topic for only 4% of dialogues, and 3 different topics for 70%. The `topic` field is therefore a weak signal and cannot be used as ground truth in Part B.
+- **Topics are noisy.** There are 7,434 distinct topics in train and 1,154 in the 500 test dialogues. In the test set the 3 annotators give the same topic for only 4% of dialogues, and 3 different topics for 70%. We therefore do not use the `topic` field.
 - **Text noise.** In the sample we read, some dialogues contain tokenisation artefacts ("I ' m", "pro - duction") and some references contain typos. This affects tokenisation and word-based matching.
 
 ### 1.4 What makes the tasks difficult
 - **Part A.** References are abstractive and third person while the dialogue is first and second person, so copying turns scores low and needs a pronoun rewrite. The meaning is spread over several turns, and the human references differ from each other, so ROUGE is a noisy measure and cannot detect invented facts.
-- **Part B.** There is no label for opinion polarity or relevance, so we must define polarity and annotate ourselves. Everyday dialogues are mostly transactional, so many probably express no opinion (to be checked in section 1.5 after annotation). The free topic field cannot be trusted. Synthesis must give exact counts and stay faithful to the retrieved conversations.
 
-### 1.5 Opinions found in the conversations
-> TO DO after annotating the 80 dialogues: distribution of positive / negative / neutral / mixed, examples of each, hard cases (politeness, irony, stance change), and the annotator agreement (Cohen's kappa).
-
-### 1.6 Design decisions that follow from the data
+### 1.5 Design decisions that follow from the data
 - Target 1 to 2 sentences and about 15 to 25 words per summary, with the exact cap chosen on validation.
 - Convert first and second person to the speaker tags (rule-based rewrite for the classical system).
 - Drop back-channel turns before ranking turns.
 - Input limit of 512 tokens for the transformer: 255 of the 12,460 train inputs (2.0%) are longer and get truncated, so 98% fit.
-- Do not use the `topic` field as ground truth for Part B.
 
 ---
 
 ## 2. Systems
 
-> Brief requires: each system described component by component (preprocessing, representation, selection or generation, post-processing), detailed enough to reproduce, with the reason for each choice.
-
-### 2.1 Part A: baselines
+### 2.1 Baselines
 The brief requires at least one trivial baseline; it shows what the real systems add. We use four, all with parameters taken from the train split only, and no model:
 - **Lead-1 and Lead-2:** the first one or two turns, written as `#Person1#: text`. They test the idea that the beginning of a dialogue states its purpose.
 - **First N words:** the first N = 23 words of the dialogue (N is the mean train summary length, tags counted as words). It controls for length: it has the length of a real summary but no structure.
 - **Constant summary:** one fixed sentence returned for every dialogue, namely the train summary with the best average unigram F1 against 500 other train summaries ("#Person2# tells #Person1# about the details of the job #Person1# is interested in and tells #Person1# how to apply for it."). It measures how much ROUGE comes from style and tag vocabulary alone, without reading the dialogue.
 
-### 2.2 Part A: System 1, classical
-> TO DO: back-channel filter, supervised turn selector (features, labels from train overlap), MMR, third-person rewrite, ablations (sumy methods, with/without rewrite, with/without filter). Say why each choice.
+### 2.2 System 1, classical
+Only techniques that predate pretrained transformers: hand-written rules, TF-IDF, graph centrality, n-gram counts and decision trees. The idea is *rewrite, rank, combine* (`src/dsproj/rewrite.py`, `classical.py`).
 
-### 2.3 Part A: System 2, pretrained transformer
+- **1. Segmentation.** Turns are split into sentences, because a turn is often as long as a whole summary. Greetings, fillers and names used to call someone are removed. Every sentence is a candidate. Shorter candidates cut at clause boundaries were tried and dropped (section 4.3).
+- **2. Rewriting, before ranking.** The references are in the third person and the dialogue is not, so about 25 ordered rules turn each candidate into reported speech according to its dialogue act: request ("Could you open...?" -> "#Person1# asks #Person2# to open..."), yes/no and wh-question (the inversion is undone and the verb agreed: "Did you buy it?" -> "asks #Person2# if #Person2# bought it"), suggestion, advice, order, wish, opinion, statement. Pronouns become speaker tags. A "we" excludes the listener when it addresses "you" ("we will miss you") or when the speaker serves a customer ("Can I help you, sir?"). Rewriting comes first so that the ranker scores exactly the text that will be shown.
+- **3. Ranking.** Supervised extraction in the spirit of Kupiec et al. (1995): gradient-boosted decision trees predict the ROUGE (mean of 1/2/L) of each candidate from 28 features we designed: position, dialogue act, speaker, length, digits and capitals, vague pronouns, type of the reply, similarity to the TF-IDF centroid, LexRank centrality, *word salience* (how often a dialogue word is kept in train summaries) and a bigram language model of train summaries. We predict a score rather than a yes/no label because several turns are partly useful.
+- **4. Combination.** A second boosted model scores whole summaries: each of the 8 best candidates alone, and every ordered pair of them. It learns length, redundancy and the choice between one and two sentences together, where MMR (Carbonell & Goldstein, 1998) needs hand-set weights. It beats all 9 MMR settings on validation (mean ROUGE 28.3 against 27.2 for the best one), so our selection rule keeps it. For readability, a statement without a verb ("Usually, but not in bad weather") is never chosen if there is an alternative, a statement about "it" or "that" without context gets a malus of 0.02, and two sentences with the same beginning are joined with "and".
+- **Training without leakage.** 35% of train gives the word statistics. The other 65% trains the ranker and the combiner by 3-fold cross-fitting: each dialogue is scored by a ranker that has not seen it, and the 3 models of each step are averaged at prediction time. Our first version used one fixed split; its mean ROUGE changed from 26.8 to 27.9 with the random seed alone (4 seeds, mean 27.4). Cross-fitting gives 27.9 to 28.3 (mean 28.1), so it is both better and more stable. Validation is used to choose the combination step and to read errors while writing the rules.
+
+### 2.3 System 2, pretrained transformer
 - **Model:** `google/flan-t5-base` from the Hugging Face Hub (encoder-decoder, 247.6M parameters, instruction-tuned T5; licence Apache 2.0 according to the model card, checked on 20 Dec 2026). Full fine-tuning, no adapters.
 - **Input:** the prefix "Summarize the following dialogue: " followed by the raw dialogue with its `#Person1#` / `#Person2#` tags, truncated to 512 tokens (2.0% of train inputs). Target: the reference summary, at most 64 tokens. Same prefix for the zero-shot run and for fine-tuning.
 - **Fine-tuning:** all 12,460 train dialogues, 3 epochs, learning rate 3e-4, batch size 16, 5% warm-up, weight decay 0.01, seed 42, fp32 on a Colab T4 (T5 is unstable in fp16 and the T4 has no native bf16). The epoch with the lowest validation loss is kept: epoch 2 (0.964; epoch 1 1.008, epoch 3 0.977). The hyperparameters were fixed in advance and not tuned.
-- **Decoding:** default beam search with 4 beams, no repeated trigram (`no_repeat_ngram_size=3`), at most 60 new tokens. Beams, length penalty, maximum length and no-repeat were tuned on validation only with `scripts/09_decode_sweep.py`, one setting at a time around the default (8 settings). Chosen setting: **4 beams, length penalty 1.0, 60 tokens, no n-gram blocking**. Its gain over the default is +4.3 ROUGE-1 (95% CI [3.1, 5.4]), +2.6 ROUGE-2 and +3.6 ROUGE-L, so it is not noise. Because the sweep is one-at-a-time, combinations of changed settings were not tested. 60 tokens was the largest limit tried and 18% of the summaries reached it, so a second sweep tried 60 / 80 / 100 / 128 tokens with the other settings fixed (`notebooks/T3b_length_and_size.ipynb`). 80 tokens wins on the selection metric: mean ROUGE +0.20 over 60 tokens, paired bootstrap 95% CI [+0.01, +0.41], so it is kept by our rule (barely). 100 and 128 tokens score the same as 80 (ROUGE-1 49.64 against 49.63, same average length): beyond 80 the model stops by itself. **Frozen setting for the test run: 4 beams, length penalty 1.0, at most 80 new tokens, no n-gram blocking.**
+- **Decoding:** default beam search with 4 beams, no repeated trigram (`no_repeat_ngram_size=3`), at most 60 new tokens. Beams, length penalty, maximum length and no-repeat were tuned on validation only with `scripts/09_decode_sweep.py`, one setting at a time around the default (8 settings). Chosen setting: **4 beams, length penalty 1.0, 60 tokens, no n-gram blocking**. Its gain over the default is +4.3 ROUGE-1 (95% CI [3.1, 5.4]), +2.6 ROUGE-2 and +3.6 ROUGE-L, so it is not noise. Because the sweep is one-at-a-time, combinations of changed settings were not tested. 60 tokens was the largest limit tried and 18% of the summaries reached it, so a second sweep tried 60 / 80 / 100 / 128 tokens with the other settings fixed (`notebooks/T3b_length_and_size.ipynb`). 80 tokens wins on the selection metric: mean ROUGE +0.20 over 60 tokens, paired bootstrap 95% CI [+0.01, +0.41], so it is kept by our rule (barely). 100 and 128 tokens score the same as 80 (ROUGE-1 49.64 against 49.63, same average length): beyond 80 the model stops by itself. **Frozen setting for the test run: 4 beams, length penalty 1.0, at most 80 new tokens, no n-gram blocking.** As post-processing, a last sentence cut by the limit is removed (20 of 500 summaries); ROUGE does not change significantly and every summary now ends properly.
 - **Data efficiency:** the same recipe (same hyperparameters, best epoch by validation loss, frozen decoding above) on random samples of 500 and 2,000 train dialogues (seed 42; the two samples are drawn independently, so the smaller one is not necessarily inside the larger). Results in section 4.3.
 - **Inference-only decoder model (no training):** `Qwen/Qwen2.5-1.5B-Instruct` (1.54B parameters) and, as a smaller check, `Qwen/Qwen2.5-0.5B-Instruct` (0.49B), both Apache 2.0, run locally with the model's chat template, greedy decoding, at most 60 new tokens. The system prompt (`prompts/summarize.txt`) asks for one to three third-person sentences, the speaker tags written exactly as `#Person1#` / `#Person2#`, and no fact absent from the dialogue. Zero-shot, then 3-shot: three short train dialogues drawn with seed 42 (`train_9913`, `train_1763`, `train_377`) are given as earlier user/assistant turns, the same three for every dialogue.
 - **Model size:** Flan-T5-small (77M) fine-tuned with exactly the same recipe and decoding, to measure what the larger model buys (section 4.3).
-
-### 2.4 Part B: polarity, search, setting, synthesis
-The tool takes a free-text request plus an optional polarity and setting, and returns the top 10 conversations of the collection (the 1,000 validation and test dialogues), each with its Part A summary, and a synthesis. Every component was developed on train only (pipeline runs on train dialogues, polarity rule tuned on 40 labelled train dialogues, setting classifier trained on train).
-
-- **Polarity definition** (full guidelines in appendix A). The opinion of any speaker, about the subject of the conversation or the things in it, counts; the annotator's opinion and politeness formulas do not. *Positive* or *negative* if clear opinions go only one way, *mixed* if both ways (pros and cons, or speakers who disagree), *neutral* if there is no clear opinion (transactions, information). A complaint that is fixed and thanked for stays *negative*. It becomes *mixed* only if the speaker also evaluates the result positively.
-- **Polarity methods.** The same two-step design for both methods, so that the comparison isolates the scorer. (1) Each turn, with politeness formulas removed by a pattern list, gets an opinion score in [-1, 1]. The classical scorer is VADER (lexicon and rules, which handle negation and intensifiers; Hutto & Gilbert, 2014). The transformer scorer is `cardiffnlp/twitter-roberta-base-sentiment-latest` (125M parameters, 3 classes), with p(positive) - p(negative). We chose a turn-level scorer because a dialogue is longer than what these models are trained on, and because the mixed label needs to know *where* each opinion is. (2) A rule aggregates the turns: a turn is an opinion if |score| reaches a threshold; neutral if neither side has enough total strength; mixed if both sides do and the weaker is at least a given fraction of the stronger; otherwise the stronger side. The three parameters are tuned per method by grid search on the 40 train dev labels (macro-F1).
-- **Third criterion: setting.** Where the conversation takes place (job interview, restaurant, hotel, medical, shopping, bank, travel and transport, housing, education, workplace, social and leisure, other). It is the first filter an analyst uses, and all the brief's example requests depend on it. DialogSum has no setting label, but every train dialogue has a free-text topic (7,187 distinct values). Ordered keyword rules turn the topic into a setting (weak label), and a TF-IDF (1-2 grams) + logistic-regression classifier learns to predict it from the dialogue text, so the collection's own topics are never used. Regularization was chosen by 3-fold cross-validation on train. Validation topics are used only as a noisy check (section 4.5).
-- **Search: lexical vs semantic.** BM25 over the dialogue text (stop words removed, Porter stemming) is the lexical method. The semantic method is `sentence-transformers/all-MiniLM-L6-v2` (22.7M parameters; Reimers & Gurevych, 2019). A dialogue is cut into windows of 4 turns (stride 2) because the encoder truncates long inputs and a request often concerns one part of the conversation; a dialogue's score is that of its best window. A third method fuses the two rankings by reciprocal rank (k = 60), which has no weight to tune. We index the dialogues rather than the summaries so that search does not depend on a Part A system's errors.
-- **Combining criteria.** Content ranks the collection; polarity and setting then **filter** it (an analyst who asks for negative opinions in hotels wants nothing else). The cost is that a classifier error removes a relevant conversation, and a list can be shorter than 10, which counts against precision. A *prefer* mode (matches first, then the rest) is available for comparison.
-- **Synthesis: extractive and verifiable.** It is not generated by a language model. It is computed: (1) the number of conversations and their ids; (2) the most distinctive words of the returned dialogues against the collection, with the number of conversations containing each, plus the summary of the top result; (3) predicted settings and (4) predicted polarities, with exact counts; (5-6) recurring reasons, i.e. content words found in the negative (positive) opinion turns of at least two returned conversations, with their ids. Every statement is numbered and points to conversations, so it can be checked one by one. The counts are exact for the predicted labels, so their errors are the classifier's errors, which the check measures.
 
 ---
 
 ## 3. Experimental setup
 
-> Brief requires: data used for tuning and for testing, settings, hardware, annotation guidelines.
-
 - **Seed:** 42 for every random choice. **Test set:** all 500 test dialogues (3 references each), no subset, the same for all systems.
 - **No tuning on test.** All choices (methods, prompts, thresholds, hyperparameters) are made on train and validation. The test split is run once, at the end, with a `--final` flag that the scripts require.
-- **Part B development** uses train only; the search collection is validation plus test (1,000 dialogues).
 - **Use of each split.** Train: learning, baseline parameters. Validation: choosing methods, prompts, thresholds, hyperparameters and decoding settings. Test: one final evaluation.
 - **Model selection.** The best setting is the one with the highest mean of ROUGE-1, ROUGE-2 and ROUGE-L on validation. Validation has one reference and test has three, so only the ranking of settings is used, not the absolute scores. Because ROUGE F1 rewards matching the reference length, every table shows the average summary length. If two settings differ by less than their 95% bootstrap confidence interval, we keep the simpler or cheaper one.
 - **Metric.** ROUGE-1, ROUGE-2 and ROUGE-L (`rouge_score`, stemming on, F1 x 100). With several references the best-matching reference is kept for each dialogue, then scores are averaged over dialogues. 95% confidence intervals come from a bootstrap over dialogues (1,000 resamples, seed 42).
 - **Complementary evaluation.** (a) Blind manual scoring of 30 random test dialogues by both of us on correctness, coverage and fluency (1 to 5), with the summaries of all systems and a hidden human reference shuffled together; agreement is the quadratic-weighted Cohen's kappa. (b) A faithfulness proxy: the share of names and numbers in a summary that appear in the dialogue (it misses paraphrases and is vacuous when a summary contains no name or number).
 - **Cost.** Hardware, time and parameters of every run are logged in `outputs/costs.csv`.
-> TO DO: hardware for each run, library versions, annotation guidelines (appendix A). The full protocol is in `PROTOCOL.md`.
+- **Hardware and versions.** Fine-tuning and generation with transformers: Colab Tesla T4. Baselines and classical system: laptop CPU (12 threads). Library versions are in `requirements.txt`.
 
 ---
 
 ## 4. Results
 
-> Brief requires: Part A one table systems x metrics + the extra evaluation; Part B annotator agreement, polarity scores, precision of each search method, verification of the syntheses; costs; at least one success and one failure per system.
-
-### 4.1 Part A: main table (test, 500 dialogues, 3 references)
+### 4.1 Main table
 > TO DO (at the very end, once): rows = baselines, classical, transformer (+ extras), human ceiling; columns = ROUGE-1, ROUGE-2, ROUGE-L, average length, faithfulness. Produced by `python scripts/06_evaluate_all.py --split test --final --ci`.
 
 **Development results on validation (500 dialogues, 1 reference; mean with 95% bootstrap CI).** These numbers are not test results and are used only to understand the metric and to set the bar for the real systems.
@@ -139,12 +105,14 @@ The tool takes a free-text request plus an optional polarity and setting, and re
 | Flan-T5-base, zero-shot | 30.06 [28.88, 31.36] | 11.27 [10.23, 12.36] | 25.66 [24.47, 26.87] | 15.5 |
 | Flan-T5-base, fine-tuned (default decoding) | 45.06 [43.91, 46.34] | 21.54 [20.16, 22.86] | 37.89 [36.60, 39.15] | 22.9 |
 | Flan-T5-base, fine-tuned (tuned decoding, no n-gram blocking, 60 tokens) | 49.35 [48.05, 50.64] | 24.08 [22.61, 25.47] | 41.50 [40.20, 42.74] | 21.8 |
-| Flan-T5-base, fine-tuned (same, 80 tokens: **frozen setting**) | **49.63 [48.34, 50.92]** | **24.27 [22.78, 25.71]** | **41.63 [40.37, 42.87]** | 22.6 |
+| Flan-T5-base, fine-tuned (same, 80 tokens) | 49.63 [48.34, 50.92] | 24.27 [22.78, 25.71] | 41.63 [40.37, 42.87] | 22.6 |
+| **Flan-T5-base, final system** (same, cut endings removed) | **49.49 [48.23, 50.79]** | **24.23 [22.77, 25.68]** | **41.56 [40.29, 42.78]** | 22.2 |
 | Flan-T5-small, fine-tuned (same recipe, 60 tokens) | 45.63 [44.39, 46.86] | 20.37 [19.02, 21.78] | 37.20 [35.91, 38.36] | 22.5 |
 | Flan-T5-base, zero-shot, tuned decoding | 31.00 [29.89, 32.14] | 10.86 [9.90, 11.85] | 25.61 [24.57, 26.71] | 24.1 |
 | Qwen2.5-1.5B-Instruct, zero-shot | 28.77 [27.76, 29.81] | 8.98 [8.25, 9.81] | 22.86 [21.99, 23.75] | 22.8 |
 | Qwen2.5-1.5B-Instruct, 3-shot | 34.45 [33.17, 35.69] | 11.94 [10.81, 13.02] | 28.61 [27.50, 29.74] | 16.0 |
 | Qwen2.5-0.5B-Instruct, 3-shot | 29.93 [28.95, 31.03] | 9.20 [8.43, 10.03] | 23.67 [22.76, 24.54] | 25.8 |
+| **Classical system** (rewrite, rank, combine) | **38.59 [37.34, 39.84]** | **14.9 [13.73, 16.08]** | **31.26 [30.15, 32.52]** | 23.0 |
 | (Reference 1, for length) | | | | 20.9 |
 
 Word counts in this table split on spaces and count the `#Person1#` tags as words (so a reference averages 20.9 on validation and 22.9 on train). The statistics of section 1.2 do not count the tags (20.65 on train); both conventions describe the same text.
@@ -164,13 +132,30 @@ What this shows:
 - **Prompting a 6x larger decoder model does not replace fine-tuning.** Qwen2.5-1.5B with 3 examples is the best system without training (ROUGE-1 34.5, above the zero-shot Flan-T5 and the best baseline, intervals not overlapping), but it stays 15 ROUGE-1 and 12 ROUGE-2 points below the fine-tuned Flan-T5-base, which has 6 times fewer parameters. Zero-shot, it is no better than the first-23-words baseline (intervals overlap).
 - **The examples mostly teach the format.** Zero-shot, Qwen uses the `#Person1#` tags in only 31 of 500 summaries despite the instruction; it writes "Person1" without `#` or generic subjects ("The woman", "The couple"). With 3 examples, 314 of 500 summaries use the tags and the summaries get shorter (16.0 words, below the reference length, which costs ROUGE recall). Its faithfulness proxy (0.91 3-shot, 0.88 zero-shot) is lower than that of every Flan-T5 run except the default-decoding one (0.85), so invented names are worth checking in the manual evaluation.
 - **The 0.5B model is too small for this task:** with the same 3 examples it scores below the 1.5B model by 4.5 ROUGE-1 and often repeats itself ("Jimmy says he wants to go..." several times on dev_1).
+- **The classical system is well above the baselines and below fine-tuning.** Paired bootstrap on ROUGE-1: +10.1 over the first 23 words (95% CI [8.9, 11.3]), +4.1 over Qwen2.5-1.5B with 3 examples ([2.6, 5.7]), and -10.9 against the final Flan-T5-base ([-12.3, -9.5]). It passes the ROUGE-1 of the best single-turn oracle (33.5), which is possible because it rewrites, but not its ROUGE-2 (16.9).
+- **Its faithfulness proxy of 1.0 must not be over-read.** Names and numbers are copied, so the proxy cannot fail. Its real errors are others: pronouns without antecedent ("it", "that", "she", in 52 of 500 summaries), two unrelated sentences put together, and a detail chosen instead of the gist (section 4.5).
 - **Tuning on validation inflates validation scores slightly;** the final, unbiased number is the one on the test set.
 
-### 4.2 Part A: complementary evaluation
+### 4.2 Complementary evaluation
 > TO DO: blind manual scoring of 20-30 test dialogues by both of us (correctness, coverage, fluency), agreement; faithfulness check (names and numbers found in the dialogue).
 
-### 4.3 Part A: ablations and data-efficiency curve
-Flan-T5-base fine-tuned on 0 (zero-shot), 500, 2,000 and all 12,460 train dialogues, same recipe and decoding (validation, 500 dialogues, 1 reference; `outputs/data_curve.md`, plot in `outputs/data_curve.png`).
+### 4.3 Ablations and data-efficiency curve
+**Classical system** (validation; each variant is retrained; difference = full system minus variant, paired bootstrap 95% CI; `outputs/runs/classical_ablations.csv`, `classical_sumy.csv`).
+
+| Variant | ROUGE-1 | ROUGE-2 | ROUGE-L | ROUGE-1 difference |
+|---|---|---|---|---|
+| Full system | 38.59 | 14.90 | 31.26 | |
+| Without rewriting | 32.92 | 10.68 | 26.53 | +5.67 [4.68, 6.69] |
+| Without learnt word statistics (salience, language model) | 37.25 | 14.18 | 30.42 | +1.34 [0.54, 2.14] |
+| With extra clause candidates (compression) | 38.02 | 14.52 | 30.83 | +0.56 [-0.02, 1.12] |
+| LexRank, 2 sentences (best textbook method) | 28.46 | 7.54 | 22.74 | |
+| LexRank, 2 sentences + our rewriting | 32.66 | 10.09 | 26.27 | |
+
+- **Rewriting is the most useful component.** It is worth 5.7 ROUGE-1 in our system, and it adds about 4 points to every 2-sentence textbook method (Luhn, LSA, LexRank, TextRank, KL-Sum), which without it only equal the trivial baseline (26.5 to 28.5 ROUGE-1). These methods were designed for news, where the text is already in the third person.
+- **Supervision adds as much again:** from 32.7 (LexRank with our rewriting) to 38.6.
+- **Compression does not help,** so it is not in the system.
+
+**Transformer: data-efficiency curve.** Flan-T5-base fine-tuned on 0 (zero-shot), 500, 2,000 and all 12,460 train dialogues, same recipe and decoding (validation, 500 dialogues, 1 reference; plot in `outputs/data_curve.png`).
 
 | Train dialogues | ROUGE-1 | ROUGE-2 | ROUGE-L | Faithfulness | Avg. words | Training (T4) |
 |---|---|---|---|---|---|---|
@@ -185,21 +170,13 @@ Flan-T5-base fine-tuned on 0 (zero-shot), 500, 2,000 and all 12,460 train dialog
 
 **Model size.** Flan-T5-small (77M parameters, 3.2 times fewer) fine-tuned with the same recipe on all of train reaches ROUGE-1/2/L 45.6 / 20.4 / 37.2, against 49.4 / 24.1 / 41.5 for Flan-T5-base with the same 60-token decoding (intervals do not overlap). It trains in 22 min instead of 83 on a T4 and summarizes 3 times faster (0.10 s against 0.29 s per dialogue). The small model loses 3.7 ROUGE-1, about as much as training the base model on 500 examples instead of all of train (section above), and it repeats itself more often (42 summaries with a repeated 4-gram, against 16). Its best epoch was the third (validation loss 1.134, barely below 1.136 at epoch 2), so it may still be under-trained.
 
-### 4.4 Part B: polarity
-> TO DO: Cohen's kappa on 30 double-labelled dialogues, how disagreements were resolved, accuracy, macro-F1 and confusion matrix of each method on 80 labelled dialogues.
-
-### 4.5 Part B: search
-> TO DO: at least 6 requests (written before looking at results); P@5 and P@10 per request and method.
-
-### 4.6 Part B: synthesis check
-> TO DO: for each request, whether every statement is supported and whether the counts are correct; errors found.
-
-### 4.7 Costs
+### 4.4 Costs
 Measured on Colab (Tesla T4, free tier) and on the laptop CPU; inference times are for the 500 validation dialogues with 4 beams (from `outputs/costs.csv`).
 
 | System | Hardware | Training time | Inference (500 dialogues) | Parameters |
 |---|---|---|---|---|
 | Baselines (Lead-1/2, first N words, constant) | laptop CPU | none | under 1 s | none |
+| Classical system | laptop CPU | 77 s (6 processes) | 18.2 s (0.04 s per dialogue) | boosted trees, 7.6 MB on disk |
 | Flan-T5-base, zero-shot | Tesla T4 | none | 141.7 s (0.28 s per dialogue) | 248M |
 | Flan-T5-base, fine-tuned (3 epochs, fp32) | Tesla T4 | 4,973 s (82.9 min) | 147.8 s (0.30 s per dialogue) | 248M, all trainable |
 | Flan-T5-base, fine-tuned on 500 dialogues | Tesla T4 | 317 s (5.3 min) | 145.8 s (0.29 s per dialogue) | 248M, all trainable |
@@ -211,10 +188,24 @@ Measured on Colab (Tesla T4, free tier) and on the laptop CPU; inference times a
 
 Qwen uses greedy decoding and Flan-T5 uses 4 beams, so their inference times are not directly comparable. The 3 examples make each Qwen prompt longer, which costs 40% more time than zero-shot.
 
-> TO DO: the classical system and the final test-set inference.
+> TO DO: the final test-set inference.
 
-### 4.8 Examples
-> TO DO: at least one success and one failure per system, with the dialogue id and an explanation.
+### 4.5 Examples
+Validation dialogues (to be completed with test examples after the final run).
+
+| System | Id | Output (shortened) | Comment |
+|---|---|---|---|
+| Lead-2 | dev_118, success | "#Person1#: This is 911. #Person2#: Send an ambulance fast! My husband is having a heart attack!" | The purpose is stated in the first two turns |
+| Lead-2 | dev_374, failure | "#Person1#: Hello, is this house keeper? #Person2#: Yes, Madam, may I help you?" | The call only starts here; the request (clean the room) comes later |
+| Classical | dev_118, success | "#Person2# tells #Person1# to send an ambulance fast. #Person2# tells #Person1# #Person2#'s husband is having a heart attack." | An order and a statement are turned into reported speech |
+| Classical | dev_209, success | "#Person2# stopped #Person1# for driving through a red light. #Person2# will have to write #Person1# a ticket." | Two complementary sentences chosen |
+| Classical | dev_92, failure | "#Person1# tells #Person2# Anna just email to say that the managers meeting is put off..." | The real subject (worry about a silent sister) is spread over several turns; the opening topic is chosen |
+| Classical | dev_349, failure | "#Person1# always takes the train. #Person2# tells #Person1# to read a book or the newspaper." | The gist (going to work in bad weather) is never said in one sentence, and an elliptical answer is read as an order |
+| Flan-T5-base, final | dev_103, success | "#Person1# buys a digital camera with #Person2#'s assistance." | Abstracts the outcome of a long exchange in one sentence |
+| Flan-T5-base, final | dev_435, failure | "...Mary told her she had seen John with John last night." | Mary saw #Person1# with John: a speaker is replaced by a name, and the declaration of love is missed |
+| Flan-T5-base, zero-shot | dev_160, failure | "Ben is forming his own band." | One detail, no speaker tags |
+| Qwen2.5-1.5B, 3-shot | dev_457, success | "#Person2# orders seafood and vegetables from #Person1#." | Correct and short |
+| Qwen2.5-1.5B, 3-shot | dev_81, failure | "Jim complains more than his colleagues." | One fact, the two speakers' opinions are missing |
 
 ---
 
@@ -222,7 +213,7 @@ Qwen uses greedy decoding and Flan-T5 uses 4 beams, so their inference times are
 > TO DO: per method, illustrated with our own results and examples.
 
 ## 6. Conclusion
-> TO DO: classical vs transformer across both parts (quality, cost, faithfulness, effort).
+> TO DO: classical vs transformer (quality, cost, faithfulness, effort).
 
 ## 7. Who did what
 > TO DO: one short paragraph per student.
@@ -231,21 +222,25 @@ Qwen uses greedy decoding and Flan-T5 uses 4 beams, so their inference times are
 
 ## Appendices
 
-### A. Annotation guidelines
-> TO DO: copy from the guidelines file once final.
+### A. Scale of the manual evaluation
+Each summary gets three scores from 1 to 5, given independently by two people who do not see the system names.
+
+| Score | Correctness | Coverage | Fluency |
+|---|---|---|---|
+| 5 | every statement is in the dialogue | all main points | natural English, third person |
+| 3 | one small error or unsupported detail | about half of them | understandable, some errors or copied first-person text |
+| 1 | main fact wrong or invented | main point missing | broken |
 
 ### B. Models, datasets and licences
 - Dataset: DialogSum, `knkarthick/dialogsum`, CC BY-NC-SA 4.0 (dataset card). Chen, Y., Liu, Y., Chen, L., Zhang, Y. (2021). DialogSum: A Real-Life Scenario Dialogue Summarization Dataset. Findings of ACL.
 - `google/flan-t5-base` (Hugging Face Hub), Apache 2.0 (model card, checked 20 Dec 2026). Chung, H. W. et al. (2022). Scaling Instruction-Finetuned Language Models. arXiv:2210.11416.
 - `Qwen/Qwen2.5-1.5B-Instruct` and `Qwen/Qwen2.5-0.5B-Instruct` (Hugging Face Hub), Apache 2.0 (model cards, checked 20 Dec 2026). Qwen Team (2024). Qwen2.5: A Party of Foundation Models; Yang, A. et al. (2024). Qwen2 Technical Report. arXiv:2407.10671.
-- `cardiffnlp/twitter-roberta-base-sentiment-latest` (Hugging Face Hub), CC BY 4.0 (model card, checked 20 Dec 2026). Loureiro, D. et al. (2022). TimeLMs: Diachronic Language Models from Twitter. ACL System Demonstrations.
-- `sentence-transformers/all-MiniLM-L6-v2` (Hugging Face Hub), Apache 2.0 (model card, checked 20 Dec 2026). Reimers, N., Gurevych, I. (2019). Sentence-BERT. EMNLP.
-- VADER (`vaderSentiment`): Hutto, C., Gilbert, E. (2014). VADER: A Parsimonious Rule-based Model for Sentiment Analysis of Social Media Text. ICWSM. BM25 (`rank_bm25`): Robertson, S., Zaragoza, H. (2009). The Probabilistic Relevance Framework: BM25 and Beyond.
-> TO DO: the classical system's libraries and models, every library (with versions and licences) and tutorial used.
+- Classical system: Porter stemmer (`nltk`), gradient-boosted trees (`scikit-learn`), textbook summarizers for comparison (`sumy`). Kupiec, J., Pedersen, J., Chen, F. (1995). A Trainable Document Summarizer. SIGIR. Erkan, G., Radev, D. (2004). LexRank. JAIR. Carbonell, J., Goldstein, J. (1998). The Use of MMR. SIGIR. No pretrained model.
+> TO DO: every library (with versions and licences) and tutorial used.
 
 ### C. Use of an AI assistant (required by the brief)
 We used an AI coding assistant (Claude Code, Anthropic) during the project, as required by section 8 of the brief to declare.
-- **What it did:** wrote and revised most of the code in this repository (data loading, the ROUGE evaluation harness with confidence intervals, the baselines, the fine-tuning, prediction and decoding-sweep scripts, the Colab notebooks, the tests), drafted `PROTOCOL.md`, the README and the structure and first drafts of this report, and suggested the experiment plan (zero-shot, fine-tuning, data-efficiency curve, decoding tuning).
+- **What it did:** wrote and revised most of the code in this repository (data loading, the classical system and its rewriting rules, the ROUGE evaluation harness with confidence intervals, the baselines, the fine-tuning, prediction and decoding-sweep scripts, the Colab notebooks, the tests), drafted the evaluation protocol, the README and the structure and first drafts of this report, and suggested the experiment plan (zero-shot, fine-tuning, data-efficiency curve, decoding tuning).
 - **What it did not do:** it was not used as a system in the project (no closed API produces any summary or label); all systems run on open models that we ran ourselves. The models were run by us in Colab; the numbers in this report are copied from the output of our own runs.
 - **How we checked it:** we ran the offline tests and every script, compared the outputs with the dataset (for example the split sizes, and details of generated summaries against their dialogues), and read generated summaries ourselves.
 > TO DO (each student): add what you personally wrote, changed or rejected, and confirm that you can explain every part of the code and of the report.
@@ -260,5 +255,7 @@ python tests/test_smoke.py
 python scripts/00a_explore_data.py
 python scripts/00_data_analysis.py
 python scripts/01_run_baselines.py            # baselines on validation
+python scripts/02_run_classical.py            # classical system
 python scripts/06_evaluate_all.py --split validation --ci
 ```
+The transformer runs are in the Colab notebooks (`notebooks/`).

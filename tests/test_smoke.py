@@ -12,7 +12,7 @@ from dsproj.data import dialogue_key, group_dialogues, parse_turns
 from dsproj.manual_eval import agreement, scores_by_system
 from dsproj.metrics import (avg_words, bootstrap_ci, faithfulness, human_ceiling, paired_bootstrap,
                             per_dialogue_rouge, rouge_scores)
-from dsproj.utils import ROOT, load_config, load_predictions, require_final, save_predictions, set_seed
+from dsproj.utils import ROOT, finish_sentence, load_config, load_predictions, require_final, save_predictions, set_seed
 
 D1 = ("#Person1#: Ms. Dawson, I need you to take a dictation for me.\n#Person2#: Yes, sir...\n"
       "#Person1#: This should go out as a memo to all employees by this afternoon.")
@@ -60,6 +60,9 @@ with tempfile.TemporaryDirectory():
     path = save_predictions("unit_test_system", "validation", {"b": "second", "a": "first"})
     assert load_predictions(path) == {"a": "first", "b": "second"}
     path.unlink()
+assert finish_sentence("#Person1# buys a 2.5 kg bag. #Person2") == "#Person1# buys a 2.5 kg bag."
+assert finish_sentence("They like it.") == "They like it." and finish_sentence("Mr. White wants a") == "Mr. White wants a."
+assert finish_sentence("") == ""
 try:
     require_final("test", False)
     raise AssertionError("the test-set guard did not refuse")

@@ -1,0 +1,5 @@
+system,rouge1,rouge2,rougeL,mean,words,faithfulness,full_minus_this_R1,full_minus_this_R2
+full system,38.59,14.9,31.26,28.25,23.0,1.0,,
+without rewriting (raw tagged sentences),32.92,10.68,26.53,23.38,22.3,0.9977,"+5.67 [4.68, 6.69]","+4.21 [3.31, 5.15]"
+with clause candidates (compression),38.02,14.52,30.83,27.79,22.8,1.0,"+0.56 [-0.02, 1.12]","+0.38 [-0.22, 0.99]"
+without learnt word statistics,37.25,14.18,30.42,27.28,23.5,1.0,"+1.34 [0.54, 2.14]","+0.72 [0.00, 1.40]"

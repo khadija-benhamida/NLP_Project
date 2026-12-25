@@ -1,0 +1,11 @@
+system,rouge1,rouge2,rougeL,mean,words,faithfulness
+select=combine,38.59,14.9,31.26,28.25,23.0,1.0
+select=mmr k=2 lam=0.9 max_words=35,37.15,14.34,30.05,27.18,25.7,1.0
+select=mmr k=2 lam=0.7 max_words=35,37.22,14.15,29.69,27.02,25.8,1.0
+select=mmr k=2 lam=0.9 max_words=25,36.71,14.04,30.04,26.93,21.6,1.0
+select=mmr k=2 lam=0.7 max_words=25,36.71,13.87,29.84,26.81,21.6,1.0
+select=mmr k=3 lam=0.9 max_words=25,36.08,13.64,29.47,26.4,22.8,1.0
+select=mmr k=3 lam=0.7 max_words=25,36.07,13.5,29.35,26.31,22.8,1.0
+select=mmr k=1 lam=0.9 max_words=35,35.34,13.24,29.42,26.0,14.2,1.0
+select=mmr k=3 lam=0.9 max_words=35,34.96,13.37,28.14,25.49,31.6,1.0
+select=mmr k=3 lam=0.7 max_words=35,35.11,13.22,27.9,25.41,31.6,1.0

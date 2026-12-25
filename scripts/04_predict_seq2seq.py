@@ -15,7 +15,7 @@ import time
 from dsproj.costs import hardware, timed
 from dsproj.data import get_items
 from dsproj.metrics import avg_words, faithfulness, rouge_scores
-from dsproj.utils import load_config, out_dir, require_final, save_predictions, set_seed
+from dsproj.utils import finish_sentence, load_config, out_dir, require_final, save_predictions, set_seed
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--ckpt", required=True, help="local checkpoint folder or Hugging Face model id")
@@ -26,6 +26,7 @@ ap.add_argument("--beams", type=int, default=4)
 ap.add_argument("--length_penalty", type=float, default=1.0)
 ap.add_argument("--max_new_tokens", type=int, default=60)
 ap.add_argument("--no_repeat", type=int, default=3, help="no_repeat_ngram_size (0 = off)")
+ap.add_argument("--finish", action="store_true", help="drop a last sentence cut by the token limit")
 ap.add_argument("--bs", type=int, default=16)
 ap.add_argument("--limit", type=int, default=None, help="dry-run on the first N dialogues (validation only)")
 a = ap.parse_args()
@@ -56,7 +57,7 @@ with timed(a.name, f"inference_{a.split}", params=f"{n_params / 1e6:.0f}M",
             out = model.generate(**enc, num_beams=a.beams, length_penalty=a.length_penalty,
                                  max_new_tokens=a.max_new_tokens, no_repeat_ngram_size=a.no_repeat)
         for it, o in zip(batch, tok.batch_decode(out, skip_special_tokens=True)):
-            preds[it["id"]] = " ".join(o.split())
+            preds[it["id"]] = finish_sentence(" ".join(o.split())) if a.finish else " ".join(o.split())
 seconds = time.time() - t0
 
 save_predictions(a.name, a.split, preds)
@@ -65,7 +66,7 @@ dlg = {it["id"]: it["dialogue"] for it in items}
 scores = rouge_scores(preds, refs)
 run = {"name": a.name, "ckpt": a.ckpt, "split": a.split, "n": len(items), "hardware": hardware(),
        "params_M": round(n_params / 1e6, 1), "beams": a.beams, "length_penalty": a.length_penalty,
-       "max_new_tokens": a.max_new_tokens, "no_repeat": a.no_repeat, "seconds": round(seconds, 1),
+       "max_new_tokens": a.max_new_tokens, "no_repeat": a.no_repeat, "finish": a.finish, "seconds": round(seconds, 1),
        "seconds_per_dialogue": round(seconds / max(len(items), 1), 3), **scores,
        "faithfulness": faithfulness(preds, dlg), "avg_words": avg_words(preds)}
 (out_dir("runs") / f"{a.name}__{a.split}_predict.json").write_text(json.dumps(run, indent=1), encoding="utf-8")

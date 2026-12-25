@@ -3,10 +3,6 @@ baseline_lead1,inference_validation,0.0,"CPU (Intel64 Family 6 Model 154 Steppin
 baseline_lead2,inference_validation,0.0,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",0,n=500
 baseline_first23words,inference_validation,0.0,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",0,n=500
 baseline_constant,inference_validation,0.0,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",0,n=500
-dryrun_cpu,train,69.6,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",77M total / 76.96M trainable,google/flan-t5-small n_train=32 epochs=1.0 lr=0.0003 bs=8x1 fp32 lora=False
-dryrun_cpu,inference_validation,21.8,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",77M,beams=4 lp=1.0 max_new=60 n=10
-dryrun_zeroshot_small,inference_validation,13.2,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",77M,beams=4 lp=1.0 max_new=60 n=10
-dryrun_llm_1shot,inference_validation,7.9,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",135M,shots=1 n=4
 flan_t5_base_zeroshot,inference_validation,141.7,Tesla T4,248M,beams=4 lp=1.0 max_new=60 n=500
 t5base_full,train,4973.1,Tesla T4,248M total / 247.58M trainable,google/flan-t5-base n_train=12460 epochs=3.0 lr=0.0003 bs=16x1 fp32 lora=False resumed=False
 t5base_full,inference_validation,147.8,Tesla T4,248M,beams=4 lp=1.0 max_new=60 n=500
@@ -20,9 +16,7 @@ flan_t5_base_zeroshot_nr0,inference_validation,143.7,Tesla T4,248M,beams=4 lp=1.
 qwen15_zeroshot,inference_validation,118.5,Tesla T4,1544M,shots=0 n=500
 qwen15_3shot,inference_validation,165.4,Tesla T4,1544M,shots=3 n=500
 qwen05_3shot,inference_validation,109.2,Tesla T4,494M,shots=3 n=500
-partb_polarity_vader,inference_turns,0.5,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",lexicon,"1040 dialogues, 9801 turns (model load 0 s not included)"
-partb_polarity_roberta,inference_turns,450.2,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",125M,"1040 dialogues, 9801 turns (model load 8 s not included)"
-partb_setting_tfidf_lr,train,292.7,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",linear,n_train=12460 best_C=4.0 cv_macro_f1=0.6089
-partb_setting_tfidf_lr,inference_collection,0.3,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",linear,n=1000
 t5small_full,train,1319.9,Tesla T4,77M total / 76.96M trainable,google/flan-t5-small n_train=12460 epochs=3.0 lr=0.0003 bs=16x1 fp32 lora=False resumed=False
 t5small_full,inference_validation,49.3,Tesla T4,77M,beams=4 lp=1.0 max_new=60 n=500
+classical,train,77.1,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",boosted trees,n_train=12460 6 processes
+classical,inference_validation,18.2,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",boosted trees,n=500 {'select': 'combine'}

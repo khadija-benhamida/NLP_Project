@@ -1,9 +1,0 @@
-id,type,query,polarity,setting,status,written_on
-1,content only,people talking about losing weight or keeping fit,,,draft,
-2,content only,someone asks how to get to a place in the city,,,draft,
-3,content only,planning a birthday party,,,draft,
-4,content + polarity,opinions about a film or a movie they watched,negative,,draft,
-5,content + polarity,a product that was bought does not work or is broken,negative,,draft,
-6,content + polarity + setting,a customer is unhappy with the food or the service,negative,restaurant,draft,
-7,content + polarity + setting,a job interview that goes well for the candidate,positive,job_interview,draft,
-8,content + polarity + setting,problems with a hotel room,negative,hotel,draft,

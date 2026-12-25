@@ -1,4 +1,4 @@
-﻿# Versions tested locally (Python 3.12). torch is not listed: Colab already has a CUDA build;
+# Versions tested locally (Python 3.12). torch is not listed: Colab already has a CUDA build;
 # locally install it separately (pip install torch).
 datasets==5.2.0
 transformers==5.27.1
@@ -12,8 +12,5 @@ scikit-learn
 rouge-score
 python-docx
 matplotlib            # data-efficiency plot (scripts/10)
-# Part B
-nltk==3.10.4          # Porter stemmer (no corpus download needed)
-rank-bm25==0.2.2
-vaderSentiment==3.3.2
-sentence-transformers==6.3.0
+sumy==0.15.0          # textbook summarizers for comparison (scripts/02 --sumy)
+nltk==3.10.4          # Porter stemmer; sumy also needs: python -m nltk.downloader punkt_tab

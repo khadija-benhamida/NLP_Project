@@ -1,6 +1,7 @@
 """Shared helpers: paths, config, seeds, prediction files, the test-set guard."""
 import json
 import random
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -40,6 +41,15 @@ def require_final(split, final):
             "Refusing to use the TEST split without --final. "
             "Tune on validation; run the test evaluation once, at the very end."
         )
+
+
+def finish_sentence(text):
+    """Drop a last sentence cut by the token limit; if it is the only one, just close it."""
+    text = text.strip()
+    if not text or re.search(r"[.!?][\"')]*$", text):
+        return text
+    m = re.match(r"(.*(?<!Mr)(?<!Ms)(?<!Mrs)(?<!Dr)[.!?][\"')]*)\s+(?=[A-Z#\"'])", text)
+    return m[1] if m else re.sub(r"[,;:\s]*#?$", "", text) + "."
 
 
 def save_predictions(system, split, preds):

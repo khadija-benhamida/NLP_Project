@@ -1,0 +1,21 @@
+system,rouge1,rouge2,rougeL,mean,words,faithfulness
+"Luhn, 1 sentence",22.39,5.77,19.65,15.94,10.8,0.9985
+"Luhn, 1 sentence + our rewrite",28.14,8.18,23.63,19.98,11.7,1.0
+"Luhn, 2 sentences",27.63,7.3,22.45,19.13,21.2,0.9978
+"Luhn, 2 sentences + our rewrite",31.68,9.97,25.77,22.47,23.1,1.0
+"LSA, 1 sentence",23.04,5.73,19.35,16.04,15.8,0.9987
+"LSA, 1 sentence + our rewrite",28.41,7.62,22.98,19.67,16.7,1.0
+"LSA, 2 sentences",27.73,7.4,21.75,18.96,28.3,0.9979
+"LSA, 2 sentences + our rewrite",31.88,9.82,24.93,22.21,30.3,1.0
+"LexRank, 1 sentence",22.88,5.73,19.97,16.19,10.5,0.9984
+"LexRank, 1 sentence + our rewrite",28.85,8.23,24.02,20.37,11.5,1.0
+"LexRank, 2 sentences",28.46,7.54,22.74,19.58,20.8,0.9976
+"LexRank, 2 sentences + our rewrite",32.66,10.09,26.27,23.01,22.8,1.0
+"TextRank, 1 sentence",22.48,5.38,19.07,15.64,13.2,0.9985
+"TextRank, 1 sentence + our rewrite",28.52,7.58,23.25,19.78,14.1,1.0
+"TextRank, 2 sentences",27.69,7.11,21.83,18.88,24.3,0.9985
+"TextRank, 2 sentences + our rewrite",31.84,9.19,25.09,22.04,26.1,1.0
+"KL-Sum, 1 sentence",22.68,5.69,19.43,15.93,14.7,1.0
+"KL-Sum, 1 sentence + our rewrite",28.02,7.57,23.07,19.55,15.6,1.0
+"KL-Sum, 2 sentences",26.46,6.62,20.84,17.97,24.5,1.0
+"KL-Sum, 2 sentences + our rewrite",30.69,8.83,24.21,21.24,26.5,1.0

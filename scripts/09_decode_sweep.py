@@ -7,7 +7,7 @@ which is cheap and readable. Use --mode grid for the full product of the lists.
   python scripts/09_decode_sweep.py --ckpt checkpoints/t5base_full --name t5base_full
   python scripts/09_decode_sweep.py --ckpt checkpoints/dryrun_cpu --name dryrun_cpu --limit 10 --bs 5   (dry-run)
 
-Selection rule (PROTOCOL.md): the best setting has the highest mean of ROUGE-1/2/L on validation. If another setting
+Selection rule: the best setting has the highest mean of ROUGE-1/2/L on validation. If another setting
 is within the noise (paired bootstrap CI of the difference contains 0), the report keeps the simpler/faster one:
 the script prints the paired comparison best-vs-default so you can apply the rule.
 Writes outputs/runs/<name>_sweep.json and .md, and the predictions of the best setting as <name>_best (validation).
