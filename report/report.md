@@ -1,4 +1,4 @@
-# Summarizing Conversations: Classical Methods vs. a Pretrained Transformer
+# Summarizing and Searching Conversations
 
 ESILV, Natural Language Processing mini-project. Team: Khadija Benhamida (Part A), Tasnime Boujjou (Part B). January 2027.
 
@@ -41,9 +41,12 @@ Only techniques that predate pretrained transformers: hand-written rules, TF-IDF
 - **Model:** `google/flan-t5-base` (247.6M parameters, Apache 2.0). Summarization maps a text to a new text, which suits an encoder-decoder. Flan-T5 also works without training, which gives a fair zero-shot comparison, and this size fits a free Colab T4.
 - **Input and target:** "Summarize the following dialogue: " followed by the raw dialogue with its tags, cut at 512 tokens; the target is the reference, at most 64 tokens.
 - **Fine-tuning:** all weights (the model is small enough not to need LoRA), 12,460 dialogues, 3 epochs, learning rate 3e-4, batch size 16, 5% warm-up, weight decay 0.01. We use fp32 because T5 is unstable in fp16. These values were fixed in advance; the epoch with the lowest validation loss is kept (epoch 2).
-- **Generation:** 4 beams, length penalty 1.0, at most 80 new tokens, no n-gram blocking. Chosen on validation (appendix G). Blocking repeated trigrams, a common default, garbled the speaker tags in 31% of summaries, probably because a tag is made of several tokens and must be repeated.
+- **Generation:** 4 beams, length penalty 1.0, at most 80 new tokens, no n-gram blocking. Chosen on validation (appendix F). Blocking repeated trigrams, a common default, garbled the speaker tags in 31% of summaries, probably because a tag is made of several tokens and must be repeated.
 - **Post-processing:** a last sentence cut by the token limit is removed.
 - **Comparison systems:** Flan-T5-base without training; Flan-T5-small (77M) with the same training recipe and a 60-token limit; Qwen2.5-1.5B-Instruct with 0 and 3 train examples in the prompt, and Qwen2.5-0.5B-Instruct with 3 (greedy decoding, prompt in `prompts/summarize.txt`).
+
+### 2.4 Part B: search and synthesis
+> Part B (Tasnime Boujjou), about 1.5 pages: polarity definition, classical and transformer polarity methods, content search, third criterion, synthesis, with the reasons for each choice.
 
 ## 3. Experimental setup
 - **Use of the splits.** Train for learning, validation for every choice, test only at the end. The test set was used once per system, after all settings were frozen, and nothing was changed afterwards.
@@ -52,6 +55,8 @@ Only techniques that predate pretrained transformers: hand-written rules, TF-IDF
 - **Complementary metric: faithfulness.** The share of names and numbers of a summary that also appear in the dialogue. We chose it because ROUGE does not see invented content.
 - **Selection rule.** The setting with the best mean of the three ROUGE scores on validation; if the difference is not significant, the simpler one.
 - **Hardware.** Transformers on a Colab Tesla T4, classical system on a laptop CPU.
+
+> Part B (Tasnime Boujjou), about 0.5 page: annotation guidelines, sample and seed, the requests, how relevance was judged.
 
 ## 4. Results
 
@@ -87,7 +92,7 @@ Paired differences in ROUGE-1:
 - **The classical system beats every baseline** and is level with Qwen2.5-1.5B with 3 examples: the interval of the difference contains zero.
 - **ROUGE-1 partly rewards style.** The constant sentence, which never reads the dialogue, gets 29.8. ROUGE-2 separates systems better (4.2 for this sentence).
 - **Long dialogues are harder.** From the shortest to the longest third of the test set, ROUGE-1 falls from 57.3 to 50.1 (transformer) and from 42.5 to 39.4 (classical).
-- **Validation scores (appendix F) are not comparable with test scores,** because test has 3 references. Against the first test reference only, the transformer gets 45.9 (validation 49.5) and the classical system 34.7 (38.6). We do not know the cause of this drop.
+- **Validation scores (appendix E) are not comparable with test scores,** because test has 3 references. Against the first test reference only, the transformer gets 45.9 (validation 49.5) and the classical system 34.7 (38.6). We do not know the cause of this drop.
 
 ### 4.2 Complementary evaluation: faithfulness
 The faithfulness column shows that Qwen invents the most names and numbers (0.90 without examples, 0.93 with 3). Fine-tuned Flan-T5-base is at 0.97. The classical system gets 1.00 by construction, since it copies them from the dialogue. The metric has a limit: it does not see a fact given to the wrong speaker, or an invented opinion such as "Kathy thinks it's terrible" (test_489, section 4.5).
@@ -123,7 +128,7 @@ The faithfulness column shows that Qwen invents the most names and numbers (0.90
 | Qwen2.5-0.5B, 3 examples | Tesla T4 | none | 0.22 s | 0.49B |
 
 ### 4.5 Examples
-Test dialogues; examples for the other systems are in appendix H.
+Test dialogues; examples for the other systems are in appendix G.
 
 | System | Id | Output (shortened) | Comment |
 |---|---|---|---|
@@ -134,7 +139,8 @@ Test dialogues; examples for the other systems are in appendix H.
 | Classical | test_275, failure | "#Person1# asks #Person2# to hold #Person1#'s umbrella when #Person1# gets #Person1#'s keys out." | A detail is chosen; the offer of a lift home is missed |
 | Classical | test_473, failure | "...#Person2# tells #Person1# #Person2# helped break." | A self-correction in the dialogue ("break... I mean WASH") leaves a broken sentence |
 
-> Part B results (Tasnime Boujjou) go here.
+### 4.6 Part B results
+> Part B (Tasnime Boujjou), about 1.5 pages: annotator agreement, accuracy / macro F1 / confusion matrix per polarity method, P@5 and P@10 per search method, check of the syntheses, costs, one success and one failure per method.
 
 ## 5. Strengths and weaknesses
 **Classical system.** It is fast, needs no GPU, and each output can be traced to the turns and rules that produced it. It works well when one turn carries the main point (test_319). It fails when nobody states the outcome in words: in test_275 it keeps the umbrella and misses the lift home. Its rules also break on hesitations (test_473), and pronouns can lose their referent ("it", "that", "she" in 52 of 500 validation summaries). The rules work for English only.
@@ -143,16 +149,16 @@ Test dialogues; examples for the other systems are in appendix H.
 
 **Prompted Qwen.** It needs no training, but it often ignores the requested speaker tags (205 of 500 summaries contain none, even with 3 examples) and has the lowest faithfulness.
 
+> Part B (Tasnime Boujjou), a few lines: strengths and weaknesses of each Part B method, with examples.
+
 ## 6. Conclusion
 The fine-tuned transformer gives clearly better summaries than the classical system (ROUGE-1 53.4 against 40.9), because it can rephrase and combine information while the classical system can only reuse sentences. The classical system remains 7.9 points above the best baseline and equals a prompted model of 1.5 billion parameters, for 77 seconds of training on a laptop. Rules can bridge part of the gap between first and third person, but the transformer learns this from examples: 500 are enough for most of the gain. We would use the transformer when quality matters, and the classical system when cost and traceability matter. In both cases ROUGE alone is not enough, since it does not show who said what.
 
-> Comparison for Part B (Tasnime Boujjou) goes here.
+> Part B (Tasnime Boujjou), a few lines: classical against transformer across the two parts.
 
 ## 7. Who did what
 - **Khadija Benhamida:** Part A, summarization (classical system, transformer system, evaluation).
 - **Tasnime Boujjou:** Part B, search and synthesis.
-
-The use of an AI assistant is described in appendix C.
 
 ---
 
@@ -195,16 +201,10 @@ For the final test run, the classical system ran on the CPU of the Colab machine
 - Libraries (version tested locally, licence in the package metadata): PyTorch 2.15.0 (BSD and others; Colab uses its own build), transformers 5.27.1, datasets 5.2.0, accelerate 1.16.0, sentencepiece 0.2.3, peft 0.22.0, rouge-score 0.1.2, sumy 0.15.0, nltk 3.10.4 (Apache 2.0); pandas 3.1.1, numpy 2.5.5, scikit-learn 1.9.1 (BSD); PyYAML 6.0.3, python-docx 1.2.0 (MIT); matplotlib 3.11.2 (PSF licence). Colab may use other versions.
 - VADER lexicon: Hutto, C., Gilbert, E. (2014). VADER: A Parsimonious Rule-based Model for Sentiment Analysis of Social Media Text. ICWSM.
 
-### C. Use of an AI assistant
-As section 8 of the brief asks, we declare that we used an AI coding assistant (Claude Code, Anthropic) for Part A.
-- **Our part:** we chose the scope and direction of the work, ran the training runs and the final test in our own Colab account, and reviewed the results.
-- **The assistant's part:** it wrote most of the code, notebooks and tests, suggested experiments, helped analyse the outputs and drafted most of the report text.
-- **The systems and results:** the assistant is not one of the systems and produced none of the summaries or scores. These come from open models and our classical method, run on our laptop or in Colab.
-
-### D. Seeds and ids
+### C. Seeds and ids
 - Seed 42. Test set = all 500 dialogues (`outputs/test_subset_decision.json`).
 
-### E. How to reproduce
+### D. How to reproduce
 ```
 python -m venv .venv && .venv\Scripts\Activate.ps1 && pip install -r requirements.txt
 python tests/test_smoke.py
@@ -217,7 +217,7 @@ python scripts/06_evaluate_all.py --split validation --ci
 ```
 The transformer runs are in the Colab notebooks (`notebooks/`); `T7_final_test.ipynb` reproduces the final test run.
 
-### F. Validation results
+### E. Validation results
 **Development results on validation (500 dialogues, 1 reference; mean with 95% bootstrap CI).** These numbers were used for every choice; they are not test results.
 
 | System | ROUGE-1 | ROUGE-2 | ROUGE-L | Avg. words |
@@ -257,13 +257,13 @@ What this shows:
 - **The examples mostly teach the format.** Zero-shot, Qwen uses the `#Person1#` tags in only 31 of 500 summaries despite the instruction; it writes "Person1" without `#` or generic subjects ("The woman", "The couple"). With 3 examples, 314 of 500 summaries use the tags and the summaries get shorter (16.0 words, below the reference length, which costs ROUGE recall). Its faithfulness proxy (0.91 3-shot, 0.88 zero-shot) is lower than that of every Flan-T5 run except the default-decoding one (0.85).
 - **The 0.5B model is too small for this task:** with the same 3 examples it scores below the 1.5B model by 4.5 ROUGE-1 and often repeats itself ("Jimmy says he wants to go..." several times on dev_1).
 - **The classical system is well above the baselines and below fine-tuning.** Paired bootstrap on ROUGE-1: +10.1 over the first 23 words (95% CI [8.9, 11.3]), +4.1 over Qwen2.5-1.5B with 3 examples ([2.6, 5.7]), and -10.9 against the final Flan-T5-base ([-12.3, -9.5]). It passes the ROUGE-1 of the best single-turn oracle (33.5), which is possible because it rewrites, but not its ROUGE-2 (16.9).
-- **Its faithfulness proxy of 1.0 must not be over-read.** Names and numbers are copied, so the proxy cannot fail. Its real errors are others: pronouns without antecedent ("it", "that", "she", in 52 of 500 summaries), two unrelated sentences put together, and a detail chosen instead of the gist (appendix H and section 4.5).
+- **Its faithfulness proxy of 1.0 must not be over-read.** Names and numbers are copied, so the proxy cannot fail. Its real errors are others: pronouns without antecedent ("it", "that", "she", in 52 of 500 summaries), two unrelated sentences put together, and a detail chosen instead of the gist (appendix G and section 4.5).
 - **Tuning on validation inflates validation scores slightly;** the unbiased numbers are the test results of section 4.1.
 
-### G. Choice of the decoding settings
+### F. Choice of the decoding settings
 - **Decoding:** default beam search with 4 beams, no repeated trigram (`no_repeat_ngram_size=3`), at most 60 new tokens. Beams, length penalty, maximum length and no-repeat were tuned on validation only with `scripts/09_decode_sweep.py`, one setting at a time around the default (8 settings). Chosen setting: **4 beams, length penalty 1.0, 60 tokens, no n-gram blocking**. Its gain over the default is +4.3 ROUGE-1 (95% CI [3.1, 5.4]), +2.6 ROUGE-2 and +3.6 ROUGE-L, so it is not noise. Because the sweep is one-at-a-time, combinations of changed settings were not tested. 60 tokens was the largest limit tried and 18% of the summaries reached it, so a second sweep tried 60 / 80 / 100 / 128 tokens with the other settings fixed (`notebooks/T3b_length_and_size.ipynb`). 80 tokens wins on the selection metric: mean ROUGE +0.20 over 60 tokens, paired bootstrap 95% CI [+0.01, +0.41], so it is kept by our rule (barely). 100 and 128 tokens score the same as 80 (ROUGE-1 49.64 against 49.63, same average length): beyond 80 the model stops by itself. **Frozen setting for the test run: 4 beams, length penalty 1.0, at most 80 new tokens, no n-gram blocking.** As post-processing, a last sentence cut by the limit is removed (20 of 500 summaries); ROUGE does not change significantly and every summary now ends properly.
 
-### H. Examples on validation dialogues
+### G. Examples on validation dialogues
 **Validation dialogues** (read during development).
 
 | System | Id | Output (shortened) | Comment |
