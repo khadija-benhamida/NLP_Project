@@ -11,3 +11,9 @@ pyyaml
 scikit-learn
 rouge-score
 python-docx
+matplotlib            # data-efficiency plot (scripts/10)
+# Part B
+nltk==3.10.4          # Porter stemmer (no corpus download needed)
+rank-bm25==0.2.2
+vaderSentiment==3.3.2
+sentence-transformers==6.3.0

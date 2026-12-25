@@ -9,3 +9,17 @@ transformer:
   prefix: "Summarize the following dialogue: "   # same prefix for zero-shot and fine-tuning
   max_source_len: 512    # tokens; covers well over 90% of dialogues (p90 is about 210 words)
   max_target_len: 64     # tokens; train summaries average about 21 words
+
+part_b:
+  n_polarity_labels: 80      # evaluation sample from the collection (validation + test), drawn with `seed`
+  n_polarity_double: 30      # of which labelled independently by both students (Cohen's kappa)
+  n_polarity_dev: 40         # TRAIN dialogues labelled by one student, used ONLY to tune the polarity rule
+  polarity_model: cardiffnlp/twitter-roberta-base-sentiment-latest   # transformer turn scorer (CC BY 4.0)
+  dense_model: sentence-transformers/all-MiniLM-L6-v2                # semantic search (Apache 2.0)
+  polarity_method: roberta   # used by search and synthesis; re-check after the polarity evaluation
+  search_mode: filter        # filter | prefer (see src/dsproj/partb/search.py)
+  top_k: 10
+  # summaries shown with the results; dialogues without one fall back to the first two turns (lead-2 baseline)
+  summaries:
+    - outputs/predictions/t5base_full_best__validation.json
+    - outputs/predictions/t5base_full_best__test.json   # exists only after the final test run

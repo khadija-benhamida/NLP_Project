@@ -1,7 +1,8 @@
 # Summarizing and searching conversations (ESILV NLP mini-project)
 
 Current scope: **Part A**: data analysis, evaluation harness, baselines and the transformer system (Flan-T5-base),
-plus the living report in `report/`. The classical system and Part B are not in this repository yet.
+plus the living report in `report/`, and the **Part B** pipeline (polarity, search, setting, synthesis; labels still to
+annotate). The classical summarizer is not in this repository yet.
 Data: `knkarthick/dialogsum` (Hugging Face, public, licence on the dataset card: cc-by-nc-sa-4.0).
 Brief: `docs/enonce-mini-projet.pdf` (kept locally, not in the repository). Use of an AI coding assistant is declared
 in appendix C of the report, as the brief requires.
@@ -68,6 +69,32 @@ GPU part: `notebooks/T0_gpu_dryrun.ipynb` (done, Colab T4: 7.7 training examples
 the cells in order: zero-shot reference, full fine-tuning of Flan-T5-base (checkpoints on Google Drive, resumable),
 decoding sweep, final validation table. About 2 hours on a free T4. Download `results_T1_T2_T3.zip` at the end.
 
+**T3b (to run):** `notebooks/T3b_length_and_size.ipynb` tests longer summary limits (60 / 80 / 100 / 128 tokens) on
+validation with the full checkpoint on Drive, and optionally Flan-T5-small with the same recipe. Needs this repository
+pushed first (Colab clones it). Download `results_T3b.zip` and extract it into the project folder.
+
+## Part B (search and synthesis), CPU only
+Collection: the 500 validation + 500 test dialogues. Developed on train: every script accepts `--dry N`, which uses N
+random **train** dialogues as the collection and writes to `outputs/tmp/partb_dry/` (nothing is logged as a cost).
+
+| Step | Script | Use |
+|---|---|---|
+| 1 | `11_partb_sheets.py` | draw the samples (seed 42) and write empty label sheets in `annotation/` (never overwrites) |
+| 2 | `12_partb_predict.py` | turn opinion scores (VADER, RoBERTa sentiment) and setting classifier (TF-IDF + LR trained on train topics); about 10 min |
+| 3 | `13_partb_polarity.py` | tune the polarity rule on the train dev labels, predict the collection; with labels: kappa, accuracy, macro-F1, confusion |
+| 4 | `14_partb_search.py` | BM25 / dense / hybrid search with polarity and setting filters, ranked list + synthesis; `--query` for one request (demo) |
+| 5 | `15_partb_search_eval.py` | P@5 and P@10 per request and method, synthesis check |
+
+Human work, in this order (`annotation/guidelines.md`):
+1. agree on `guidelines.md` and on `search_requests.csv`, set every request's `status` to `final`, commit both
+   **before** running step 4 on the real collection (the brief: requests written before looking at the results);
+2. label `polarity_dev.csv` (40 train dialogues; one student), then run step 3 to tune;
+3. label `polarity_eval_A.csv` (80, student A) and `polarity_eval_B.csv` (30, student B) **independently**, without
+   opening `outputs/partb/` (it holds the model predictions); run step 3, resolve `polarity_disagreements.csv`, run it again;
+4. run step 4, judge `relevance_judgments.csv` (pooled and shuffled, method hidden) and `synthesis_check.csv`, run step 5.
+
+Offline tests: `python tests/test_partb.py`.
+
 ## The report (`report/`)
 `report/report.md` is the living report, structured like the brief's section 6.1 with a "Brief requires" checklist and
 `TO DO` notes per section. Fill it as each step finishes. Build Word: `python report/build_docx.py`
@@ -75,6 +102,7 @@ decoding sweep, final validation table. About 2 hours on a free T4. Download `re
 
 ## Layout
 - `src/dsproj/`: `utils.py`, `data.py` (turns, grouping), `metrics.py` (ROUGE, human ceiling), `classical.py`, `rewrite.py` (used by the analysis; the full classical system comes later)
-- `scripts/`: `00a_explore_data.py`, `00_data_analysis.py` | `tests/`: offline smoke test | `outputs/`: overview, stats, test-set decision
+- `src/dsproj/partb/`: `polarity.py`, `setting.py`, `search.py`, `synthesis.py`, `evaluation.py`, `io.py` | `annotation/`: guidelines, requests, label and judgement sheets
+- `scripts/`: `00a_explore_data.py`, `00_data_analysis.py` | `tests/`: offline smoke test, `test_partb.py` | `outputs/`: overview, stats, test-set decision
 - `report/`: living report (md + docx builder)
 - `docs/`: brief and project summary

@@ -63,5 +63,20 @@ It feeds the success/failure examples and the error-type counts of the report.
 - Disclose any AI-assistant use in an appendix.
 - Every team member must be able to explain every part.
 
+## 8. Part B (decided before any labelling or search on the collection)
+- **Collection:** 500 validation + 500 test dialogues. Their references and topics are never used by the tool.
+  Validation topics are used only to measure the setting classifier.
+- **Development on train only:** pipeline checks run with `--dry N` on train dialogues; the polarity rule is tuned on
+  40 labelled train dialogues (`polarity_dev.csv`, seed 43); the setting classifier is trained on train weak labels.
+- **Polarity evaluation:** 80 collection dialogues drawn with seed 42; the first 30 labelled independently by both
+  students (kappa on the labels before discussion); never used for tuning; nobody opens the predictions before
+  finishing their labels.
+- **Methods compared:** polarity VADER (classical) vs RoBERTa sentiment (transformer), same aggregation rule; search
+  BM25 vs dense vs hybrid, same criteria filter.
+- **Requests:** at least 6 (here 8), written and committed with `status=final` before the first real search run;
+  relevance judged on the pooled, shuffled top-10s without the method's name. P@5 and P@10; a list shorter than 10
+  counts missing ranks as not relevant.
+- **Synthesis:** every statement checked against the returned conversations and the true labels.
+
 ## Changes to this protocol
-(none yet)
+- 25 Dec 2026, before any test run: the decoding was not frozen yet after all. An audit of the validation outputs showed that 18% of the summaries reach `max_new_tokens=60` (the largest value of the T3 sweep). The limit is swept again on validation (60 / 80 / 100 / 128, other settings unchanged, `notebooks/T3b_length_and_size.ipynb`) with the same selection rule; the setting is frozen after that sweep. The data-efficiency points (500 / 2,000) keep the 60-token setting and say so.

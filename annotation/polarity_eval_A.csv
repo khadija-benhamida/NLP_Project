@@ -1,0 +1,716 @@
+﻿id,label,notes,dialogue
+test_154,,,"#Person1#: Hello? Hello?
+#Person2#: ...
+#Person1#: Hello? Who is calling, please?
+#Person2#: ...
+#Person1#: Listen, I know who you are. It's your tenth time calling me. If you call this number again, I'll call the police and report you. You'll be arrested. I've got your number."
+dev_114,,,"#Person1#: Hello, Neal. How are you?
+#Person2#: I'm fine, thanks. And you?
+#Person1#: Very well, thanks. Nice to see you again. I haven't seen you for a long time. What have you been doing lately?
+#Person2#: Oh, nothing much really. I went to Singapore to study for a period.
+#Person1#: Wow, that's great. What have you been studying?
+#Person2#: Natural language processing.
+#Person1#: Oh, that's hard. I've been studying for my exams. My school exams will begin next month.
+#Person2#: Really? Good luck for them.
+#Person1#: Thanks. And how are your parents?
+#Person2#: They're both very well, thanks.
+#Person1#: Where are you going now?
+#Person2#: I'm going to read some paper and then attend a seminar. Why don't you come with me?
+#Person1#: I can't. I have to meet my supervisor.
+#Person2#: Well ,it's been nice talking to you.
+#Person1#: Good bye. See you again sometime."
+dev_25,,,"#Person1#: Waiter, get me rag, please. I have just spilled my wine.
+#Person2#: Let me help you.
+#Person1#: Thank you. Please bring me some paper napkins.
+#Person2#: Here you are.
+#Person1#: I think I should be more careful next time."
+test_259,,,"#Person1#: Hey, How's it going?
+#Person2#: Not good. I lost my wallet.
+#Person1#: Oh, that's too bad. Was it stolen?
+#Person2#: No, I think it came out of my pocket when I was in the taxi.
+#Person1#: Is there anything I can do?
+#Person2#: Can I borrow some money?
+#Person1#: Sure, how much do you need?
+#Person2#: About 50 dollars.
+#Person1#: That's no problem.
+#Person2#: Thanks. I'll pay you back on Friday.
+#Person1#: That'll be fine. Here you are.
+#Person2#: What are you going to do now?
+#Person1#: I'm going to buy some books and then I'm going to the gas station.
+#Person2#: If you wait a minute I can go with you.
+#Person1#: OK. I'll wait for you."
+dev_281,,,"#Person1#: Well, this is a pleasant surprise. It seems to me we ran into each other here last week too.
+#Person2#: You and I must have the same idea. The only way to beat the crowds when you do the grocery shopping on Saturday is to be here when they open at 9:00 o'clock sharp!"
+dev_250,,,"#Person1#: Mrs. Wang, would you give us an idea of the price you regard as workable?
+#Person2#: As I said before, your price is so high that we find it difficult to make a bid. We hope you will take the initiative and bridge the gap.
+#Person1#: Just to comply, we're ready to reduce the price by 5 percent. I hope this concession of ours will get the ball rolling.
+#Person2#: So do we. Certainly it's a step forward on your side. But the gap is still too wide.
+#Person1#: The ball is in your court, Mrs.Wang. What price would you suggest?
+#Person2#: To make your offer workable, I think you should take another step down as big as the one you've just taken.
+#Person1#: That won't do. You see, our profit margin is very narrow. It simply can't stand such a big cut.
+#Person2#: I hate to disappoint you, Mr. Brown, but if that's the case, we have no alternative but to cover our requirements elsewhere. Do think it over, please. We sincerely hope our discussion will come to a successful conclusion.
+#Person1#: Well, I'm not authorized to agree to such a big reduction. Would you mind waiting a day or two, until I get a reply from the home office?
+#Person2#: Not at all. Shall we meet again, say, on Friday morning?
+#Person1#: Good. Friday morning at 9."
+dev_228,,,"#Person1#: An exhibition of Picasso's paintings is being held. Do you want to go with me?
+#Person2#: How can I miss it! But with the bus drivers on strike and taxis so expensive, we have no choice but to take the subway. If only we had a car."
+dev_142,,,"#Person1#: Let's call it a day. 
+#Person2#: It's nice to go home earlier once in a while. But it's the evening rush. 
+#Person1#: It's hard to commute a long way. 
+#Person2#: Sure it is. I really hate to get caught in a traffic jam. "
+test_254,,,"#Person1#: Did you need help with something?
+#Person2#: I don't know where to get my ballot.
+#Person1#: I can help you with that.
+#Person2#: How can you help me?
+#Person1#: I work here.
+#Person2#: That's great.
+#Person1#: May I see your ID?
+#Person2#: Here it is.
+#Person1#: All right, here is your ballot card.
+#Person2#: What do I do now?
+#Person1#: Go to a voting booth and vote.
+#Person2#: All right. Thanks for your help."
+dev_104,,,"#Person1#: we really were lucky. We got the last available table for two---and we didn't even have a reservation! Did you see the long lines behind us?
+#Person2#: yeah, I'm glad that we didn't have to wait long. I'm starving!
+#Person1#: let's take a look at the menu so we can order. Do you want to choose an appetizer for us to share?
+#Person2#: what would you rather have, samosas or poppadoms?
+#Person1#: I heard that one of their specialities is the samosa.
+#Person2#: well, let's get a plate of those then.
+#Person1#: sounds good. What are you going to have for your main course?
+#Person2#: I think I might have a dahl.
+#Person1#: what's in a dahl?
+#Person2#: it's got chickpeas and vegetables in a spicy curry sauce with rice.
+#Person1#: that sounds nice. Do you want to share some kebabs as well?
+#Person2#: ok. How about some lamb kebabs?
+#Person1#: that's my favourite. Do you want to have some wine or beer?
+#Person2#: I think I'll have a beer.
+#Person1#: ok, shall I flag down the waitress?
+#Person2#: I wouldn't recommend it. I think we should wait until she comes round.
+#Person1#: you're right. That might seem a bit rude. It's a good thing I've got you with me!
+#Person2#: what would you do without me?"
+test_192,,,"#Person1#: Hello Martin, how are your preparations for the coming exams?
+#Person2#: Good, Miss Eliza. I've worked hard for it recently. I think I'm ready for the coming exams.
+#Person1#: Excellent, so are you working at weekends now to get some pocket money?
+#Person2#: Yes, I'm very grateful to Mister Lamb, he really helped me with my problem.
+#Person1#: Mister Lam said that your problem was that you have no pocket money.
+#Person2#: That's right. I couldn't go out with my friends because I didn't even have the money for the bus fee. But I'm OK now, with a part-time job.
+#Person1#: So do you think the students welfare club really helped you?
+#Person2#: Oh yes, I have no complaints about the club, I think it is fantastic.
+#Person1#: Thanks for your time, Martin."
+test_258,,,"#Person1#: Listen to this. Mary got married.
+#Person2#: Is she really? I can't believe it!
+#Person1#: Yes. Yesterday.
+#Person2#: Good gracious. That's incredible!
+#Person1#: She married Jerrod.
+#Person2#: You're kidding.
+#Person1#: She's going to live in Paris.
+#Person2#: Really? I'm surprised."
+test_413,,,"#Person1#: Stand back from the door, please. Let the passengers off. You can't get on until the other passengers get off.
+#Person2#: How much is the fare, please?
+#Person1#: One dollar. Drop it in the box. Move to the rear of the bus. There are plenty of seats in the rear.
+#Person2#: Wait. I want to ask you if this bus goes down Fifth Avenue as far as Greenwich Village.
+#Person1#: That's right. Move along, please. There are more people waiting to get on. Move to the rear.
+#Person2#: I thought this bus Went down Park Avenue.
+#Person1#: No, that's the number l that goes down Park Avenue. This is the number 2.
+#Person2#: But I thought this was the right bus to go to Washington Square Park.
+#Person1#: It is. Get in. please. You're holding everyone up. You can't miss Washington Square Park.
+#Person2#: Would you tell me when we get there?
+#Person1#: It would be better if you watched out for yourself. I might forget."
+test_58,,,"#Person1#: When she told me that she would marry no man but Dick, my heart was almost in my mouth.
+#Person2#: You were scared, too? I dared not tell you my feeling when I heard that. I almost got fainted.
+#Person1#: I could not and can't make out the reason why she would set her heart on a man like Dick. He plays the field with many girls.
+#Person2#: But Sarah says she does not care, so long as he loves her."
+dev_89,,,"#Person1#: Good morning! 
+#Person2#: Good morning, Gav! Did you sleep well last night? 
+#Person1#: I slept like a baby. I fell asleep right away last night, didn't wake up once, and didn't have any nightmares! 
+#Person2#: That's great news! You look much more relaxed than you did yesterday. 
+#Person1#: I feel much better, but I'm still worried about something. 
+#Person2#: What's that? 
+#Person1#: Well, I have to drive to school for a meeting this morning, and I'm going to end up getting stuck in rush-hour traffic. 
+#Person2#: That's annoying, but nothing to worry about. 
+#Person1#: For me, traffic jams are quite stressful, because I'm pretty impatient. How can I prevent myself from getting stressed if I get stuck in a traffic jam? 
+#Person2#: Just breathe deeply when you feel yourself getting upset. 
+#Person1#: Ok, I'll try that. 
+#Person2#: Is there anything else bothering you? 
+#Person1#: Just one more thing. A school called me this morning to see if I could teach a few classes this weekend and I don't know what to do. 
+#Person2#: Do you have any other plans this weekend? 
+#Person1#: I'm supposed to work on a paper that'd due on Monday. 
+#Person2#: Try not to take on more than you can handle. 
+#Person1#: You're right. I probably should just work on my paper. Thanks! "
+test_104,,,"#Person1#: Have you ever been invited to a Chinese feast?
+#Person2#: Sure. Beijingers are distinguished for their warmth and hospitality.
+#Person1#: As far as you could see, is dining at a Chinese table a distinct experience? To what extent does it differ from that in your homeland?
+#Person2#: To begin with, I have to use chopsticks.
+#Person1#: But you look quite proficient in using them now.
+#Person2#: Certainly. After all, I've been here for two years. It's not much uphill work for a foreigner to get used to Chinese dinner utensils. Though, I do feel hazy about how to behave appropriately at a Chinese table.
+#Person1#: Yes, table etiquette. There are a multitude of rules that foreigners might never know until they were told. Some practices even appear somewhat awkward or rude to Westerners, while they are the norm in China. Hey! Your chopsticks, old silly! You should never stab your chopsticks into the rice bowl!
+#Person2#: Anything wrong with that?
+#Person1#: Maybe you should have placed them horizontally over your bowl or plate. They resemble two incense sticks used at sacrifices for the death. It's very inauspicious, and might enrage all present.
+#Person2#: Oh, sorry! There's a long story even with a mere pair of sticks."
+dev_432,,,"#Person1#: Can I help you, sir? 
+#Person2#: I want to find a book called Gone with the Wind. But I can't find it. 
+#Person1#: Let me give you a hand. The author is. . . 
+#Person2#: Margaret Mitchell. 
+#Person1#: Oh, yes. Here it is. 
+#Person2#: Thank you very much. I have been looking for it for a long time. Is this the latest edition? 
+#Person1#: Yes, we have both the paperback and hardcover. which would you want to buy? 
+#Person2#: How about the price of the hardcover? 
+#Person1#: It's $25. 
+#Person2#: A little bit expensive, but I will buy one. This is $25 , here you are. "
+dev_32,,,"#Person1#: Excuse me. Does this bus go to the National Library of China?
+#Person2#: Yes, there are three stops left.
+#Person1#: How long is the ride?
+#Person2#: Well, you will get there in about a quarter of an hour if the traffic isn't too heavy.
+#Person1#: Thank you. Would you please let me know when we get to the stop? I'm a stranger here.
+#Person2#: Sure, madam. I'll remind you."
+dev_30,,,"#Person1#: We've been cramming for tomorrow's history exam since early this morning. What do you say we take a break and listen to some music, okay?
+#Person2#: Now that you mention it, I'm getting a little bumed-out from studying nonstop, too. Listening to some music for a while would suit me just fine.
+#Person1#: While you're picking out a record to play, I'll grab a couple of beers out of the refrigerator.
+#Person2#: You sure have a lot of discs here.
+#Person1#: Yeah, I've got everything from rock n'roll to the latest new - wave stuff.
+#Person2#: To tell you the truth, I'm strictly into classical music. You don't happen to have any Bach or Mozart, do you?
+#Person1#: Sorry, my taste in music doesn't go back any further than the 1960's. Music written before then is just history to me.
+#Person2#: Well, speaking of history, let's get back to the books. We'Ve got an exam tomorrow, remember?"
+dev_95,,,"#Person1#: How was your summer trip?
+#Person2#: It was great. My friend and I travelled throughout India.
+#Person1#: Sounds hot! How did you get along without studying the local language?
+#Person2#: Most People there speak English. But there were some remote places in the mountains where we had to learn a few words to communicate. Usually it was easy. One time, though, it got a little awkward. I was asking a baker for some bread and I said 'I want money' instead of 'I want bread'. The words for money and bread were so similar that I got them mixed up.
+#Person1#: How did the baker react?
+#Person2#: He looked a little scared but my friend quickly cleared up the confusion. We ended up becoming friends with the guy and he introduced us to more young people. Whenever we told the story of our meeting, it would make everyone laugh."
+dev_223,,,"#Person1#: I haven't received my credit card bill yet.
+#Person2#: Which credit card are you speaking of?
+#Person1#: My Master Card.
+#Person2#: We sent that bill out a couple of weeks ago.
+#Person1#: I never got it.
+#Person2#: Your bill was mailed already.
+#Person1#: What am I going to do since I haven't received the bill?
+#Person2#: If you haven't gotten it yet, then you should probably take that up with your post office.
+#Person1#: Can I get an extension on my bill if it does happen to be the post office's fault?
+#Person2#: If that's the case, you will need to provide proof of their mistake.
+#Person1#: Thanks for everything.
+#Person2#: Don't mention it. Call back if you have any more questions."
+dev_238,,,"#Person1#: The Johnsons are on their way back. You remember them, don't you? 
+#Person2#: Johnson? I can't place them. 
+#Person1#: We met them in Bermuda last May. 
+#Person2#: They've completely slipped my mind. 
+#Person1#: The couple with the dogs-think back. 
+#Person2#: No, I don't recall a thing about them. 
+#Person1#: Well, I've invited them for brunch. 
+#Person2#: Hmm, I must be getting absent-minded. "
+test_17,,,"#Person1#: What does your sister look like, Mike?
+#Person2#: Well, she's tall and pretty.
+#Person1#: Is she like you?
+#Person2#: I suppose so. We're both friendly and easy-going.
+#Person1#: Is she as clever as you?
+#Person2#: No, she's not as clever as me.
+#Person1#: Big head!"
+test_116,,,"#Person1#: What can I do for you?
+#Person2#: I want to get my car washed.
+#Person1#: Would you like regular car wash package?
+#Person2#: I don't know what you mean.
+#Person1#: Well, we will wash the exterior form top to bottom. We use a special shampoo, which gives the body that extra shine.
+#Person2#: Do you wash windows?
+#Person1#: Of course. We wash the windows inside and out.
+#Person2#: What about the interior?
+#Person1#: We use a vacuum cleaner that removes all the dirt, and we throw away all of the trash that we can find.
+#Person2#: Sounds good, regular car wash package will be OK.
+#Person1#: OK. I see."
+dev_27,,,"#Person1#: Bill, will you be free at noon?
+#Person2#: Yes. What can I do for you?
+#Person1#: We need a new filing cabinet in the office. Could you go downtown with me after lunch?
+#Person2#: All right. Have you got an idea about what type to buy?
+#Person1#: Yes, the same as the one we have. And we also need some small articles in the office, such as pens, clips, erasers and sticky notes.
+#Person2#: Can you remember them all?
+#Person1#: Susan has already given me a list of all the stationery which we need to buy."
+test_74,,,"#Person1#: What are you working on?
+#Person2#: I'm figuring out my budget.
+#Person1#: What budget?
+#Person2#: I'm making a shopping budget, so that I don't spend too much money.
+#Person1#: How much money can you spend?
+#Person2#: I can only spend $ 300 a month.
+#Person1#: Why only $ 300?
+#Person2#: I need to save the rest.
+#Person1#: For what?
+#Person2#: I need to pay my bills.
+#Person1#: Your budget is a good idea.
+#Person2#: I know. It's going to save me a lot of money, I hope."
+dev_203,,,"#Person1#: Could I have my bill, please?
+#Person2#: Certainly, sir.
+#Person1#: I'm afraid there's been a mistake.
+#Person2#: I'm sorry, sir. What seems to be the trouble?
+#Person1#: I believe you have charged me twice for the same thing. Look, the figure of 6. 5 dollar appears here, then again here.
+#Person2#: I'll just go and check it for you, sir."
+test_233,,,"#Person1#: What do you think of my new suit?
+#Person2#: Not bad. It reminds me of the one I saw at the new department store last week. Did you get it there?
+#Person1#: No, I got it in that big shopping center. It cost me only $ 150.
+#Person2#: Well, I don't think it's a good bargain."
+test_165,,,"#Person1#: Mr. Blake? Mr. Foster's on the phone. He'd like to know if you can send over those training manuals?
+#Person2#: Oh, tell him I'll leave them at his office tomorrow afternoon.
+#Person1#: He was hoping that you could drop them off this afternoon.
+#Person2#: I'm afraid that I can't do that. They're at the printer's being copied. They'll be back tomorrow before 1 o'clock."
+test_218,,,"#Person1#: It's a lovely day, isn't it?
+#Person2#: Yes, the weather sure is nice today.
+#Person1#: I love it when the weather is like this. Why don't we sit down outside and have our lunch?
+#Person2#: That sounds like a good idea. The sky is clear, the sun is shining and there's a nice cool breeze, so it is not too hot.
+#Person1#: I really miss the change of seasons like we have in Colorado. but I must admit, this sure is a nice spring day.
+#Person2#: Hey, this spot in the shade looks really comfortable.
+#Person1#: Okay. Hey, is that a dark cloud over there? Do you think it will rain after all?
+#Person2#: I don't think so. I saw the weather report last night, and it said the weather should be fine all day.
+#Person1#: If the weather stays nice perhaps we can go to the beach this weekend. It's been a while since I've not really gotten some sun."
+dev_429,,,"#Person1#: Dad!
+#Person2#: Yeah, Micky.
+#Person1#: Can I have a really good snack?
+#Person2#: Uh, I don't know. I thinks it's ... uh ... what time's it? I think it's going on dinner.
+#Person1#: Uh, it's three thirty.
+#Person2#: Three thirty. Uh ... We'd better wait. [Why, Dad?] Well, what kind of snack do you want?
+#Person1#: Candy?
+#Person2#: No, candy is out. Oh, how about some broccoli? [No!] Uh, carrots? [No!] Well, what else can you suggest?
+#Person1#: Candy.
+#Person2#: Candy. No, I don't think ... I think You'd better wait.
+#Person1#: A sandwich? A spinach sandwich?
+#Person2#: Spinach sandwich? Spinach sandwich! When did you start liking spinach?
+#Person1#: Uh, today.
+#Person2#: Well, what about a small sandwich? [Okay] Okay, I'll whip it up in a minute. Play with your toys while you're waiting for it."
+dev_225,,,"#Person1#: I finally found an apartment that I want to rent.
+#Person2#: Where did you see it?
+#Person1#: I saw it in this ad for apartments in today's newspaper.
+#Person2#: You found an apartment in the ads?
+#Person1#: I really did, but what's so great about it is that it's really affordable.
+#Person2#: Tell me about the apartment.
+#Person1#: Well, most importantly the apartment is beautiful.
+#Person2#: How much is the rent for the apartment?
+#Person1#: The rent is $ 725 each month.
+#Person2#: That's pretty cheap for out here.
+#Person1#: That's what I said when I found out how much the rent was.
+#Person2#: Congratulations on the new apartment."
+dev_459,,,"#Person1#: B, what's in your hand?
+#Person2#: Sunday papers. I usually read them after coming back home from our company.
+#Person1#: Why do you read them?
+#Person2#: As you know, I am a sports fan. And these papers are famous for their sports section. So I will feel relaxed after grasping some information I am interested in.
+#Person1#: I got your meaning. Reading is your own solution to solve pressure from busy tasks.
+#Person2#: Correct! What about you, Fred?
+#Person1#: I often go to the bar near our dorm when I am overtired. I am crazy for drinking wines with special taste.
+#Person2#: Don't overdo it.
+#Person1#: Shall we have a drink someday?
+#Person2#: I get drunk easily."
+test_103,,,"#Person1#: Lily, can you take part in our picnic this weekend?
+#Person2#: That sounds great. Where are you going?
+#Person1#: I think we can go to the river, go around and have supper.
+#Person2#: What should I bring?
+#Person1#: Nothing. Just wear comfortable clothes and good shoes for walking. We'll bring everything."
+dev_284,,,"#Person1#: Dear audiences, today we'll talk about divorce and its effect on children. Our guest is Jennifer Benzes. Thank you for coming, Jennifer. Do you mind saying something about your divorce?
+#Person2#: No. I got divorced years ago. Even worse, I got divorced when I had small children.
+#Person1#: Have you thought of the effect divorce may have on your children? Their needs can be forgotten as parents are struggling to re-establish their lives.
+#Person2#: Of course, we have. We are definitely more aware of the impact on children. After all we are not famous people who trade spouses like shoes. For most of us divorce is not entered into lightly. We all suffer. Anyway, we try to comfort our children.
+#Person1#: How?
+#Person2#: We tell them we love them and will always do.
+#Person1#: You haven't thought of saving the marriage?
+#Person2#: Yes, we have. We would do anything to spare our children pain. But you know, fixing a marriage is not like changing a tire. Family conflicts may take hold like a cancer.
+#Person1#: Then divorce is the only way to get rid of it.
+#Person2#: It's true with me. Others may succeed in fixing.
+#Person1#: Yet most people believe a hard marriage is better for children than a divorce. According to a recent poll, more people today think parents should stay together for the sake of the children What do you think?
+#Person2#: I think the cost of staying together is worse than the benefits. Parents quarreling and fighting all day may do more harm to their children.
+#Person1#: What do you want society to do for you?
+#Person2#: Understand us, not curse us. More importantly, they should help us share the loss and build a better future."
+test_328,,,"#Person1#: You should have seen the line at the housing office. It took me an hour to make my dormitory deposit for next year. Have you made yours yet?
+#Person2#: No, I'm not sure I'm going to.
+#Person1#: There's not much time left. The deadline's May 1. That is just two weeks from now. Are you short of cash?
+#Person2#: No, I'm Okay.
+#Person1#: You'd better hurry up if you want a dorm room next September. There aren't enough rooms for every one, and first year students have priority.
+#Person2#: Well, I've been thinking about living off campus.
+#Person1#: Have you any idea of how much that would cost? There is the rent, utilities, and you'd probably need a car.
+#Person2#: I know it would be more expensive. I think I can handle it though. The dorm is just so noisy that I can't get anything done. Maybe my grades would be better if I had some peace and quiet in a place of my own.
+#Person1#: You should study in the library the way I do. Think of the money you'd save.
+#Person2#: I've got to think it over some more. There's still two weeks left in April."
+test_390,,,"#Person1#: Tina, how long have you been learning the piano?
+#Person2#: For 8 years. I began to play when I was 7. My father found a teacher for me who is from the UK.
+#Person1#: Ah, are you still learning it from that teacher?
+#Person2#: Yes, I go to her home every Saturday.
+#Person1#: No wonder you can play so well.
+#Person2#: Yes, my teacher is very excellent and she has won many awards.
+#Person1#: Good. Could you please introduce me to her? I also want to learn from her.
+#Person2#: Sure. Come with me this Saturday.
+#Person1#: Thank you very much."
+dev_6,,,"#Person1#: Excuse me, Mr. White? I just need you to sign these before I leave.
+#Person2#: Sure, Sherry. Sorry to have kept you waiting. If you hadn't told me, I probably would have just forgotten all about them.
+#Person1#: That's my job, sir. Just one more signature here, please.
+#Person2#: There you are."
+test_277,,,"#Person1#: IBA, Client Services Department. Shelley speaking, how can I help?
+#Person2#: Client Services? Oh, hello. I need your help.
+#Person1#: Certainly, that's what we're here for. What can I help you with?
+#Person2#: I'm a tourist in this city and unfortunately I've lost my card!
+#Person1#: Calm down, Sir. Is that an IBA Debit or Credit Card?
+#Person2#: Credit Card. The International Credit Card, I can't find it anywhere.
+#Person1#: Just calm down, Sir. OK, when do you think you lost it?
+#Person2#: I'm not 100 % sure, around an hour ago I guess. I had it in the hotel lobby bar ; I used it to charge something to my room. I obviously didn't pick it up again.
+#Person1#: That's fine, Sir. Let me just take some details FRCM you and we can help you.
+#Person2#: Thank you. Thank you very much."
+test_325,,,"#Person1#: Would you show us the menu?
+#Person2#: Sure. Here you are.
+#Person1#: I'd like to have prawn cocktail, and tomato soup for the main course, I'd like steak with onion, with some black coffee afterwards.
+#Person2#: Sorry, tomato soup is not being served today, but we have egg soup, it's very delicious. Why don't you try it today?
+#Person1#: It sounds good. I'll try it.
+#Person2#: Would you like to have a drink?
+#Person1#: Well, I'll have a glass of mineral water.
+#Person2#: Anything else?
+#Person1#: No, thank you. I think it's enough for dinner.
+#Person2#: OK. I'll be back soon."
+dev_163,,,"#Person1#: So, Emily, how was your day?
+#Person2#: I don't think you really want to hear about it.
+#Person1#: It can't have been that bad. Go on and tell me about it.
+#Person2#: To be honest, it was horrible! My manager is such a pain in the neck!
+#Person1#: Why? What happened?
+#Person2#: Well, he made quite a few mistakes on the monthly report and when his supervisor found them, my manager blamed them on me!
+#Person1#: That's not very fair. What did you do?
+#Person2#: There wasn't really anything that I could do. There's always been a lot of bad blood between my manager and myself. If I had said anything, he would have fired me for sure.
+#Person1#: Does he treat everyone in your department like this?
+#Person2#: He treats everyone pretty badly, but the way he treats me really takes the cake!
+#Person1#: Do you have any idea why he treats you worse than the others?
+#Person2#: I really have no idea. All I know is that the thought of him really curls my hair!
+#Person1#: Is there anyone else you can talk to about it at your company?
+#Person2#: Not really. I'm hoping to live with it for a while until I get a promotion.
+#Person1#: That's very sensible. It sounds like you have a good head on your shoulders.
+#Person2#: I try to be sensible about it, but it's not very easy. Sometimes you just have to grin and bear it.
+#Person1#: That's so true. When you have a taste for success, you can't let dishonest people like your manager get in the way."
+test_214,,,"#Person1#: What's the matter, Lisa? You don't look too good.
+#Person2#: I just found out that my husband is cheating on me.
+#Person1#: You mean Mark? He seems like such an honest guy.
+#Person2#: That's what I thought. It seems that he's been seeing someone else for about two months.
+#Person1#: Two months? How did you find out?
+#Person2#: I asked for leave and was at home when the telephone rang. I picked it up and a girl asked to talk to Mark. She then asked if I was his sister, and I said no, I was his wife. She hung up immediately.
+#Person1#: So you asked him about the girl who called?
+#Person2#: Yeah, he first said it was someone from work. He gave me a lame excuse, and so I pressed him on it.
+#Person1#: What'd he do?
+#Person2#: He kept trying to make stupid excuses, and then broke down and admitted to a small indiscretion.
+#Person1#: Indiscretion? How can an indiscretion last two months? I mean, you two have been married for two years! How can he do that to you?
+#Person2#: I told him I would divorce him if he wouldn't tell me the truth or end the relationship with her.
+#Person1#: Good. I totally agree with what you did."
+dev_348,,,"#Person1#: Hi Joe, many people in our Department or leaving for Thanksgiving. What are you going to do?
+#Person2#: I think I'll just stay at home. I may see some friends and watch a few DVDs and I probably would go to the auto a car show. What about you Alexia? What's your plan?
+#Person1#: I am going to do some traveling with my family.
+#Person2#: Oh? Where to?
+#Person1#: Toronto and on our way we're going to visit my aunt Betty in Kingston.
+#Person2#: That's exciting. How long do you plan to stay?
+#Person1#: 2 days. I have a get together party with my college friends in Toronto. Oh, I'm afraid I've got to go now. My husband is waiting for me and we'll have to pick up Daniel from school. Have a nice holiday, Joe.
+#Person2#: Thank you. You too."
+dev_159,,,"#Person1#: Well, Mike, nowadays there's much talk about nanometer. But what on earth is it?
+#Person2#: Nanometer is a length scale. It's one billionth of a meter, roughly ten times the size of an individual atom.
+#Person1#: Hmm. . . it's hard to figure out the exact size, I'm afraid.
+#Person2#: Well, let's make it this way. For comparison, 10 NM is 1000 times smaller than the diameter of a human hair. There are as many nanometers in an inch as there are inches in 400 miles.
+#Person1#: I see. Thank you."
+dev_220,,,"#Person1#: What do you think of this coffee table?
+#Person2#: It's nice, but it doesn't match the color of our room.
+#Person1#: How about this one?
+#Person2#: Oh no, this type gets dirty very easily and it's difficult to clean.
+#Person1#: Alright, let's look at some others.
+#Person2#: Look, this one matches our room and it's inexpensive.
+#Person1#: Moreover, it's easy to clean, right? You are really lazy."
+test_480,,,"#Person1#: Did your meal meet with your approval? 
+#Person2#: Our meal was absolutely perfect! 
+#Person1#: How about a dessert to top off that wonderful meal? 
+#Person2#: Dessert sounds perfect, but I would like to split something with my friends. 
+#Person1#: On this evening's dessert list, we have chocolate mousse cake, homemade fresh strawberry shortcake, and a spicy rum apple crisp. 
+#Person2#: I think that the apple crisp would be wonderful. 
+#Person1#: One dessert will serve two, so would you like to split a second one? 
+#Person2#: We would also like a piece of chocolate mousse cake. Could you bring us four dessert forks, please? 
+#Person1#: How about some coffee and tea as well? 
+#Person2#: We are all tea drinkers. Please bring us four teas. 
+#Person1#: I will prepare your desserts and have someone bring you your drinks right away. 
+#Person2#: The hot drinks first would be great. Thanks! "
+test_281,,,"#Person1#: OK, Lucy. It's your turn. Are you ready?
+#Person2#: I really would rather just listen. Isn't there anyone else who wants to sing?
+#Person1#: Come on! In the two hours we've been here, you haven't sung even one song!
+#Person2#: I know, but. . . Hey, Stanley's here! I've been wanting to hear him sing all night.
+#Person1#: Well, you asked for it. Why don't you put on an Elvis'song for him.
+#Person2#: I'll put the song at the front of the list."
+dev_344,,,"#Person1#: Thank you. The tea smells good. What is it called?
+#Person2#: It's called Tie Guanyin, and is a kind of Wulong tea.
+#Person1#: I've heard this name before, but I could never understand the tea classification.
+#Person2#: It's confusing and there is no agreement on it. Generally speaking, there are 4 kinds of tea based on processing methods. They're green tea, black tea, Wulong tea and scented tea.
+#Person1#: It is said that different kinds of tea have different health benefits, isn't it?
+#Person2#: Yes, it is. But there are also considerations of time and personal health. For example, green tea is good in summer. It seems to drive away the heat and bring a feeling of relaxation. However, pregnant women should not drink it.
+#Person1#: There seems to be a lot to know about tea. You must tell me more about tea culture in the future.
+#Person2#: Sure, I'll be glad to."
+dev_94,,,"#Person1#: There is only 20 minutes left. I've got an appointment. I'm meeting a friend in the City of Westminster at 9:00 AM. I hope not to miss it.
+#Person2#: Well, I'm going there, too. I can give you a lift if you like.
+#Person1#: Could you really? That would be kind.
+#Person2#: Where are you meeting your friend?
+#Person1#: Near the park. But if you can drop me at an underground station that will be fine.
+#Person2#: The park's not far out of my way. I'll take you there.
+#Person1#: That's very kind of you."
+dev_389,,,"#Person1#: They got a divorce at last. 
+#Person2#: It's inenvitable. Their love wasbuilt on the sand, and this is why their marriage has landed on the rocks. 
+#Person1#: You said it. Love buit on the sand will soon be on the rocks. 
+#Person2#: That give us a good lesson. "
+dev_99,,,"#Person1#: Well, it's a nice room. Hmm... is there anything that I should know?
+#Person2#: Well. I don't allow the cat to go upstairs at all, and I don't allow people to smoke in the bedrooms.
+#Person1#: Oh, I agree with that. I don't smoke anyway.
+#Person2#: And I don't allow people to stick pictures up on the walls.
+#Person1#: Oh, I see. Can I use small nails or something?
+#Person2#: Oh yes, something like that is quite acceptable, and there just two more things if you don't mind. If you go out, would you please remember to close the window?
+#Person1#: Right. I'll do that.
+#Person2#: And there is the kettle. When you boil it, could you please put it on the floor?
+#Person1#: Alright. I'll do that then."
+dev_367,,,"#Person1#: Good morning. May I help you, sir?
+#Person2#: Yes. I want to make a remittance to New Delhi.
+#Person1#: Do you want an international money order or a banker's draft?
+#Person2#: I'd like a banker's draft please. It's not really urgent."
+test_367,,,"#Person1#: Do you know that I'm checking out in about 30 minutes?
+#Person2#: Just say the word, sir.
+#Person1#: Excellent! Now, as you know, the day has barely begun.
+#Person2#: I agree. The dew is still on the grass.
+#Person1#: I want to hit a few more places in the city, but I need a place to put my luggage.
+#Person2#: We do have a storage space for your bags. There's a small charge, plus a deposit.
+#Person1#: Leave a deposit? Isn't leaving the luggage enough of a deposit?
+#Person2#: Regrettably, no. But simply present your VISA to cover your deposit.
+#Person1#: Hmm. I'll have to think about this for a second.
+#Person2#: Okay, sir, but don't think too long. Your checkout is only 30 minutes away."
+dev_352,,,"#Person1#: Welcome to China, Mr. Smith.
+#Person2#: Thank you. So pleasant to meet you here!
+#Person1#: I heard that you are interested in our silk skirts and new style of coats.
+#Person2#: Yes, I've brought a list of your recent products with me. We'd like to import some of your latest clothes for the second half of this year. We're ready to place an order with you.
+#Person1#: Great! B, most of the items listed are available this year. I hope we can come to an agreement and sign the contracts, so as to enable our timely delivery.
+#Person2#: That sounds good. But I have a proposal now.
+#Person1#: What's the proposal?
+#Person2#: Both of our two parties were involved in the discussion previously. Shall we also allow some of our clients to join us?
+#Person1#: Good idea! In this way, our clients ' needs will be met and disagreements between the two parties avoided.
+#Person2#: Sounds like we have the same idea."
+test_118,,,"#Person1#: Excuse me. Can you tell me how to get started using these machines?
+#Person2#: Of course. Are you a new member here?
+#Person1#: Yes.
+#Person2#: Welcome. My name is Johnson.
+#Person1#: Nice to meet you.
+#Person2#: Do you have any experience using weights?
+#Person1#: No, I don't. So I need some help.
+#Person2#: Well, first it is important to go through a good stretch. You must warm up properly so that you don't hurt yourself on the machines.
+#Person1#: Yes, I know that. Derek just led me through the warm up in the aerobics room. So I'm ready, I think. I can start using the machines.
+#Person2#: Alright. Great. Then we must get a card for you.
+#Person1#: What do you mean--a membership card? I already have one.
+#Person2#: No. Not that. I mean a training card. The card allows you to keep track of how much weight you use on each machine. Here, let me show you.
+#Person1#: I'm ready.
+#Person2#: Now, you can see that on this card there are all the machines listed. So, when you go through the series of twelve machines, you enter in the number of repetitions you do. And you also enter in the weight at which you set the machine.
+#Person1#: I see. So this card helps me to keep track of my progress.
+#Person2#: Yes. And it also reminds you what is a suitable weight for each machine. Today, I will go through the machines with you one by one. I will show you how to use them. And we will determine what is a good starting weight for you.
+#Person1#: Alright. Great.
+#Person2#: So you write your name and member number at the top of the card. And then, after you exercise each time, you file the card here.
+#Person1#: Great. Why don't we start on the machines?
+#Person2#: Are you alright? Can you do more?
+#Person1#: I'm sorry. I know there are still seven machines. But I'm exhausted.
+#Person2#: That's okay. Don't worry. It's important not to push yourself. Especially not at the beginning.
+#Person1#: What can I do though? I don't know the proper settings for the rest of the machines.
+#Person2#: We can just go through them next time. It's no problem. Really. The most important thing is to know your limits. So if you feel burned out now, it is good to stop. Because if you strain a muscle or hurt your back, then you won't be able to exercise for a couple weeks. Right?
+#Person1#: Yes. I suppose it's best to stop."
+dev_270,,,"#Person1#: About my driving test, did I do well?
+#Person2#: You did a fabulous job.
+#Person1#: Are you telling me that I passed the test?
+#Person2#: That's what I'm telling you.
+#Person1#: What did I mess up on?
+#Person2#: You did mess up a little on one thing.
+#Person1#: Tell me.
+#Person2#: You had a little trouble on your parallel parking.
+#Person1#: That's not easy for me.
+#Person2#: That's something that you really need to work on.
+#Person1#: Am I still going to get my license?
+#Person2#: You're still going to get it."
+test_326,,,"#Person1#: Can I help you?
+#Person2#: Yes, would you mind telling me something about the house?
+#Person1#: Well, it has a nice living room, a large dining room and three comfortable bedrooms.
+#Person2#: It sounds good. What about the kitchen?
+#Person1#: Oh, it is quite modern. It has a fridge, an electric stove and a dishwasher.
+#Person2#: Are there any washrooms?
+#Person1#: Yes, of course. There are two washrooms in the house, which are convenient for you."
+dev_44,,,"#Person1#: Come in, come in! 
+#Person2#: Hi, Gary, what happened? I was waiting for you at the theater. Why didn't you meet me there? 
+#Person1#: I thought we were supposed to meet here. 
+#Person2#: Don't you know our movie starts at seven? And we were going to meet at the theater at five to seven. Then it doesn't make sense to meet at the apartment. 
+#Person1#: I'm sorry. We must have misunderstood each other. 
+#Person2#: Why don't you try to be clearer about your intentions? 
+#Person1#: You're right. I am sorry. Let's go and watch the movie. 
+#Person2#: It's okay. I don't want to go now. We've already missed ten minutes of the movie. I don't want to see a movie without watching the beginning. "
+test_247,,,"#Person1#: Hi Tony, I feel so tired.
+#Person2#: Oh, I'm sorry, is there something wrong?
+#Person1#: Yes, Christmas is coming, and it seems everything has been going wrong lately.
+#Person2#: Here, sit down and tell me about it.
+#Person1#: Well recently, I've had to be at work by 8:00 AM. You know, I work in the toy department at the shopping center.
+#Person2#: Ah, yes, of course, it's much busier than usual. Everyone's shopping for Christmas presents.
+#Person1#: Yesterday I overslept and I was 10 minutes late. At 10:00 o'clock, the front doors of the shopping center open and a flood of shoppers walked into the toy department, soon people were shouting, pushing me around or making angry demands.
+#Person2#: Oh, that's awful.
+#Person1#: I'm used to it now, it's just that selling gifts for kids is such an unpleasant job before Christmas. Christmas doesn't mean much to me now, except more work and more headaches."
+dev_470,,,"#Person1#: Harry, do you like the opera?
+#Person2#: No, not really.
+#Person1#: Why is that? It is called real art.
+#Person2#: Well, it's very expensive and they're usually singing in another language. That kind of gets on my nerves.
+#Person1#: Yeah, that makes sense."
+test_49,,,"#Person1#: OK, that's a cut. Let's start from the beginning everyone.
+#Person2#: What was the problem that time?
+#Person1#: The feeling was all wrong, Mike. She is telling you that she doesn't want to see you anymore, but I want to get more anger from you. You're acting hurt and sad, but that's not how your character would act in this situation.
+#Person2#: But Jason and Laura had been together for 3 years. Don't you think his reaction would be one of both anger and sadness?
+#Person1#: At this point, no. I think he would react the way most guys would and then later on, we would see his real feelings.
+#Person2#: I'm not so sure about that.
+#Person1#: Let's try it my way and you can see how you feel when you're saying your lines. After that, if it still doesn't feel right we can try something else."
+dev_127,,,"#Person1#: Now we have settled the terms of payment. Is it possible to effect shipment during September?
+#Person2#: I don't think we can.
+#Person1#: Then when is the earliest we can expect shipment?
+#Person2#: By the middle of October, I think.
+#Person1#: That's too late. You see, November is the season for this commodity in our market, and our Customs formalities are rather complicated.
+#Person2#: I understand.
+#Person1#: Besides, the flow through the marketing channels and the red tape involved take at least a couple of weeks. Thus, after shipment it will be four to five weeks altogether before the goods can reach our retailers. The goods must therefore be shipped before October ; otherwise we won't be in time for the selling season.
+#Person2#: But our factories are fully committed for the third quarter. In fact, many of our clients are placing orders for delivery in the fourth quarter.
+#Person1#: Mr. Brown, you certainly realize that the time of delivery is a matter of great importance to us. If we place our goods on the market at a time when all other importers have already sold their goods at profitable prices, we shall lose out.
+#Person2#: I see your point. However, we have done more business this year than any of the previous years. I am very sorry to say that we cannot advance the time of delivery.
+#Person1#: That's too bad, but I sincerely hope you will give our request your special consideration.
+#Person2#: You may take it from me that the last thing we want to do is to disappoint an old customer like you. But the fact remains that our manufacturers have a heavy backlog on their hands.
+#Person1#: But can't you find some way to get round your producers for an earlier delivery? Make a special effort, please. A timely delivery means a lot to us.
+#Person2#: All right. We'll get in touch with our producers and see what they have to say."
+test_496,,,"#Person1#: How did you get interested in country music?
+#Person2#: Well, when my wife and I first caught our record player. We started to buy all kinds of records, soon, I found that I was buying more country music records than any other kind.
+#Person1#: How did you start working for the radio station?
+#Person2#: I thought there should be a radio program of country songs, so I went to CBC, and suggested it. That was how we started the program called Golden Country Time.
+#Person1#: Then you were asked to write articles to explain the background of those songs.
+#Person2#: Yes, but soon I got tired of running to the library to find information. So I started buying country song books and building my own library."
+test_444,,,"#Person1#: Susan I could really use your help this weekend.
+#Person2#: What is it John? Another term paper?
+#Person1#: No no, this is easy compared to that. My cousin is coming on Thursday. She has an interview at the college and I promised my odd I'd look after her. We're going to the game on Friday. But on Saturday I'm on duty at the library all day and can't get out of it. Uh I was wondering if you could show her around during the day and maybe we can all meet for dinner later?
+#Person2#: Sure. I don't have any plans. What kind of things does she like to do?
+#Person1#: Actually, I haven't seen her for 3 years. She lives so far away, but this will be her first time on a college campus. She is still in high school so she probably enjoys anything on campus.
+#Person2#: Well, there is a music festival in the auditorium. That's a possibility. Only I hope it doesn't snow, they're predicting 68 inches for the weekend, everything will be closed down then.
+#Person1#: Well, how about for the time being planning on dropping her off at your place on my way to work around 11:00. But if there is a snowstorm I'll give you a call and see if we can figure something else out.
+#Person2#: Sounds good. We can touch base on Friday night when we have a better idea of the forecast.
+#Person1#: I hope this works out."
+dev_387,,,"#Person1#: Nice dress. How do I look? Be honest. 
+#Person2#: Hmm... you look too dressed up. How about this purple top and these jeans? 
+#Person1#: Well, that top is a little too tight, and those jeans aren't dressy enough. And I don't feel comfortable with that. What do you think, Vicky? You've been very quiet up to now. 
+#Person3#: Be confident. Wear styles you're going to be comfortable in. "
+dev_80,,,"#Person1#: Yes, I'd like to report a theft.
+#Person2#: Okay. Can you tell me exactly what happened.
+#Person1#: Well, I was walking home from work two days ago, enjoying the nature all around me ... the birds, the frogs, the flowing stream ... [Okay, Okay] when this woman knocked me right off my feet, grabbed my stuff, and ran off through the trees. [Hmm]. I was so surprised by the ordeal that I didn't go after her.
+#Person2#: Yeah. Can you describe the woman for me?
+#Person1#: Yeah. He was about a hundred and ninety centimeters tall ...
+#Person2#: Wait. You said a woman robbed you.
+#Person1#: Well, I'm not really sure. [Hmm]. You see, the person was wearing a white and black polka dot dress, a light red sweater over it, and she ... or he ... was wearing a pair of basketball shoes.
+#Person2#: Humm. What else can you tell me?
+#Person1#: Okay. Like I said, the person was about 190 centimeters tall, heavy build, with long wavy hair. She ... or he ... was probably in his or her late 30's. I didn't get a good look at the person's face, but well ... uh ....
+#Person2#: What? Was there something else?
+#Person1#: Well, the person ... had a beard.
+#Person2#: Ah! What was, uh, taken ... exactly?
+#Person1#: Well, just my left shoe. Bizarre, isn't it?
+#Person2#: Ah. The 'bearded woman' has struck again!
+#Person1#: The 'bearded woman'?
+#Person2#: Yeah. It's this man who dresses up like a woman and, for some unknown reason, removes the left shoe from his victims. He's really quite harmless, though, and he usually returns the shoe to the crime scene a couple of days later.
+#Person1#: Hey, he can keep my shoe, and I'll just take off my left shoe every time I walk through the park."
+test_65,,,"#Person1#: John dates her seven times a week.
+#Person2#: Really? That's a straws in the wind.
+#Person1#: I think so. Maybe he's fallen for her.
+#Person2#: Yeah. They suit each other. A perfect match between a man and a girl."
+dev_300,,,"#Person1#: Let's go over this plan again.
+#Person2#: From Vancouver, we bike along the border all the way to Winnipeg.
+#Person1#: And that is mostly flat, right?
+#Person2#: Relatively, once we're out of Alberta, anyway. Then it's hills again in Aitoba.
+#Person1#: And from Winnipeg we go around the lakes through Toronto, right?
+#Person2#: That's right. And up in to Quebec. And that's where we stop.
+#Person1#: It doesn't sound like that much when we go over the plan but that's a long, long ride.
+#Person2#: Are you ready for the cross country of a lifetime?"
+test_349,,,"#Person1#: Can you develop the roll of film?
+#Person2#: Sure.
+#Person1#: How long does it take?
+#Person2#: 6 hours. If you are in a hurry we can develop it in 3 hours.
+#Person1#: There is no need. I will come back tomorrow."
+test_143,,,"#Person1#: You look like so happy. Anything good happens?
+#Person2#: Aha, yeah. My friend just dropped in from the United Kingdom. 
+#Person1#: Yeah, and? 
+#Person2#: I decided to put him up while he's here. We will have fun and I am going to invite him to give a speech at my lab.
+#Person1#: Is he a professor?
+#Person2#: Oh no. He is a Ph.D. student at the University of Edinburgh. He will graduate at the end of this year.
+#Person1#: Wow, it seems he's very excellent.
+#Person2#: You can say that again.
+#Person1#: So what's the topic of his speech? I think I might want to go too.
+#Person2#: It's about multimodal text generation. He'll talk about generating summaries for videos and discourse modeling as well.
+#Person1#: Well, that sounds sophisticated. Leave me a place."
+test_133,,,"#Person1#: It was a heavy storm last night, wasn't it?
+#Person2#: It certainly was. The wind broke several windows. What weather!
+#Person1#: Do you know that big tree in front of my house? One of the biggest branches came down in the night.
+#Person2#: Really? Did it do any damage to your home?
+#Person1#: Thank goodness! It is far away from that.
+#Person2#: I really hate storms. It's about time we had some nice spring weather.
+#Person1#: It's April, you know. The flowers are beginning to blossom.
+#Person2#: Yes, that's true. But I still think the weather is terrible.
+#Person1#: I suppose we should not complain. We had a fine March after all."
+test_406,,,"#Person1#: Are you busy next Saturday?
+#Person2#: No, why?
+#Person1#: I need to get a costume for a fancy dress party, and I reply don't know what to get. Will you come shopping with me?
+#Person2#: Sure I like shopping. Who is organizing the party?
+#Person1#: One of the girls in my office.
+#Person2#: What's the occasion?
+#Person1#: There is no specie occasion. She just likes to organize parties from time to time. This time it is a country theme.
+#Person2#: That's easy, how about a cowgirl? Oh I know even better, a Canadian Mountie.
+#Person1#: Well where am I going to get that sort of costume?
+#Person2#: Leave it to me. I know exactly where to find it.
+#Person1#: Oh good.
+#Person2#: Excellent, come over at ten o'clock and we will start at the shopping center, the one around the corner from my house. They have just the shop we need."
+test_382,,,"#Person1#: Police in North London are treating as murder the death of a man thought to be in his forties whose body was found in a pedestrian subway in Neasden. The man leading the hunt is Detective Chief Superintendent John Day, who explains what they know of the man's movements in the early hours of this morning.
+#Person2#: What we've learned is the fact that he left the Level One Club, which is a drinking club in Neasden Lane, about 1:30 a.m., and we're trying to account for movements up till 2:15 a. m., because it was about that time he was found by a member of the club, an employee. He was found in the underpass, the pedestrian way, under the North Circular Road. Death was due to multiple head injuries. We understand that there may have been two girls and a man who was drunk in close proximity to the entrance to the subway, who may have seen the man walking in that direction, or any attacker who may have been following him.
+#Person1#: About what time would you think that they were there?
+#Person2#: Just after half past one to a quarter past two.
+#Person1#: Then in that case the gap you have is really quite short. It's only more or less half a hour or forty minutes.
+#Person2#: In fact, yes, as short as that.
+#Person1#: And how far away from the Neasden underpass was the drinking club?
+#Person2#: Fifty meters.
+#Person1#: And at the moment you know of no other people in the area whom you want to talk to, other than the drunken man and the two women who were seen with him or near him at some time?
+#Person2#: Yes. The club closed at half past one and there may have been other people who left the club who went that way. We understand that there were also minicab drivers parked in the area who may have seen something as well.
+#Person1#: As it is, I take it you haven't been able to identify them.
+#Person2#: No, not at this stage.
+#Person1#: Well, thank you very much."
+dev_370,,,"#Person1#: Excuse me, could I have a menu please?
+#Person2#: Here you are.
+#Person1#: I want to try the local specialty. Can you recommend me some?
+#Person2#: Sure. I think filet steak will be a good choice. It's the best local food.
+#Person1#: Fine, bring us double."
+test_91,,,"#Person1#: How much is it to rent an economy car? 
+#Person2#: $19 a day or$129 a week, unlimited mileage. 
+#Person1#: Could I have one for tomorrow morning? 
+#Person2#: Could I see your driver's license? 
+#Person1#: Sure here it is. 
+#Person2#: Good. Now just complete this form. "
+dev_196,,,"#Person1#: You look upset. Are you OK, Tommy?
+#Person2#: I'm fine, mom. It's just your cellphone. You lent it to me this morning.
+#Person1#: Yes, is something wrong with it? No, don't tell me you dropped and broke it.
+#Person2#: No, I was texting Jack outside a store and somebody ran past and grabbed it.
+#Person1#: You mean someone stole my phone?
+#Person2#: I am afraid so. Everything just happened so suddenly. I was too shocked.
+#Person1#: So you didn't see who it was?
+#Person2#: No. It was someone in a white shirt. But there's a camera on the entrance. It might have got a shot of the thief's face.
+#Person1#: You've reported it then?
+#Person2#: Well, not yet. But I will tomorrow.
+#Person1#: Turn to a policeman nearby right now. I'll have a look at the insurance and see if it's covered.
+#Person2#: OK, I will."
+test_221,,,"#Person1#: Hi, Monica, congratulations! Your presentation at the meeting was very successful and everyone was impressed by your speech. And it was so persuasive and I bet our clients will be convinced to invest their money in this project. You really made a big contribution to our company.
+#Person2#: Thank you, I just tried my best. I am very happy to know you like it.
+#Person1#: You must have been prepared for a long time. Some statistics in this presentation are not easy to find, right?
+#Person2#: Well, yes. Several colleagues from different departments helped me with that. They are very supportive. I consulted an economic expert last week. He was very kind to give valuable suggestions.
+#Person1#: Now, the effort pays off. You have accomplished something.
+#Person2#: Come on, don't flatter me anymore. I took the job because I love being challenged. But I can't get this turned around without the support from you people."
+dev_71,,,"#Person1#: OK, Mr. Wang. Thank you very much for coming to the airport to see us off. Your great country and your hospitality have left a very deep impression on all of us and your working attitude and your way of doing business have changed my opinions about Chinese people.
+#Person2#: Really? I'm glad to hear that.
+#Person1#: That's true. And this trip has been a very productive one for us.
+#Person2#: Thank you again for your visit. We are looking forward to your reply.
+#Person1#: Believe me, Mr. Wang. I'll do my best to promote the transaction.
+#Person2#: We are happy that we have established business relations. I really hope that we'll have more business to do and more opportunities to meet each other.
+#Person1#: It's very kind of you to say so.
+#Person2#: You are very nice and helpful. Hope to see you again.
+#Person1#: I think we will have opportunities to meet each other in the future.
+#Person2#: OK, I think it's time for you to check in. If you run into any difficulty, we'll be here to assist you immediately.
+#Person1#: Fine. Thank you very much. Bye-bye.
+#Person2#: Goodbye."
+dev_46,,,"#Person1#: What's wrong with you, Lucy?
+#Person2#: Our dog Rusty is lost. Someone left the backyard gate open and he got out. My daughter is so upset right now.
+#Person1#: Have you called the local dog shelters?
+#Person2#: Well, they haven't seen him. They said they would call me if they find our dog, but I don't expect miracles. It's 2 days and...
+#Person1#: We can always look for miracles. Does he have any identification on him?
+#Person2#: He's wearing his sweater. He's brown with white spots and... Sorry, 'm not thinking straight. You know, he's a big part of our family. We got him when he was a little puppy. I'm just worried he was stolen or is injured somewhere.
+#Person1#: I understand. I used to pet dogs, too. Let's walk around the neighborhood. Hey, look! There he is.
+#Person2#: Rusty! Come here boy! Oh, Glenn, I can't thank you enough. I owe you a big favor."
+test_177,,,"#Person1#: Excuse me. May I take a picture of you?
+#Person2#: What for?
+#Person1#: I just want to show my children how an American policeman looks.
+#Person2#: OK. But I hope it won't take too long.
+#Person1#: Oh, no, it won't. Just stand there, please."

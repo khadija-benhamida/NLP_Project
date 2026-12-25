@@ -48,5 +48,17 @@
 - [x] Extract `results_T4_T6.zip` into the project folder, then add the curve (report 4.3) and the LLM rows (4.1, 4.7)
 - [x] Check the Qwen2.5 licences on the model cards (appendix B): Apache 2.0 for 0.5B and 1.5B Instruct; Flan-T5-base re-checked, Apache 2.0
 - [x] Validation results: curve 0 / 500 / 2,000 / all = ROUGE-1 31.0 / 45.5 / 46.5 / 49.4; Qwen2.5-1.5B zero-shot 28.8, 3-shot 34.5; Qwen2.5-0.5B 3-shot 29.9 (report 2.3, 4.1, 4.3, 4.7)
+### Transformer audit (25 Dec)
+- [x] Audit of the validation outputs: 90/500 summaries hit the 60-token limit (78 end mid-sentence); all 24 remaining malformed tags are cut at the limit; 16 summaries repeat a 4-gram with n-gram blocking off; 8 inputs over 512 tokens (report 4.1, FAILURES.md)
+- [x] Fixed `09_decode_sweep.py` (crashed in grid mode when the default setting is not in the grid); `data.py` falls back to the CSV files when Smart App Control blocks pyarrow; requirements.txt completed (Part B libraries, matplotlib)
+- [ ] Push, then run `notebooks/T3b_length_and_size.ipynb` (about 15 min on a T4; + 35 min for the optional Flan-T5-small); extract `results_T3b.zip`; freeze the limit; update report 2.3 / 4.1 / 4.3 and the frozen command below
 ### Next
-- [ ] T5 small vs base (optional) | T7 final test | T8 analysis
+- [ ] T7 final test | T8 analysis
+### Part B (code done, CPU only; see README "Part B")
+- [x] Pipeline: polarity (VADER vs RoBERTa, shared aggregation rule), setting classifier (train weak labels), BM25 / dense / hybrid search, verifiable synthesis, evaluation scripts 11-15; offline tests `tests/test_partb.py`; dry run on train passes
+- [x] Label sheets drawn (seed 42): `annotation/polarity_eval_A.csv` (80), `polarity_eval_B.csv` (30), `polarity_dev.csv` (40 train, seed 43)
+- [ ] Both students: agree on `annotation/guidelines.md` (draft) and on the 8 draft requests in `annotation/search_requests.csv`; set `status` to `final` and commit BEFORE any real search run
+- [ ] Label `polarity_dev.csv` (one student), run `13_partb_polarity.py` to tune
+- [ ] Label `polarity_eval_A.csv` (student A, 80) and `polarity_eval_B.csv` (student B, 30) independently, without opening `outputs/partb/`; run 13, resolve `polarity_disagreements.csv`, run 13 again
+- [ ] Run `14_partb_search.py`, judge `relevance_judgments.csv` and `synthesis_check.csv` (both students on some pairs), run `15_partb_search_eval.py`
+- [ ] Report: 1.5 (opinions), 4.4-4.6 results, Part B costs (4.7), appendix A (guidelines); after the final test run, re-run 14 so test dialogues show the Flan-T5 summary instead of the lead-2 placeholder

@@ -88,17 +88,18 @@ for st in settings:
           f"words={row['avg_words']:.1f} faith={row['faithfulness']:.2f} {row['seconds_per_dialogue']:.2f}s/dlg")
 
 best = max(results, key=lambda r: r["mean_rouge"])
-default_key = next(r["setting"] for r in results if all(r[k] == v for k, v in DEFAULT.items()))
+# reference for the paired comparison: the default setting if it was run, else the first setting given
+default_key = next((r["setting"] for r in results if all(r[k] == v for k, v in DEFAULT.items())), results[0]["setting"])
 cmp = {m: paired_bootstrap(all_per[best["setting"]], all_per[default_key], metric=m) for m in METRICS}
 save_predictions(f"{a.name}_best", "validation", all_preds[best["setting"]])
 
 md = [f"Decoding sweep on validation ({len(items)} dialogues, {a.mode}) for `{a.ckpt}`", "",
       "| setting | ROUGE-1 | ROUGE-2 | ROUGE-L | mean | words | faithfulness | s/dialogue |", "|---|---|---|---|---|---|---|---|"]
 for r in sorted(results, key=lambda r: -r["mean_rouge"]):
-    star = " **best**" if r is best else (" (default)" if r["setting"] == default_key else "")
+    star = " **best**" if r is best else (" (reference)" if r["setting"] == default_key else "")
     md.append(f"| {r['setting']}{star} | {r['rouge1']} | {r['rouge2']} | {r['rougeL']} | {r['mean_rouge']} | "
               f"{r['avg_words']} | {r['faithfulness']} | {r['seconds_per_dialogue']} |")
-md += ["", f"Best vs default (paired bootstrap, difference x100, 95% CI): " +
+md += ["", f"Best vs {default_key} (paired bootstrap, difference x100, 95% CI): " +
        "; ".join(f"{m} {c['diff']:+.2f} [{float(c['ci'][0]):.2f}, {float(c['ci'][1]):.2f}]" for m, c in cmp.items()),
        "Rule: if the CI contains 0, the difference is noise: keep the simpler/faster setting."]
 (out_dir("runs") / f"{a.name}_sweep.md").write_text("\n".join(md), encoding="utf-8")

@@ -1,0 +1,390 @@
+﻿id,label,notes,dialogue
+train_631,,,"#Person1#: Hello, can I get a taxi? We're just outside the city limits.
+#Person2#: No problem, ma'am, where exactly are you going? There is an extra charge for anything over 20 kilometers.
+#Person1#: The Roxy Club downtown, there are 6 of us, though. Do you have any bigger cars so we don't need to take two taxis?
+#Person2#: Yes, on the weekends, we do. However, it's $3 more to have the bigger car sent you away.
+#Person1#: That will be fine, and we should be well under the 20 kilometers to our destination.
+#Person2#: Yes, I can see that, would you like us to send that for you now?
+#Person1#: Yes, please."
+train_4687,,,"#Person1#: have you bought a present for jim's birthday yet? 
+#Person2#: no, I haven't. I can't think of anything to get him. 
+#Person1#: I'm having the same problem. I want to get something really special. Jim always seem to know exactly what to get people as gifts. 
+#Person2#: I know. He bought me that beautiful sweater for my birthday. It was exactly what I wanted. And it fit me perfectly! 
+#Person1#: he bought me an iron. 
+#Person2#: that doesn't sound like a great present. 
+#Person1#: maybe not, but my iron was getting old. In fact, it stopped working the week after jim bought me the new one. It's as if he knew that my old iron would soon stop working! 
+#Person2#: let's think. He loves football, doesn't he? I saw signed photographs of famous footballers in a shop near hear. Let's go and have a look. You know which team he supports, don't you? 
+#Person1#: yes, I do. Let's go. We should be able to find something suitable. We should get him something old... something historic. 
+#Person2#: it'll be an expensive present, but we can share the cost. 
+#Person1#: I'll be happy to get him something special, even if it coasts a little extra. 
+#Person2#: yes. He always get us special gift. We should repay his kindness. "
+train_11406,,,"#Person1#: Mr. Li, I come to remind you of the meeting scheduled at 11 o'clock this morning.
+#Person2#: Oh, that's right. And the general manager asked me to report the company's sales for last year at the meeting.
+#Person1#: By the way, the meeting will be held in your office.
+#Person2#: OK, thank you very much.
+#Person1#: Not at all. That's what I should do."
+train_2358,,,"#Person1#: Jack, what do you think about the election?
+#Person2#: I think the campaign is a blockbuster.
+#Person1#: How many people have flung their hats into the ring?
+#Person2#: Finally 100 candidates ran for one seat.
+#Person1#: Who do you think will be elected?
+#Person2#: It's hard to say. They all had an active campaign to round up the votes.
+#Person1#: I think Mr. White would be elected, you know he has spent millions in this campaign and he blasted the opposition in his campaign speech.
+#Person2#: Maybe. Who knows?"
+train_7578,,,"#Person1#: Darling, I've been thinking. You know Jane and Robert who just moved in next door have just had a baby girl. I really think we ought to get them some sort of present.
+#Person2#: You're right. Have you got anything in mind?
+#Person1#: Why don't we get the baby a nice little dress? I was in mother care the other day and they had some lovely ones in there.
+#Person2#: A dress? I expect they've received lots of clothes for the baby. What about a toy, something the baby can play with?
+#Person1#: Newborn babies don't play with toys, darling. They just sleep, eat and cry. Maybe we should get Jane and Robert something useful for the baby.
+#Person2#: Yes, useful and boring.
+#Person1#: Boring? Just because something's useful doesn't mean it has to be boring.
+#Person2#: Well, I still think a toy would be better. We could get her one of those things you put on the child's bed that plays music and goes around in circles.
+#Person1#: Oh, yes. You mean a wind bell. Yes, that's a good idea. Why don't we go and see if we can find this afternoon?
+#Person2#: Alright."
+train_6060,,,"#Person1#: I'm glad we live in a small town.
+#Person2#: Why?
+#Person1#: Because the houses look so nice at Christmas time.
+#Person2#: Yes, they do. Do you have a Christmas tree this year?
+#Person1#: Yes, we have a big tree this year. I bought the decorations at the five-and-tencent store yesterday. Do you want to come and see it?
+#Person2#: I can't now because I have to buy a present for my mother.
+#Person1#: When can you come?
+#Person2#: I don't know when I can come. I'll let you know later."
+train_11004,,,"#Person1#: Ladies and Gentlemen, let's welcome Jane Carter. Jane, you are so young. How can you sing so well?
+#Person2#: Well, Mr. Green. I like singing very much. And I've been doing this for a while, above all I have Mr. James as my teacher.
+#Person1#: No wonder. I believe you'll do a wonderful job tonight. Now ladies and gentlemen, Jane Carter."
+train_11443,,,"#Person1#: Wow, look at all these old books on this shelf. They've got to be at least one hundred years old. I'll bet they're worth a lot to collectors.
+#Person2#: Well. They've got a lot of sentimental value for me, and that's all about it."
+train_1577,,,"#Person1#: Are you really dating with Frank? 
+#Person2#: Yeah. But in my heart of hearts, I find he's not very much to my liking. 
+#Person1#: Then why not keep away from him? 
+#Person2#: The problem is that I just have no one to turn to right now. 
+#Person1#: That's stupid. "
+train_7425,,,"#Person1#: You should have been at home and enjoyed a big meal. 
+#Person2#: Yes. I should have gone to buy the ticket in advance. But now. . . 
+#Person1#: But now you can stay with friends and enjoy a holiday too. 
+#Person2#: Right. Let's go and find some fun. "
+train_9810,,,"#Person1#: Hi Shirley, going to the football game today?
+#Person2#: No, I'm not. I'm planning to watch it on television.
+#Person1#: Why is that? Are you low on cash this month?
+#Person2#: Money is not the problem. I find it easier to follow football on television than in stadiums. When I see the game in person, I feel as if I'm too far away from the action and I always lose track of the ball.
+#Person1#: I know just what you mean. Besides on television, the new cameras they use give you super views of all the plays. But there's always so much excitement. People are cheering and shouting when I'm there in person and I end up cheering along with everyone else.
+#Person2#: You're right there, but I'd like to know exactly what I'm shouting for. And if I can't even see who has the ball, I can't get very excited. So I really prefer watching it on television.
+#Person1#: I see your point. Well, enjoy the game.
+#Person2#: You too."
+train_8163,,,"#Person1#: Good morning. You don't look very well. What's the matter?
+#Person2#: Migrate went down recently, so I am very anxious.
+#Person1#: Oh really?
+#Person2#: Yeah, but I know you always do well in your studies. Could you tell me how you do it?
+#Person1#: In fact, I don't think I have any special methods. I just like discussing things with my classmates.
+#Person2#: Well, now I think discussions are great. Everybody can express his own opinion and learn from each other. Meanwhile, they also help us build our confidence and have courage to express our opinions.
+#Person1#: You're right, but you could also be influenced by others in a bad way. You have to decide whether these kinds of discussions are suitable for you and whether they would be useful for your studies. I also like reading books.
+#Person2#: Yeah, that is a good method. But I just don't like reading very much. Maybe that's why I'm not doing very well in my studies."
+train_9977,,,"#Person1#: Why are you leaving your present job?
+#Person2#: I'm not so satisfied with it.
+#Person1#: Why do you plan to change your job?
+#Person2#: I'm now a secretary in my present work unit. My work is not interesting. I have to type, make copies, book tickets and so on. Everyday I follow the routine. Furthermore, I have studied English for four years at university, but I can't use it there. They are the reasons I plan to change my job.
+#Person1#: Why are you interested in working with this company?
+#Person2#: One of my relatives told me that your company needs someone who can speak English. That's just the job that I have been looking for"
+train_313,,,"#Person1#: Could I ask some questions regarding to the social benefits?
+#Person2#: Go ahead, please.
+#Person1#: How long is my paid vacation every year?
+#Person2#: You'll have 10 days paid vacation every year.
+#Person1#: What about the insurance and housing policies?
+#Person2#: We will provide you with life insurance, health insurance, accident insurance, housing benefits, heating allowance and transportation allowance.
+#Person1#: How often is the bonus?
+#Person2#: You'll be paid a bonus at the end of every year.
+#Person1#: Do I have training opportunities?
+#Person2#: We provide our employees with training opportunities at home and abroad.
+#Person1#: Well, I don't have any other questions so far. I would like to think for a couple of days before I give you my final answer.
+#Person2#: Sure. I will ask Lucy to call you in two days.
+#Person1#: Ok, thank you for your time and patience.
+#Person2#: You're welcome."
+train_8422,,,"#Person1#: What are you doing here? How about your resume now?
+#Person2#: I still have no idea what to do now.
+#Person1#: Don't act like this. Please have good thoughts in your mind. What's behind you?
+#Person2#: I could not agree with you more. But I feel worried about what to do next as soon as I begin to write my resume.
+#Person1#: There is no need to do like this. We can surf the net and find some templates for resume.
+#Person2#: Sounds good. I will do it in a jiffy. OK! Let's put our heads together.
+#Person1#: You said it. We can also find some helpful advice from some experts.
+#Person2#: Terrific!"
+train_7084,,,"#Person1#: When do you want to leave for that seaside town, Martha?
+#Person2#: I'm not sure yet, but maybe we should leave on Friday after work. It's a long drive, but I'd rather get there late Friday than midday Saturday. We have three days off this time, after all.
+#Person1#: How long is it?
+#Person2#: Five or six hours.
+#Person1#: So you leave at 4:30 right after work and you will be there around 9:00 or 10:00?
+#Person2#: I suppose so. And we could still have a good night's sleep.
+#Person1#: What are you going to take?
+#Person2#: Mostly shorts and T-shirts.
+#Person1#: You don't think it's going to be a bit cold at night at the seaside?
+#Person2#: Maybe. I'm going to take a sweater or a light coat--just in case.
+#Person1#: Hope you have a good time there."
+train_9447,,,"#Person1#: Hi, Mikel. What's with you? You look angry.
+#Person2#: Nah, I just check my weight, I'm getting fatter.
+#Person1#: True, you are getting a really pot belly, aren't you?
+#Person2#: I'll get you for that comments, George.
+#Person1#: Just kidding, M. Why don't you come work out with me?
+#Person2#: ah, I don't know a fit works. Last time, all I saw the gym were bunch of lidos, like me.
+#Person1#: It works if you keep at it. Come on, let's go!
+#Person2#: All right. But so help me it better work.
+#Person1#: This feels great. I'm all reed up. I can keep going all night.
+#Person2#: Not me. I'm too hot and I'm too tired.
+#Person1#: Exercise has no benefit unless you sweat like a pig.
+#Person2#: Well, that's not for me.
+#Person1#: Thanks for coming, it was a real blessed.
+#Person2#: Get out of it! It wasn't as good as you think.
+#Person1#: You'll get used to it, Mikel, trust me."
+train_6100,,,"#Person1#: I'm so glad that the spring festival is near at hand.
+#Person2#: Me too! I like the festival best of all.
+#Person1#: Think of the big face down the eve, hmm.
+#Person2#: And special TV programs, fire crackers and the games to play.
+#Person1#: Hey, do you know any mystery belief serve the festival?
+#Person2#: Such as. . .
+#Person1#: You know why fire crackers are set off in festival.
+#Person2#: Why? to welcome the new year of course.
+#Person1#: And also to frighten away evil spirits.
+#Person2#: Really?
+#Person1#: And my parents say the whole year will be as good or as bad as new year day itself and bad or rude words on the day will bring a bad year.
+#Person2#: Oh, that's why my parents never scold me that day. they always try to avoid tears and quarrels."
+train_10231,,,"#Person1#: Everyone seems to be on a diet nowadays. Have you noticed that?
+#Person2#: Everyone seems to talk about that, especially girls.
+#Person1#: A friend of mine was on a sweet potato diet. He ate a sweet potato for breakfast, a sweet potato for lunch and another one for supper.
+#Person2#: That's bad for his health. Has he lost any weight?
+#Person1#: Yes. But he didn't last long. One day he felt sick and was sent to hospital. The doctor had to keep him there for a week.
+#Person2#: I'm very sorry to hear that. I think if you want to lose weight, you should not eat too much but you have to eat all kinds of food, vegetables, fruits etc.. And you should also do more exercise.
+#Person1#: I agree with you."
+train_8961,,,"#Person1#: Let's see. I had the salmon starter which was $  5. 90 and my Pizza was $  8. 25.
+#Person2#: I had the soup and bruschetta which all together is $  4. 50 and my trout for the main course was $  12.
+#Person1#: So that's $  14. 15 for me and $  16. 50 for you.
+#Person2#: Yes and shall we go fifty-fifty for the wine?
+#Person1#: Yes, so that's an extra $  6 for both of us.
+#Person2#: So now your bill comes to $  20. 15 and I need to pay $  22. 50.
+#Person1#: And I had a dessert - that's another $  3. 50. And you had coffee which is $  2.
+#Person2#: And is that all?
+#Person1#: Yes, this is everything on the list.
+#Person2#: So now my bill is $  24. 50 and yours come to $  23. 65. Is that correct?
+#Person1#: Yes, that's exactly it. How much tip shall we give the waiter?
+#Person2#: I think $  5 would be good."
+train_12375,,,"#Person1#: You know, Taylor's been in the hospital for a couple of days.
+#Person2#: And I'm the one who put him there with my football moves.
+#Person1#: But you're not to blame for them keeping him there.
+#Person2#: Yeah, what was all that stuff about running tests about anyway?
+#Person1#: I'm not sure, but we can find out. I bought some crosswords to keep him busy.
+#Person2#: Great, then let's go visit him. I want to give him some flowers, too, to say sorry."
+train_7111,,,"#Person1#: Tell me something about yourself and your past experience.
+#Person2#: I have eight years of experience working in the IT industry. For the past two years, I have been working as a project manager for a dotcom. I am also MI certified. I'm looking for a team environment where I can join the excitement of building a company.
+#Person1#: What experience have you had that qualifies you for this position?
+#Person2#: I have worked on a variety of projects and jobs in the high tech industry. I wanted to have the experience of working for a dotcom and have learned something about being in on the ground floor of a business.
+#Person1#: What attracted you to this job?
+#Person2#: I've been searching for a while now to find a company that had a business model and corporate philosophy like yours. I am interested in working for a company that provides products and services to the K - 12 education market. My background is in this field, and my strength is in building relationships and solving problems. I am excited and interested in the idea of developing business relationships through e-commerce.
+#Person1#: What qualities do you think are important to this position?
+#Person2#: To have a combination of technical and business knowledge and to be very results-oriented. My past record shows that I have those qualities and more. Because of my business acumen and technical know-how, the teams I have managed accomplished outstanding results, including booking more than $ 50 million in online revenue.
+#Person1#: When have you been most motivated?
+#Person2#: When I have a specific project to complete, I like to know the specifics of a project from beginning to end. I like definite deadlines and I like to meet those deadlines. I expect some deviation from the original plan, but I try to stay focused and not let myself drift too far. I have great attention to detail and like to take my time and do it right the first time.
+#Person1#: Why did you leave your last position?
+#Person2#: I've set some goals for myself and my career, and unfortunately I'm at a standstill in my current situation. I have begun to explore options available before I spend too much time in a job where I can't advance. My goal is to continue to take on new responsibilities and be a key contributor to the success of an online venture.
+#Person1#: What are your salary expectations?
+#Person2#: I really need more information about the job before we start to discuss salary. I'd like to postpone that discussion until later.
+#Person1#: Do you have any questions?
+#Person2#: Yes, I do. Who are your financial backers? Who are the key competitors? Does the company have a plan for the IPO? What would you say is the best thing about your product or service?"
+train_6454,,,"#Person1#: Why are you packing?
+#Person2#: Because I'm going on a business trip.
+#Person1#: Where?
+#Person2#: Australia.
+#Person1#: Are you serious?
+#Person2#: Yes. Why are you so excited?
+#Person1#: Are you going to Sydney?
+#Person2#: As a matter of fact, yes. Why?
+#Person1#: Have you ever heard of the Victor Churchill Butcher?
+#Person2#: No.
+#Person1#: This is the most famous butcher in Australia, and the coolest one in the world. It provides meat for top restaurants in Australia, Singapore, and China.
+#Person2#: Sounds great.
+#Person1#: Absolutely. You should go there when you have a chance. You won't regret it.
+#Person2#: All right. You make a list of the things that you want me to buy, and I'll go finish packing.
+#Person1#: No need for a list. I want one of everything.
+#Person2#: Really? You mean that? It's gonna cost you a fortune.
+#Person1#: Well, I've got to take advantage of the situation. I might not get another chance.
+#Person2#: All right. I guess I need to take one more suitcase with me.
+#Person1#: Oh, the one that I gave you last year should be perfect."
+train_2886,,,"#Person1#: Earning extra income on the Internet is easier than you might think. After I started selling traditional craft items on the Internet last year, I have really been able to make bank doing something I love.
+#Person2#: Is that right? I hear all these horror stories of internet business crashing because there is not enough of a customer base yet. How can you be sure your idea will cash in?
+#Person1#: To run a successful internet business, it requires a little research and relatively small investment. You've got to have a good idea of some kind of product that is in demand or would be popular.
+#Person2#: That's marketing research. . . But what about getting started once you have an idea?
+#Person1#: After you have your great idea, then you can set up shop by registering a domain name, creating a website, an email address, and a hosting service. If you want to go all out on your website, you can put together shopping cart technology, but that can be pricey to start out with.
+#Person2#: Sounds like a lot of work!
+#Person1#: Anything worth doing takes work. Money doesn't grow on trees. . . Most of us have to work for it."
+train_945,,,"#Person1#: What do you consider to be your strong points?
+#Person2#: I think I'm tough not only physically but mentally.
+#Person1#: Why do you say that?
+#Person2#: I have been playing football since high school. At present, I'm a member of a community football club.
+#Person1#: Really? Are you still playing?
+#Person2#: Yes. I practice every weekend with my teammates.
+#Person1#: I see. You must be tough.
+#Person2#: I never get tired. I think this comes from practicing football.
+#Person1#: What do you consider to be your weak points?
+#Person2#: Frankly speaking, I'm a typical Chinese workaholic. I don't mind working late at night. Due to that, I tend to leave the office late.
+#Person1#: What kind of people are you reluctant to work with?
+#Person2#: So far I haven't met any particular kind. However, I may rule out those who prefer chatting to working.
+#Person1#: Do you prefer to work alone or as part of a team?
+#Person2#: It depends on the type of work. Usually I prefer to work alone, because I'm self-motivated. But I can work either way. If necessary, I don't hesitate to join the team."
+train_1758,,,"#Person1#: Good morning, may I help you?
+#Person2#: Good morning. I want to remit 1, 000 yuan to my sister in Shanghai.
+#Person1#: Please fill out this form.
+#Person2#: OK. . . Do I need to put on my sister's name for the receiver?
+#Person1#: Yes. You must put on her name and address.
+#Person2#: OK, I see. Here you are. Is that OK now?
+#Person1#: Let me check. Yes. Your 1, 000 remittance, please.
+#Person2#: Here you are. What is the rate?
+#Person1#: This rate is one percent. That will be 10 yuan.
+#Person2#: OK. When will this remittance arrive?
+#Person1#: Generally it will arrive within three days.
+#Person2#: That's good."
+train_2040,,,"#Person1#: Excuse me, is there a Post Office around here?
+#Person2#: Yes. There's one on the corner of 23th street.
+#Person1#: How do I get there from here?
+#Person2#: Just walk north for 3 blocks. It's next to the Mexico restaurant.
+#Person1#: How far is that?
+#Person2#: Oh, very close. Maybe 5 minutes walk."
+train_6158,,,"#Person1#: So Chris, I've heard that you're from a big family. How many people?
+#Person2#: Nine total. Seven children and my parents.
+#Person1#: Seven children? That's a lot. Why did your parents have so many?
+#Person2#: Well, my mother came from a big family, and wanted to have one of her own. My father was an only child, and didn't really care about having a large family, but my mother talked him into it.
+#Person1#: Jeez, seven children. That must have a lot of problems. We have four children in my family and my grandparents can never get our names right.
+#Person2#: It can be hard, and there are certain sacrifices you have to make.
+#Person1#: Like what? I assume that there's no privacy.
+#Person2#: That's one. Another is the lack of personal property. Everything you have, from toys to clothes, is used by your brothers and sisters. Especially clothes. Three quarters of my wardrobe are hand-me-downs.
+#Person1#: And the age gap is also annoying. There's a ten-year difference between my younger brother and me. We have nothing in common.
+#Person2#: Same problem here. There's an 18 - year gap between the oldest and youngest child in my family. The last child was born just as the oldest was going to college."
+train_2514,,,"#Person1#: What kind of jobs have you had?
+#Person2#: I worked as a personnel manager in a state-owned company, and then I transferred to a joint venture as a sales manager. So I am familiar with the exile market in China.
+#Person1#: How did your previous employers treat you?
+#Person2#: They treated me very well. We cooperated harmoniously and respected each other.
+#Person1#: What have you learned from the jobs you have had?
+#Person2#: I have learned some skills about how to deal with clients and how to behave myself as a personnel manager.
+#Person1#: When you worked in your previous company, which did you prefer, working with other people or by yourself?
+#Person2#: I prefered working with other colleagues when I worked in my previous company. I think teamwork and cooperation are very important. No matter how competent he or she is in a company, he can't do without them."
+train_1568,,,"#Person1#: Hey, Mary! You have really been gone a long time. How did you do that?
+#Person2#: Hi! Well, I talked with my teachers before I left about the work I would miss. Besides, my aunt in Denver made me study a lot there.
+#Person1#: I thought she was your rich aunt.
+#Person2#: Not very. But she didn't have any children to raise, so she does have some money, even though she was a teacher.
+#Person1#: How was the holiday?
+#Person2#: Cold, at least three of the days I went. And I saw so many people on the mountain on Washington's Birthday.
+#Person1#: The beaches here were full on Washington's Birthday, too. It really was warm here, so lots of people went swimming.
+#Person2#: Well, we should have stayed home that day. There were so many people. We took the train over to the mountain, so at least we didn't have to drive. It is a good thing we did-there were so many cars and buses, and no place to park anywhere.
+#Person1#: Just like the beaches here."
+train_2631,,,"#Person1#: What do you think of Professor Potter's course, Jane?
+#Person2#: Not much.
+#Person1#: Why, what's wrong with it?
+#Person2#: Oh, I don't know. It's just that he overloads it with details. The course he gave on town planning last year, it was just the same-a load of details, which you could have got from a book anyway. There was no overall ...
+#Person1#: No general overview you mean?
+#Person2#: Yes. I suppose you could call it that. I couldn't see the town for the buildings.
+#Person1#: But you've got to have the details in this kind of subject. Anyway I think he's good. You take his first lecture for instance. I thought that was very interesting, and not at all over-detailed.
+#Person2#: Well, he starts off all right, but then he just piles on the details.
+#Person1#: Now you're exaggerating.
+#Person2#: Well, the way he dealt with the Western developments, that wasn't bad, I suppose.
+#Person1#: You seem to have got something. Perhaps Potter is a little disorganized, but I think he's good.
+#Person2#: Do you really think so?
+#Person1#: He does do most of his teaching to the postgraduates. He only does the one undergraduate course each year. After all, I think he tends to forget where he is. He starts off being nice and general and then tries to cram in a bit too much specialized information.
+#Person2#: The main thing I object to is the lack of direction."
+train_8395,,,"#Person1#: Can I take your order now, Madam? 
+#Person2#: Yes, what would you recommend?
+#Person1#: I'm happy to recommend the fish, It tastes delicious, and it is today's special. Our chef is from the coast, and love seafood. Today special is actually his favorite dish. so I'm sure it would be a wonderful dish for those who love seafood.
+#Person2#: It does sound wonderful, maybe I'll try it. 
+#Person1#: Is there anything else? Maybe I can interest you in one of fine appetizers, such as the escargot. 
+#Person2#: Not today, thanks. But I'd like to know any of the vegetarian dishes. 
+#Person1#: Yes, here's the menu. What would you think of your order. 
+#Person2#: Maybe I don't want the fish, I think I had the greenbean dish instead. 
+#Person1#: What kind of soup would you like? 
+#Person2#: I'd like the egg drop soup. 
+#Person1#: Ok, is that all? 
+#Person2#: Yes. 
+#Person1#: what would you like anything to drink or you wait? 
+#Person2#: Just nice water, thanks. "
+train_8126,,,"#Person1#: David, what have you been up to lately?
+#Person2#: I went on a trip with my family last week.
+#Person1#: Really? Where did you go?
+#Person2#: We went to Europe.
+#Person1#: What cities did you go to?
+#Person2#: London, Paris and a few other cities.
+#Person1#: Did you go to Berlin?
+#Person2#: No, We didn't go there. I'd like to go there next time.
+#Person1#: I think this summer is a good time to visit Berlin. It's a beautiful place and the people there are very nice.
+#Person2#: That's what I've heard.
+#Person1#: I went there last year. If you want, I can give you some information I have about the city.
+#Person2#: Thanks."
+train_2108,,,"#Person1#: Well, I finished my last final today. 
+#Person2#: The end of all the hard work for my master's. what a nice feeling to get my degree! 
+#Person1#: Do you want to attend the convocation? 
+#Person2#: Certainly. After years of hard work, I wouldn't miss it. By the way, where can I find cap and gown? 
+#Person1#: Do you want to have them made or do you want to rent them? 
+#Person2#: Oh, I think they're provided by the school for that special day. 
+#Person1#: No. those you have to provide for yourself. 
+#Person2#: What do most of the students do? 
+#Person1#: Well, most of them only need a cap and gown for that particular convocation service, but some of the education majors have had them made, bucause they will be faculty members, and they'll need them for student commencement each year. 
+#Person2#: Then, I might as well have them made. 
+#Person1#: Mary, don't move. Stand right there. It's a good shot. The background is very pretty. 
+#Person2#: Hold it a second. I want to fix my hairpin. 
+#Person1#: It doesn't matter. Say'cheese'. 
+#Person2#: Here's Lisa. May I take a picture with her? 
+#Person3#: Certainly. Ok, got you. "
+train_6338,,,"#Person1#: Hi Kara, this is Mike.
+#Person2#: Hello Mike. How are things going for you?
+#Person1#: Great, how are you?
+#Person2#: Fine. Everything is just fine.
+#Person1#: Kara, I had a great time the other night and was wondering if you would like to go out again this weekend.
+#Person2#: Mike, I enjoyed your company, but I am getting ready to graduate soon. I really need to focus on my studies.
+#Person1#: Maybe I could help you with what you need to get done.
+#Person2#: It would be better for me to just deal with getting my work done, but thank you for a lovely dinner."
+train_9784,,,"#Person1#: I really love this meal.
+#Person2#: Thanks. I was hoping that you would all enjoy this meal.
+#Person1#: Where did you learn to cook these amazing dishes?
+#Person2#: I got a really wonderful cookbook for my birthday and decided to try out a few of the recipes.
+#Person1#: The chicken is out of this world!
+#Person2#: I love that dish as well. It is coconut chicken with rice.
+#Person1#: I was wondering if there was shrimp in the soup.
+#Person2#: Yes, that soup has a shrimp base. I also added sea vegetables and lemon grass.
+#Person1#: It worked out well that the wine that I brought to share seems to blend well with this meal.
+#Person2#: I love this wine! It goes very well with the chicken."
+train_8301,,,"#Person1#: Hey Phil: Have you ever been to a Japanese public bath? I hear it's quite an experience.
+#Person2#: Yes, and what an experience.
+#Person1#: What do you mean?
+#Person2#: Well, it's nothing like visiting a swimming pool in the States.
+#Person1#: Well, what do you do when you go to a public bath?
+#Person2#: First, you take off your shoes before you enter.
+#Person1#: Okay.
+#Person2#: Then, you pay an entrance fee to the man or woman at the front counter. [Um-huh]. Next, you get undressed in the dressing room. And I was very surprised ... and a little embarrassed to see that the woman who took my money was sitting on a platform where she had a clear view of the men's side of the dressing room. [Really?] This allows the workers to keep an eye on the patrons' belongings while they are in the bath.
+#Person1#: Wow. And do you wear a bathing suit or something?
+#Person2#: Oh no! You don't wear anything. Then you go into the main bathing area and wash your body while sitting on a small stool about 40 centimeters high.
+#Person1#: On a stool!?
+#Person2#: Yeah. It was really hard getting used to bathing in that position. Sometimes, even, people wash each other's backs.
+#Person1#: Oh really. So, what do you do after that?
+#Person2#: Well, after you've rinsed off all the soap, they usually have two or three large baths where you can soak for a while.
+#Person1#: Do you actually share the bath with other people?
+#Person2#: Yeah. Traditionally, the bath played an important role in the community. It gave neighbors an opportunity to socialize while bathing.
+#Person1#: Huh. Interesting.
+#Person2#: When you're all done bathing, people relax in the dressing room by watching TV, drinking tea or juice, or talking to friends. It's quite an experience."
+train_4455,,,"#Person1#: I can't believe Thanksgiving is right around the corner. Who usually does the cooking in your family?
+#Person2#: My mother and my 2 aunts don't let anyone else do anything except for the salad and the drinks, that includes all the sauces, desserts and place settings.
+#Person1#: Wow, it sounds like they take Turkey Day pretty seriously.
+#Person2#: Listen, if Thanksgiving were an Olympic sport, they would be kicked out for winning too many gold medals. What about you?
+#Person1#: Well my parents and I do everything together, it's better than one person trying to do too much."
+train_9423,,,"#Person1#: It's such a nice day.
+#Person2#: Yes, it is.
+#Person1#: It looks like it may rain soon.
+#Person2#: Yes, and I hope that it does.
+#Person1#: Why is that?
+#Person2#: I really love how rain clears the air.
+#Person1#: Me too. It always smells so fresh after it rains.
+#Person2#: Yes, but I love the night air after it rains.
+#Person1#: Really? Why is that?
+#Person2#: Because you can see the stars perfectly.
+#Person1#: I really hope it rains today.
+#Person2#: Yeah, me too."
+train_2979,,,"#Person1#: Hi, I would like to return this TV.
+#Person2#: Sure, do you have the receipt?
+#Person1#: Yeah here you go. Actually I also want to return this keyboard.
+#Person2#: Ok. may I ask what is the reason for returning these products?
+#Person1#: The TV flickers a lot when I am watching a movie and at times the image is not very clear.
+#Person2#: I see, and what about the keyboard?
+#Person1#: I spilled some coffee on it and now it won't work.
+#Person2#: I am sorry mam, but we can only exchange or refund defective products, we cannot take responsibility for misuse or damages.
+#Person1#: Fine! I don't know why they make these things so delicate anyways."

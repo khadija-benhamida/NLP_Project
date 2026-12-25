@@ -40,10 +40,24 @@ def group_dialogues(df):
 
 
 def load_items(split):
-    """split in {'train', 'validation', 'test'} -> list of grouped dialogues (needs `datasets`)."""
-    from datasets import load_dataset
+    """split in {'train', 'validation', 'test'} -> list of grouped dialogues.
+
+    Uses `datasets`; if it cannot be imported (on Windows, Smart App Control can block pyarrow's DLLs), reads the
+    same CSV files of the dataset repository with pandas. Both paths give the same rows in the same order."""
+    try:
+        from datasets import load_dataset
+    except ImportError as e:
+        return group_dialogues(_load_csv(split, e))
     ds = load_dataset(load_config()["dataset"])[split]
     return group_dialogues(ds.to_pandas())
+
+
+def _load_csv(split, why):
+    import pandas as pd
+    from huggingface_hub import hf_hub_download
+    print(f"note: `datasets` unavailable ({str(why)[:80]}...); reading {split}.csv with pandas")
+    path = hf_hub_download(load_config()["dataset"], f"{split}.csv", repo_type="dataset")
+    return pd.read_csv(path, dtype=str, keep_default_na=False)  # keep strings such as "NA" as text
 
 
 def subset(items, n, seed, tag):
