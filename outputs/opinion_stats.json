@@ -1,0 +1,15 @@
+{
+  "n": 12460,
+  "all_turns": {
+    "only_positive": 59.7,
+    "only_negative": 6.3,
+    "both": 18.5,
+    "neither": 15.4
+  },
+  "without_politeness": {
+    "only_positive": 58.2,
+    "only_negative": 6.7,
+    "both": 18.3,
+    "neither": 16.8
+  }
+}

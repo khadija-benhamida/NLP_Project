@@ -1,0 +1,2002 @@
+[
+ {
+  "id": "test_0",
+  "prediction": "#Person1#: Ms. Dawson, I need you to take a dictation for me. #Person2#: Yes, sir. #Person1#: This should go out as an intra-office memorandum to all employees by this afternoon"
+ },
+ {
+  "id": "test_1",
+  "prediction": "Taking public transport to work would be better for the environment and for the environment. Taking the subway would be a lot less stressful than driving. Taking the subway would be a lot less stressful than driving. Taking the subway would be a lot less stressful than driving."
+ },
+ {
+  "id": "test_10",
+  "prediction": "People in the north of China are experiencing severe sandstorms. The number of people with respiratory tract infections tended to rise after sandstorms."
+ },
+ {
+  "id": "test_100",
+  "prediction": "#Person1#: I cannot imagine if Trump were to be our President again. #Person2#: I am proud to say that he is our President, and I will be really happy if he could be re-elected. #Person1#:"
+ },
+ {
+  "id": "test_101",
+  "prediction": "#Person1#: I need to use the ATM. #Person2#: OK."
+ },
+ {
+  "id": "test_102",
+  "prediction": "Person1 wants to give her secretary a copy of the memo about office procedures."
+ },
+ {
+  "id": "test_103",
+  "prediction": "Lily and Person1 are going to have a picnic on the river this weekend."
+ },
+ {
+  "id": "test_104",
+  "prediction": "#Person1#: Have you ever been invited to a Chinese feast? #Person2#: Yes, I have. #Person1#: But you look quite proficient in using them now. #Person2#: Certainly. After all, I've been"
+ },
+ {
+  "id": "test_105",
+  "prediction": "Mary spends a lot of time watching movies in her spare time. She likes art films and thrillers. She rents movies at Movie Salon once in a while."
+ },
+ {
+  "id": "test_106",
+  "prediction": "#Person1#: Have you ever been a member of a political party? #Person2#: No, I haven't. #Person1#: Yes. I was a member of the pressure group Greenpeace. #Person2#:"
+ },
+ {
+  "id": "test_107",
+  "prediction": "#Person1#: We are very regretful about the mistakes in goods. #Person2#: We have no choice but to hold you responsible for the loss we sustained. #Person1#: The first problem is supposed to be solved after the investigation. #Person2"
+ },
+ {
+  "id": "test_108",
+  "prediction": "The robbery took place in the bank."
+ },
+ {
+  "id": "test_109",
+  "prediction": "#Person1#: I'm starving. #Person2#: I'm starving. #Person1#: I'm starving. #Person2#: I'm starving. #Person1#: I'm starving."
+ },
+ {
+  "id": "test_11",
+  "prediction": "#Person1#: Thank you for inviting me to your birthday party. #Person2#: Yes, please do. #Person1#: Wow, a remote car model and my favorite brand. #Person2#: Yeah, I was really struggling whether I should"
+ },
+ {
+  "id": "test_110",
+  "prediction": "#Person1 is going on a diet."
+ },
+ {
+  "id": "test_111",
+  "prediction": "#Person1#: I'm sorry, but that class is already full. #Person2#: I tried to register for it by phone, but the computer won't let me. #Person1#: That's because it's full. #Person"
+ },
+ {
+  "id": "test_112",
+  "prediction": "Person1 is going to the Garden Hotel. Person2 is going to the Garden Hotel. They will walk together."
+ },
+ {
+  "id": "test_113",
+  "prediction": "Jack got rid of his clunker and bought a new one."
+ },
+ {
+  "id": "test_114",
+  "prediction": "The fire broke out at 10 o'clock."
+ },
+ {
+  "id": "test_115",
+  "prediction": "#Person1#: Thank you, Ma'am. #Person2#: Thank you, Ma'am. #Person1#: Thank you, Ma'am. #Person2#: Thank you, Ma'am. #Person1#: Thank you"
+ },
+ {
+  "id": "test_116",
+  "prediction": "#Person1#: I want to get my car washed. #Person2#: I don't know what you mean. #Person1#: Well, we will wash the exterior form top to bottom. #Person2#: Of course. We wash"
+ },
+ {
+  "id": "test_117",
+  "prediction": "Harry and his wife want to go to Egypt this year."
+ },
+ {
+  "id": "test_118",
+  "prediction": "Person1#: Hi, Derek. #Person2#: Hi, Johnson. #Person1#: Hi, Johnson. #Person2#: Hi, Johnson. #Person1#: Hi, Johnson. #Person2#: Hi, Johnson. #P"
+ },
+ {
+  "id": "test_119",
+  "prediction": "#Person1 is out of a job. #Person2 is out of a job. #Person1 and #Person2 are going to apply for electrician positions."
+ },
+ {
+  "id": "test_12",
+  "prediction": "#Person1#: Hi, Steven. What's wrong? #Person2#: I made a big mistake. #Person1#: What happened? #Person2#: I got caught cheating. I feel so ashamed. The teacher saw me and told"
+ },
+ {
+  "id": "test_120",
+  "prediction": "The puppies have a vet appointment this Saturday at eleven in the morning."
+ },
+ {
+  "id": "test_121",
+  "prediction": "#Person1#: Hey Ayden, I'm flat broke, and I owe my landlady $ 200. I'm a bit short on cash this month, and I had to get a new engine put into my car, and that ate"
+ },
+ {
+  "id": "test_122",
+  "prediction": "#Person1#: Did you work in a charity organization? #Person2#: Yeah, I had been in the charity organization for 2 months and I learned a lot from that experience, including love, sympathy, equality, and so on. #Person1#:"
+ },
+ {
+  "id": "test_123",
+  "prediction": "#Person1 #Person2 #Person3 #Person4 #Person5 #Person6 #Person7 #Person8 #Person9 #Person10 #Person11 #Person12 #Person13 #Person14 #Person15"
+ },
+ {
+  "id": "test_124",
+  "prediction": "#Person1#: Would you like to have a taste of Moutan? #Person2#: That's great! What comes along with Moutan? #Person1#: Roast Beijing Duck. #Person2#: Yes, it is the best"
+ },
+ {
+  "id": "test_125",
+  "prediction": "Dan's friend is getting married next week. Dan and Angela are going to the wedding together."
+ },
+ {
+  "id": "test_126",
+  "prediction": "Person1 is going to try an Italian tiramisu. Person2 is going to try fried bananas. They are a local delicacy in the South."
+ },
+ {
+  "id": "test_127",
+  "prediction": "Mr. Smith graduated from Yale University with a B.A. in Economics."
+ },
+ {
+  "id": "test_128",
+  "prediction": "#Person1#: Hi. I want to buy something nice for my niece. #Person2#: Here you go. Digital Barbie. #Person1#: That's great. I'll take her. #Person2#: Your niece will love it."
+ },
+ {
+  "id": "test_129",
+  "prediction": "#Person1#: Can I help you? #Person2#: Yes, I want a pair of sport shoes, Jordan. #Person1#: Size 41. #Person2#: Here you are. #Person1#: Here you are. #"
+ },
+ {
+  "id": "test_13",
+  "prediction": "It's ten to nine by Tom's watch. He has to catch the nine-thirty train."
+ },
+ {
+  "id": "test_130",
+  "prediction": "#Person1#: Where are you? Tsk, hum ... #Person2#: Excuse me. Do you need any help? #Person1#: Uh, I'm lost for the past few hours, and I can't make heads"
+ },
+ {
+  "id": "test_131",
+  "prediction": "Simon is on a phased retirement scheme. He has a six-month break from work, then he can apply for project work with the company he used to work for."
+ },
+ {
+  "id": "test_132",
+  "prediction": "#Person1#: Hey Rocky! You've been sitting around all night. #Person2#: No way! What kind of woman do you like? #Person1#: I want a woman who's affectionate and fulfills my every need, and that"
+ },
+ {
+  "id": "test_133",
+  "prediction": "It was a heavy storm last night. One of the biggest branches came down in the night. It's about time we had some nice spring weather."
+ },
+ {
+  "id": "test_134",
+  "prediction": "#Person1#: I don't want to watch TV. #Person2#: Oh, it's not always boring. #Person1#: Oh, it usually is. #Person2#: Well, I can only watch about one program a week"
+ },
+ {
+  "id": "test_135",
+  "prediction": "The first class starts at 8 o'clock and the second class starts at 7 o'clock. The first class lasts 45 minutes, with a 10 or 15 minutes' break."
+ },
+ {
+  "id": "test_136",
+  "prediction": "Adam's knee hurts a lot today. He'll be fine for Saturday's game against Michigan."
+ },
+ {
+  "id": "test_137",
+  "prediction": "#Person1# needs help with his writing. #Person2# will help him with that."
+ },
+ {
+  "id": "test_138",
+  "prediction": "Person1 wants to put the curtain up. Person2 will hold the ladder and put it up."
+ },
+ {
+  "id": "test_139",
+  "prediction": "#Person1# is planning a weekend camping trip, and wants to know which weekend is best for everyone. #Person2#: I'm all booked up."
+ },
+ {
+  "id": "test_14",
+  "prediction": "#Person1#: I'm not sure how to adjust my life. #Person2#: You should get plenty of sleep. #Person1#: I drink a lot of wine. #Person2#: You should do some exercise every morning. #P"
+ },
+ {
+  "id": "test_140",
+  "prediction": "The baby was conceived on February 3rd, two thousand and nine."
+ },
+ {
+  "id": "test_141",
+  "prediction": "#Person1#: I'm worried about my daughter. #Person2#: I don't mind that. #Person1#: You should encourage her to make up her mind herself. #Person2#: But I just want to give her some tips."
+ },
+ {
+  "id": "test_142",
+  "prediction": "#Person1#: It's going to be impossible to make ends meet if I lose my job. #Person2#: I don't think you're going to lose your job over one mistake. #Person1#: It was a rather big mistake"
+ },
+ {
+  "id": "test_143",
+  "prediction": "#Person2#: Aha, yeah. My friend just dropped in from the United Kingdom. #Person1#: Yeah, and? #Person2#: Oh, yeah. He's a Ph.D. student at the University of Edinburgh. #Person"
+ },
+ {
+  "id": "test_144",
+  "prediction": "Person1 wants to go to John's house tonight."
+ },
+ {
+  "id": "test_145",
+  "prediction": "Person1 wants to book a room for 3 nights at York Hotel for July twntieth."
+ },
+ {
+  "id": "test_146",
+  "prediction": "#Person1#: I'm looking for a flat in West Derby. #Person2#: I'm looking for a cheap single room, something like a flat. #Person1#: No, I'm looking for a cheap single room,"
+ },
+ {
+  "id": "test_147",
+  "prediction": "#Person1#: This is all your fault. This wouldn't have happened if you hadn't tried to give money to that policeman. #Person2#: Oh, go on, blame it all on me. You were the one who was driving when we got"
+ },
+ {
+  "id": "test_148",
+  "prediction": "The order of 100 computers has been delayed for 2 days. Steve's phone number is 87506638."
+ },
+ {
+  "id": "test_149",
+  "prediction": "The Washington Post was founded in December eighteen seventy-seven by Stilson Hutchens. The New York Times was founded in September eighteen fifty-one by Henry Raymond and George Jones. The Los Angeles Times was first published in December eighteen eighty-"
+ },
+ {
+  "id": "test_15",
+  "prediction": "Ruojia got married yesterday."
+ },
+ {
+  "id": "test_150",
+  "prediction": "#Person1#: It's a virus. #Person2#: It's not a virus. #Person1#: It has nothing to do with virus. The attachment is a bit larger. It has exceeded the e-mail capacity."
+ },
+ {
+  "id": "test_151",
+  "prediction": "Person1 invites Person2 for a weekend in Changsha."
+ },
+ {
+  "id": "test_152",
+  "prediction": "#Person1#: I want some Chinese food. #Person2#: I'm not sure what I want. #Person1#: I don't know what I want. #Person2#: Panda Express."
+ },
+ {
+  "id": "test_153",
+  "prediction": "Marry with Hans furniture store offered the sales position to someone else."
+ },
+ {
+  "id": "test_154",
+  "prediction": "#Person1#: Hello? #Person2#: Hello? #Person1#: Hello? #Person2#: Hello? #Person1#: Hello? #Person2#: Hello? #Person1#: Hello? #Person2"
+ },
+ {
+  "id": "test_155",
+  "prediction": "#Person2#: Thank you for your time. #Person1#: Thank you for your time. #Person2#: Thank you for your time. #Person1#: Thank you for your time. #Person2#: Thank you for your time."
+ },
+ {
+  "id": "test_156",
+  "prediction": "Person1 has met a girl living under her. She's single and she's single. Person2 is thinking of inviting her to dinner tonight."
+ },
+ {
+  "id": "test_157",
+  "prediction": "Mirella has been dressing down in jeans and sweatshirts since she came back from a conference in Silicon Valley."
+ },
+ {
+  "id": "test_158",
+  "prediction": "#Person2 is going to set up his own law office."
+ },
+ {
+  "id": "test_159",
+  "prediction": "#Person1: I didn't see you last night. #Person2: Did you play network games the whole night? #Person1: No, I listened to the music. #Person2: What are you going to do now? #Person1:"
+ },
+ {
+  "id": "test_16",
+  "prediction": "#Person1#: Okay. #Person2#: Okay. #Person1#: Okay. #Person2#: Okay. #Person1#: Okay. #Person2#: Okay. #Person1#: Okay. #Person2"
+ },
+ {
+  "id": "test_160",
+  "prediction": "Ships and boats are no longer so important in transportation as they used to be. With the extension of railways and highways, and the improvement of safety and capacity of airplanes, ships and boats have been giving place to trains, planes and automobiles."
+ },
+ {
+  "id": "test_161",
+  "prediction": "Person1: Hi, Fanny. Person2: Hi, Andy."
+ },
+ {
+  "id": "test_162",
+  "prediction": "Ernie and Vanilla Ice are going to start a hip hop band."
+ },
+ {
+  "id": "test_163",
+  "prediction": "#Person1#: Are you enjoying your trip to New Orleans? #Person2#: Yes. I really like it here. #Person1#: Would you like to do something tonight? #Person2#: Sure. Have you been to a jazz club?"
+ },
+ {
+  "id": "test_164",
+  "prediction": "#Person1 wants to buy a jacket. #Person2 wants to buy a jacket. #Person1 wants to buy a jacket. #Person2 wants to buy a jacket. #Person1 wants to buy a jacket. #Person2 wants"
+ },
+ {
+  "id": "test_165",
+  "prediction": "The training manuals will be sent to Mr. Foster's office tomorrow afternoon."
+ },
+ {
+  "id": "test_166",
+  "prediction": "David and his brother are going on a four day drive to Salt Lake City this Friday to celebrate his brother's fortieth birthday."
+ },
+ {
+  "id": "test_167",
+  "prediction": "#Person1#: Where is Pamela? #Person2#: She told me she'd be here. #Person1#: Are you rushing? #Person2#: I am just reminding you about the time. You don't want to"
+ },
+ {
+  "id": "test_168",
+  "prediction": "#Person1#: Excuse me, can you tell me where the busiest street of this city is? #Person2#: Bus No. 12."
+ },
+ {
+  "id": "test_169",
+  "prediction": "People are on a pilgrimage to Mecca. They are muslims on a pilgrimage to Mecca. The pilgrims must face towards Mecca. The pilgrims must walk around a large, sacred black stone. There are many stories of people being healed after visiting L"
+ },
+ {
+  "id": "test_17",
+  "prediction": "Mike's sister is tall and pretty."
+ },
+ {
+  "id": "test_170",
+  "prediction": "#Person1#: Excuse me. I'm a stranger here and lost my way. #Person2#: Sure. Turn right, then take the second turning on your left. #Person1#: It's about fifteen minutes'walk. #Person"
+ },
+ {
+  "id": "test_171",
+  "prediction": "#Person1#: I have to go to London for a couple of days next week. #Person2#: That would be nice. How are you getting there? #Person1#: Well, I prefer to go by car, then we don't need to"
+ },
+ {
+  "id": "test_172",
+  "prediction": "The food station was crowded and the chicken underdone."
+ },
+ {
+  "id": "test_173",
+  "prediction": "Person1 wants to order an appetizer and an order of barbeque wings. Person2 wants to order the baby-back ribs."
+ },
+ {
+  "id": "test_174",
+  "prediction": "The double cheeseburger will cost $5. 48."
+ },
+ {
+  "id": "test_175",
+  "prediction": "Person1 wants to make some muffins. Person2 wants to make some coffee. #Person1 wants to make some eggs. #Person2 wants to make some toast. #Person1 wants to make some eggs. #Person2 wants to make some eggs. #Person"
+ },
+ {
+  "id": "test_176",
+  "prediction": "The Grand Hotel is on 11th Avenue, Park Street."
+ },
+ {
+  "id": "test_177",
+  "prediction": "Person1 wants to show her children how an American policeman looks."
+ },
+ {
+  "id": "test_178",
+  "prediction": "The Sunset Hotel is three blocks away."
+ },
+ {
+  "id": "test_179",
+  "prediction": "#Person1#: Have you applied for a visa to study in the united states yet? #Person2#: Yes, I have. I handed in my application form two weeks ago and I'm going for an interview next week. #Person1#: Good luck"
+ },
+ {
+  "id": "test_18",
+  "prediction": "#Person1#: I have a headache. #Person2#: Let me take your temperature with a thermometer. #Person1#: OK. #Person2#: I think you have a small fever. #Person1#: I thought"
+ },
+ {
+  "id": "test_180",
+  "prediction": "#Person1#: Hello, three-five. #Person2#: Is it Anne? #Person1#: I'm sorry, I'm going to bed early. #Person2#: I'm going to meet some friends tomorrow evening. #"
+ },
+ {
+  "id": "test_181",
+  "prediction": "#Person1#: Mary, online shopping is convenient and time-saving. #Person2#: You can buy anything you want and they will send it to your home or any place you want. #Person1#: Last week, I tried to buy some clothes online,"
+ },
+ {
+  "id": "test_182",
+  "prediction": "#Person1#: Are you familiar with American-styled accounting? #Person2#: I am afraid not. I haven't worked in an American company so far. #Person1#: What are the most fundamental concepts underlying the accounting process?"
+ },
+ {
+  "id": "test_183",
+  "prediction": "Peter and Jane are thinking of going to Xi'an in the summer."
+ },
+ {
+  "id": "test_184",
+  "prediction": "#Person1#: Hi. Can I help you? #Person2#: Yes. I'd like to rent a movie for my daughter tonight. #Person1#: Okay. Is there anything else I can help you with? #Person2#:"
+ },
+ {
+  "id": "test_185",
+  "prediction": "Person1 is looking for Mr. Lee's parcel."
+ },
+ {
+  "id": "test_186",
+  "prediction": "The airport is closed. The planes will not take off until tomorrow morning."
+ },
+ {
+  "id": "test_187",
+  "prediction": "#Person1#: thank you for helping me with my computer last week. #Person2#: no, it's my turn to treat you. #Person1#: oh, that was just a quick bite to eat --- that doesn't"
+ },
+ {
+  "id": "test_188",
+  "prediction": "#Person1#: You're a good student. #Person2#: I'm worried about my grades. #Person1#: You're a good student. I'm sure you can do well. What you need to do is to relax."
+ },
+ {
+  "id": "test_189",
+  "prediction": "#Person1#: I want to give our kitchen the works. #Person2#: No. The decoration has been out-of-date. #Person1#: I am not running after the fashion. I just want a very beautiful and clean kitchen."
+ },
+ {
+  "id": "test_19",
+  "prediction": "#Person1#: I'd like to buy a new mobile phone. #Person2#: I'd like a phone with camera and MP3 player."
+ },
+ {
+  "id": "test_190",
+  "prediction": "#Person1#: Hi, Walter! #Person2#: Hi, Sterling! #Person1#: Hi, Walter! #Person2#: Hi, Sterling! #Person1#: Hi, Walter! #Person2#: Hi, Sterling!"
+ },
+ {
+  "id": "test_191",
+  "prediction": "#Person1 wants to schedule an appointment for Person2 to come in and talk about the test results from the other day."
+ },
+ {
+  "id": "test_192",
+  "prediction": "Martin is working at weekends to get some pocket money for the coming exams."
+ },
+ {
+  "id": "test_193",
+  "prediction": "#Person1#: I want to mail this package to Korea. #Person2#: Is there a cheaper way? #Person1#: It's the package post way, but it will take you 10 days longer to get there. #Person1#"
+ },
+ {
+  "id": "test_194",
+  "prediction": "#Person1#: Linda, I can't find my cellphone anywhere in this hotel room. #Person2#: OK, I'm calling it. #Person1#: I don't hear anything. #Person2#: Oh, no. How are"
+ },
+ {
+  "id": "test_195",
+  "prediction": "Person1 is from Los Angeles, a port city of the West part. He's staying here for 2 days."
+ },
+ {
+  "id": "test_196",
+  "prediction": "Person1 is going to take a business class over the summer and work part time at his uncle's company to get some experience."
+ },
+ {
+  "id": "test_197",
+  "prediction": "The dog rushed at Mary, who was trying to read the note."
+ },
+ {
+  "id": "test_198",
+  "prediction": "#Person1#: I've been with a company for 6 years. #Person2#: That's right. #Person1#: Do you feel the same as you did 6 years ago? #Person2#: I used to be more enthusiastic."
+ },
+ {
+  "id": "test_199",
+  "prediction": "#Person1#: I'd like to open a current account."
+ },
+ {
+  "id": "test_2",
+  "prediction": "Masha and Hero are getting divorced."
+ },
+ {
+  "id": "test_20",
+  "prediction": "Judy got a new job at the Post Office."
+ },
+ {
+  "id": "test_200",
+  "prediction": "#Person1#: Oh, I'm starving. It's my first time to China. And I'd like to try some real Chinese cuisine. What would you recommend? #Person2#: Well, there are eight famous Chinese food cuisines, for instance,"
+ },
+ {
+  "id": "test_201",
+  "prediction": "#Person1#: Good morning, I wonder whether you have got an answer from your superior. #Person2#: Yes, we had a meeting yesterday afternoon. #Person1#: What's the answer? #Person2#: We had a meeting"
+ },
+ {
+  "id": "test_202",
+  "prediction": "#Person1#: I have broken the reading lamp in my room. #Person2#: Please fill out the form first. #Person1#: I will bring you a new lamp."
+ },
+ {
+  "id": "test_203",
+  "prediction": "#Person1#: So that concludes the introduction. Now let's move to the first part of my talk, which is about 2006 fiscal year marketing plan. So first, right off the bat, tell me some of the goals that we had set this year to begin with. #"
+ },
+ {
+  "id": "test_204",
+  "prediction": "Person2 is going to visit the museums in Paris and Milan."
+ },
+ {
+  "id": "test_205",
+  "prediction": "#Person1#: Hi, I made a reservation for a mid-size vehicle. The name is Jimmy Fox. #Person2#: Yes, we do, but unfortunately we ran out of cars. #Person1#: Fine. I'll take the compact"
+ },
+ {
+  "id": "test_206",
+  "prediction": "Person1 wants to play the card games for a while."
+ },
+ {
+  "id": "test_207",
+  "prediction": "#Person1#: Good morning, Mr. Jones. #Person2#: Good morning, Mr. Jones. #Person1#: Good morning, Mr. Jones. #Person1#: Good morning, Mr. Jones. #Person2#: Good morning"
+ },
+ {
+  "id": "test_208",
+  "prediction": "Person1 is looking at a map of the world."
+ },
+ {
+  "id": "test_209",
+  "prediction": "The smell of smoke in the room is so strong that Person1 can't endure it. The Receptionist will arrange a non-smoking room for you right away. The doorman is going to help with your luggage."
+ },
+ {
+  "id": "test_21",
+  "prediction": "#Person1#: I can write computer programs, I have a good command of secretarial skills. #Person2#: I passed both the Cambridge Examinations, First Certificate and the Certificate of Proficiency in English. #Person1#: I have a"
+ },
+ {
+  "id": "test_210",
+  "prediction": "John Sampson walked across the wet cement without a notice."
+ },
+ {
+  "id": "test_211",
+  "prediction": "Person1 can't meet with Person2 because he has to leave early."
+ },
+ {
+  "id": "test_212",
+  "prediction": "Dick has been sick since he came back from Italy."
+ },
+ {
+  "id": "test_213",
+  "prediction": "#Person1#: Your company is draining the life out of you! #Person2#: I know, but I haven't made it out of the office before 9 PM a single day this week. #Person1#: Well, I hope they'"
+ },
+ {
+  "id": "test_214",
+  "prediction": "Lisa found out that her husband is cheating on her."
+ },
+ {
+  "id": "test_215",
+  "prediction": "#Person1#: The doctor told Person2 that he had been eating too much. #Person2#: The doctor told Person1 that he had been eating too much. #Person2#: The doctor told Person1 that he had been eating too much."
+ },
+ {
+  "id": "test_216",
+  "prediction": "Person1 tells Person2 that he must go somewhere."
+ },
+ {
+  "id": "test_217",
+  "prediction": "#Person1#: How to use the library? #Person2#: All you need is your student ID card or admission card to check out books and read journals or magazines in the library. #Person1#: How many books are allowed to check out at a time"
+ },
+ {
+  "id": "test_218",
+  "prediction": "#Person1#: It's a lovely day, isn't it? #Person2#: Yes, the weather is nice today. #Person1#: I love it when the weather is like this. #Person2#: I miss the change"
+ },
+ {
+  "id": "test_219",
+  "prediction": "In the museum, you are not allowed to take pictures. You can buy slides and picture postcards at the souvenir shop near the exit."
+ },
+ {
+  "id": "test_22",
+  "prediction": "#Person1 ordered a medium-rare steak. #Person2 ordered a medium-rare steak. #Person1 ordered a medium-rare steak. #Person2 ordered a medium-rare steak. #Person1 ordered a medium-rare steak."
+ },
+ {
+  "id": "test_220",
+  "prediction": "#Person1#: Hello, Sir, may I help you? #Person2#: Yes. I would like some information for requesting a loan. #Person1#: Well, here are the general terms of our loan policies. We pride ourselves in having the lowest"
+ },
+ {
+  "id": "test_221",
+  "prediction": "Monica's presentation at the meeting was very successful and everyone was impressed by it."
+ },
+ {
+  "id": "test_222",
+  "prediction": "Person1 wants to go for a jog in the morning."
+ },
+ {
+  "id": "test_223",
+  "prediction": "The Japanese Restaurant is open until 10 pm and has a last order for dinner at 9:30 pm."
+ },
+ {
+  "id": "test_224",
+  "prediction": "Person1 wants to have a lunch with Mr. Simpson on Thursday at 12:30."
+ },
+ {
+  "id": "test_225",
+  "prediction": "The Gramercy Tavern has a three-star rating."
+ },
+ {
+  "id": "test_226",
+  "prediction": "A roasted duck costs $ 25. A plate of pork costs $ 6. 50. A bowl of beef costs $ 7. Two bottles of beer cost $ 4."
+ },
+ {
+  "id": "test_227",
+  "prediction": "In my country, most people like football. In my country, most people like tennis. In my country, most people like swimming. In my country, most people like golf. In my country, most people like golf. In my country, most people like rugby."
+ },
+ {
+  "id": "test_228",
+  "prediction": "#Person1#: Freedom Travel. How may I help you? #Person2#: Yes, I'd like to make a flight reservation for the twenty third of this month. #Person1#: Okay. What is your destination? #Person2#:"
+ },
+ {
+  "id": "test_229",
+  "prediction": "People are flying to Florida tomorrow to visit their grandmother."
+ },
+ {
+  "id": "test_23",
+  "prediction": "Tom's novel has won the Nobel Prize."
+ },
+ {
+  "id": "test_230",
+  "prediction": "#Person1#: Have you been to Australia? #Person2#: No, I haven't. #Person1#: Would you like to go there? #Person2#: Yes. I'd really like to see the Great Barrier Reef."
+ },
+ {
+  "id": "test_231",
+  "prediction": "#Person1#: Hi, Laura. #Person2#: Hi, Laura. #Person1#: Hi, Laura. #Person2#: Hi, Laura. #Person1#: Hi, Laura. #Person2#: Hi, Laura."
+ },
+ {
+  "id": "test_232",
+  "prediction": "Person2 was born in Chicago and grew up in the suburbs, in Wilmette, and then moved out here when he was fourteen. He graduated from Lincoln High School and went to college in Europe. He also lived in Munich for a while."
+ },
+ {
+  "id": "test_233",
+  "prediction": "Person1 has a new suit that reminds him of the one he saw at the new department store last week."
+ },
+ {
+  "id": "test_234",
+  "prediction": "The mountain lake cycle tour will start in Ottawa at seven o'clock."
+ },
+ {
+  "id": "test_235",
+  "prediction": "#Person1#: I'd like to order an aperitif. #Person2#: I'd like to start with a Compari. #Person1#: Here you are. #Person2#: Here you are. #Person"
+ },
+ {
+  "id": "test_236",
+  "prediction": "Person1 and Person2 are going to bungee jumping."
+ },
+ {
+  "id": "test_237",
+  "prediction": "#Person1#: I want to find information on World War Two. #Person2#: Ok. Go to www. google. com, and type in Normandy Landing. #Person1#: Oh, wow! There are a lot of websites"
+ },
+ {
+  "id": "test_238",
+  "prediction": "#Person1#: Hey there, are you new here? #Person2#: Yeah, I'm new here. #Person1#: Hey, how'd you know? #Person2#: Well, I just started my training today and I'm"
+ },
+ {
+  "id": "test_239",
+  "prediction": "#Person1#: I need a parking space on campus. #Person2#: Go to the western side of the campus, and you'll find it there. #Person1#: Is it full? #Person2#: No, it wasn'"
+ },
+ {
+  "id": "test_24",
+  "prediction": "#Person1#: My major is Automobile Designing and I have received my master's degree in science. #Person2#: I am a student engineer who mainly took charge of understanding the mechanical strength and corrosion resistance of various materials."
+ },
+ {
+  "id": "test_240",
+  "prediction": "#Person2#: No, it's not the same in the UK. #Person1#: No, it's not the same in the US. #Person2#: No, it's not the same in the UK. #Person1#:"
+ },
+ {
+  "id": "test_241",
+  "prediction": "#Person1#: I want to buy a snack. #Person2#: I'm ready to go. #Person1#: I'm clear so far. #Person2#: The money goes in the slot over there. #Person1#"
+ },
+ {
+  "id": "test_242",
+  "prediction": "#Person1#: So, what are you going to do for your winter vacation? #Person2#: I'm going to meet my girlfriend in Thailand. #Person1#: Oh, I'm going to meet her in Thailand. #Person2#:"
+ },
+ {
+  "id": "test_243",
+  "prediction": "Kate has a new three-pieces suite."
+ },
+ {
+  "id": "test_244",
+  "prediction": "#Person1#: Ah, ah, ah. . . . #Person2#: Ah, ah, ah. . . . #Person1#: Oh, dear. #Person2#:"
+ },
+ {
+  "id": "test_245",
+  "prediction": "Marquet has to take biology, chemistry, maps and physics."
+ },
+ {
+  "id": "test_246",
+  "prediction": "Tim is going to talk about his project and how to lead a greener life."
+ },
+ {
+  "id": "test_247",
+  "prediction": "The toy department at the shopping center has been busy lately."
+ },
+ {
+  "id": "test_248",
+  "prediction": "Sue's birthday is tomorrow. She's on a diet to lose weight. She's not on a diet to lose weight. She's not on a diet to lose weight. She's not on a diet to lose weight. She's not on"
+ },
+ {
+  "id": "test_249",
+  "prediction": "#Person1#: I'm looking for some summer clothes. #Person2#: Oh, it is the right time for you purchasing in our clothes shop. We are now having a low price on all our summer apparel. #Person1#: Yes, it is"
+ },
+ {
+  "id": "test_25",
+  "prediction": "The Ram Bar and Grill is having a special on pitchers tomorrow night."
+ },
+ {
+  "id": "test_250",
+  "prediction": "#Person1#: I booked a ticket last month. I'm sorry to hear that. #Person2#: I'm sorry to hear that. #Person1#: I'm sorry to hear that. #Person2#: I'm sorry"
+ },
+ {
+  "id": "test_251",
+  "prediction": "The family goes to church on Easter. After church, the family goes to a potluck buffet. The kids wait in the house while the grownups hide."
+ },
+ {
+  "id": "test_252",
+  "prediction": "Don't worry about Tony's bad habits. Teach him patience, affection, and respect. Motivate Tony to cooperate by rewarding his good behavior. Don't worry about Tony's bad habits."
+ },
+ {
+  "id": "test_253",
+  "prediction": "The groomsmen are planning a bachelor party for Julie and Alex."
+ },
+ {
+  "id": "test_254",
+  "prediction": "#Person1#: I'm here. #Person2#: Thanks."
+ },
+ {
+  "id": "test_255",
+  "prediction": "#Person1#: I'm a little worried about the cutbacks. #Person2#: I'm not sure. #Person1#: I met with the supervisor just this morning. I don't know, but I am a little worried."
+ },
+ {
+  "id": "test_256",
+  "prediction": "A Chinese TV series called Chinese-Style Divorce reflects some of our difficulties in this ever-changing world. The divorce rate has been on the rise in recent years. The only-child generation in China tends to know little about marriage."
+ },
+ {
+  "id": "test_257",
+  "prediction": "Judy and her family are going on a trip to Hong Kong. They are going to spend 13, 000 RMB on transportation. They are going to spend 4, 000 RMB on the hotel. They are going to choose a cheap hotel if they want to save money."
+ },
+ {
+  "id": "test_258",
+  "prediction": "Mary got married yesterday and she's going to live in Paris."
+ },
+ {
+  "id": "test_259",
+  "prediction": "Person1 lost his wallet."
+ },
+ {
+  "id": "test_26",
+  "prediction": "The weather report says it will be sunny all day."
+ },
+ {
+  "id": "test_260",
+  "prediction": "Murphy Music and U-Tunes are merging into one company. If they are conglomerated into one company, it would have some serious affects on our market strategy. #Person1#: I highly doubt that they would take the step to merge into one company. ."
+ },
+ {
+  "id": "test_261",
+  "prediction": "Joe met Emm's new assistant, Tom."
+ },
+ {
+  "id": "test_262",
+  "prediction": "Person1 is upset because a meeting didn't go very well. Bob was the chair of the meeting. He kept interrupting everyone with his own suggestions and expected everyone to agree with him."
+ },
+ {
+  "id": "test_263",
+  "prediction": "#Person1#: Hi! It's a program about Islam. #Person2#: They are muslims on a pilgrimage to Mecca. #Person1#: Why do they go there? #Person2#: Mecca is the"
+ },
+ {
+  "id": "test_264",
+  "prediction": "#Person1#: Hey, Mike, is Jenny coming with us? #Person2#: Yes. Why? #Person1#: I'm afraid Jenny has a crush on me. #Person1#: Well, I don't have the guts"
+ },
+ {
+  "id": "test_265",
+  "prediction": "Listening to music is a good way to relieve your anger. Listening to jogging, yoga, or even taking a walk is another way to relieve your anger."
+ },
+ {
+  "id": "test_266",
+  "prediction": "The family in New Zealand are: Uncle Bill, his wife and two of their daughters."
+ },
+ {
+  "id": "test_267",
+  "prediction": "Mr. Stuart won the city marathon."
+ },
+ {
+  "id": "test_268",
+  "prediction": "#Person1#: I'm picking out some presents for my children and wife. #Person2#: OK, I'll take 5 pairs of shoes. #Person1#: OK, I'll take 5 pairs of shoes. #Person2#: OK"
+ },
+ {
+  "id": "test_269",
+  "prediction": "#Person1#: Hong, I really need to call back to the UK but I can't afford to pay for the roaming charges. #Person1#: Well, why not use a local SIM card? #Person2#: Well, it's 100"
+ },
+ {
+  "id": "test_27",
+  "prediction": "#Person1#: Hello, are you Muriel Douglas? #Person2#: No, I'm James. I'm Muriel Douglas. Did you have a nice holiday? #Person1#: Yes, I did. I stayed in L.A"
+ },
+ {
+  "id": "test_270",
+  "prediction": "#Person1#: I'm paid on a salary. #Person2#: I'm paid on a salary. #Person1#: I'm paid on a salary. #Person2#: I'm paid on a salary."
+ },
+ {
+  "id": "test_271",
+  "prediction": "Person1 thinks Barry is too ambitious and dishonest. Person2 thinks Paul is more sociable and honest."
+ },
+ {
+  "id": "test_272",
+  "prediction": "#Person1#: I am interested in buying a house and need some information. #Person2#: Yes, of course. #Person1#: We need a medium-sized house with at least 3 bedrooms and 2 bathrooms. #Person2#: We"
+ },
+ {
+  "id": "test_273",
+  "prediction": "Person1 wants to leave the samples with Person2 because he's not in a position to make a decision right now."
+ },
+ {
+  "id": "test_274",
+  "prediction": "You'll need to take the 268 going west to get to the Sons. You'll need to get off on Fair Oaks and Washington. You'll need to get off on the 261, and it'll take you the rest of the way to Sons."
+ },
+ {
+  "id": "test_275",
+  "prediction": "Person1 will give Mrs. Word a lift home."
+ },
+ {
+  "id": "test_276",
+  "prediction": "#Person1#: Okay, so you're going to have a shoulder X-ray done. #Person2#: Okay. #Person1#: Okay. #Person2#: Okay. #Person1#: Okay. #Person2"
+ },
+ {
+  "id": "test_277",
+  "prediction": "#Person1#: Shelley speaking, how can I help you? #Person2#: I'm a tourist in this city and unfortunately I've lost my card! #Person1#: Calm down, Sir. Is that an IBA De"
+ },
+ {
+  "id": "test_278",
+  "prediction": "Person1 is going to take a nap."
+ },
+ {
+  "id": "test_279",
+  "prediction": "#Person1#: I'd like to have Chinese food. #Person2#: I'd like to have western food. #Person1#: Yes, please. #Person2#: I'd like to have two value meals and some chili paste."
+ },
+ {
+  "id": "test_28",
+  "prediction": "#Person1#: I'm sorry to hear that. #Person2#: I'm sorry to hear that. #Person1#: I'm sorry to hear that. #Person2#: I'm sorry to hear that. #Person1"
+ },
+ {
+  "id": "test_280",
+  "prediction": "#Person1#: I've got all I need. #Person2#: Let's stand in the line now. #Person1#: It smells good. #Person2#: Me too. #Person1#: It will be our turn"
+ },
+ {
+  "id": "test_281",
+  "prediction": "#Person1#: OK, Lucy. It's your turn. Are you ready? #Person2#: No, I'm not. I've been wanting to hear Stanley sing all night. #Person1#: Well, you asked for it. Why not"
+ },
+ {
+  "id": "test_282",
+  "prediction": "#Person1: Home video players will replace movie theatres and force them out of the entertainment business. #Person2: We're certainly faced with the grave challenge from the DVD industry. As I see it, the movie theatre should not just be a place to watch a"
+ },
+ {
+  "id": "test_283",
+  "prediction": "#Person1#: I'd like a brown dress. #Person2#: I'd like a white dress. #Person1#: I'd like a brown dress. #Person2#: I'd like a white dress."
+ },
+ {
+  "id": "test_284",
+  "prediction": "#Person1#: Dad. Allowance day. How much do I owe you? #Person2#: Just $13. #Person1#: You ALWAYS forget. #Person2#: Thirteen dollars!? Why do I owe you"
+ },
+ {
+  "id": "test_285",
+  "prediction": "Person1 is going to Mike's birthday party tomorrow."
+ },
+ {
+  "id": "test_286",
+  "prediction": "#Person1#: I want to send this package by first-class mail. #Person2#: Do you want it insured? #Person1#: Yes, please. #Person2#: You'll have to get stamps and money orders at the stamp"
+ },
+ {
+  "id": "test_287",
+  "prediction": "#Person1#: It's terrible. #Person2#: No one died in the earthquake in Wenchuan. #Person1#: We're all familiar with natural disasters, but we still feel weak when we face Wenchuan earthquake."
+ },
+ {
+  "id": "test_288",
+  "prediction": "The rainy season will end soon."
+ },
+ {
+  "id": "test_289",
+  "prediction": "Person1 and Person2 are going to the Olympic souvenir store after the volleyball match."
+ },
+ {
+  "id": "test_29",
+  "prediction": "#Person1#: Are you a social person? #Person2#: Yes, I am an outgoing person who likes to be with a lot of friends."
+ },
+ {
+  "id": "test_290",
+  "prediction": "#Person1#: I'd like to buy a pan. #Person2#: I'd like to buy a 16' pan. #Person1#: I'd like to buy a 16' pan. #Person2#: I'"
+ },
+ {
+  "id": "test_291",
+  "prediction": "Person1 has a lot of stuff on his desk. He'll meet Person2 after work at 5."
+ },
+ {
+  "id": "test_292",
+  "prediction": "The federal government is a rewarding and secure career, and many bureaucrats enjoy their jobs."
+ },
+ {
+  "id": "test_293",
+  "prediction": "#Person1#: Good evening, Henry Johnson. #Person2#: Good evening, Pete. #Person3#: Good evening. #Person4#: Good evening. #Person5#: Good evening. #Person6#: Good evening. #"
+ },
+ {
+  "id": "test_294",
+  "prediction": "Person2 has been ill since last Sunday. He went to a nice restaurant for lunch with a few of his classmates last Sunday. He had fried chicken to eat on his way home. He's feeling a little better now."
+ },
+ {
+  "id": "test_295",
+  "prediction": "#Person1#: Mike, some of my friends are coming over this afternoon. There's still a lot of work to do. #Person2#: Sure, I'll go and buy some fruit juice and cola and then I'll make some coffee. #"
+ },
+ {
+  "id": "test_296",
+  "prediction": "#Person1#: Hey, welcome to Berlin. #Person2#: Hey, good to see you again. #Person1#: Just 15 minutes, but let's get out of this cold and go to my apartment. How are you feeling after that long bus ride"
+ },
+ {
+  "id": "test_297",
+  "prediction": "Person1 is looking for a job. Person2 is looking for a job. Person3 is looking for a job. Person4 is looking for a job."
+ },
+ {
+  "id": "test_298",
+  "prediction": "The picnic in Beihai Park was lovely, but it took them a long time to arrive home because there was a lot of traffic on the road. They will meet at the cafe downstairs in 30 minutes to give Jimmy's book back."
+ },
+ {
+  "id": "test_299",
+  "prediction": "Peter has to water the garden before he can have tea."
+ },
+ {
+  "id": "test_3",
+  "prediction": "#Person1#: Happy Birthday, Brian. #Person2#: I'm so happy you remember. #Person1#: This is really wonderful party. #Person2#: Yes, you are always popular with everyone. #Person1#: Thanks,"
+ },
+ {
+  "id": "test_30",
+  "prediction": "Person1 wants to buy a bottle of soft drink."
+ },
+ {
+  "id": "test_300",
+  "prediction": "#Person1# needs to call an emergency meeting this afternoon, when Ken gets back. #Person2#: I don 't think Ken 's back today. #Person1#: Oh, that ' s right. I ' ll fill him"
+ },
+ {
+  "id": "test_301",
+  "prediction": "#Person1#: Can I help you? #Person2#: I need some stamps for this letter. #Person1#: I must weigh it first. #Person2#: I want it registered. How much is it then? #Person1#"
+ },
+ {
+  "id": "test_302",
+  "prediction": "The doctor will prescribe antibiotics and cream to ease the itching and burning."
+ },
+ {
+  "id": "test_303",
+  "prediction": "#Person1#: We'd like to take some Chinese arts and crafts home."
+ },
+ {
+  "id": "test_304",
+  "prediction": "The Eiffel Tower was built in 1889 for the World's Fair. It stands 320m ( 1050ft ) high and holds the record as the world's tallest structure until 1930."
+ },
+ {
+  "id": "test_305",
+  "prediction": "Brian has been in the U.S. for 3 weeks. Brian's wife just got here yesterday. Brian hasn't been to California, California, or Las Vegas."
+ },
+ {
+  "id": "test_306",
+  "prediction": "Person1 is worried about his son."
+ },
+ {
+  "id": "test_307",
+  "prediction": "#Person1#: I don't see anything wrong with what we're doing. #Person2#: But everything has gone as smooth as clockwork. #Person1#: That may be true, but if you were to do it, you would have trouble"
+ },
+ {
+  "id": "test_308",
+  "prediction": "John dates her seven times a week."
+ },
+ {
+  "id": "test_309",
+  "prediction": "There's a lot to see in London. There's a statue of Isaac Newton, a mathematician, and Winston Churchill. There's a statue of Boadicea, a woman who fought the Romans when they invaded"
+ },
+ {
+  "id": "test_31",
+  "prediction": "On Friday afternoon, Francis and Monica will work on a financial report."
+ },
+ {
+  "id": "test_310",
+  "prediction": "Daniel is a naughty boy."
+ },
+ {
+  "id": "test_311",
+  "prediction": "#Person1#: Thank you for organizing a baby shower for Person1#: I've always been to baby showers but never actually had one held for me! #Person2#: OK, let's start opening some presents! #Person1#: Oh"
+ },
+ {
+  "id": "test_312",
+  "prediction": "Person1 wants to go to China for sight-seeing."
+ },
+ {
+  "id": "test_313",
+  "prediction": "#Person1#: It's getting late. It was nice talking to you, karren. #Person2#: Thanks, Tim. #Person1#: I guess we'll see each other around. #Person2#: You too."
+ },
+ {
+  "id": "test_314",
+  "prediction": "Michael had just bought a new motorcycle."
+ },
+ {
+  "id": "test_315",
+  "prediction": "Besides Chinese, Person1 can speak English and French. Besides Chinese, Person2 can speak English and French. Besides Chinese, Person1 can speak English and French. Besides Chinese, Person2 can speak English and French. Besides Chinese, Person1 can speak English and French."
+ },
+ {
+  "id": "test_316",
+  "prediction": "Person1 is at the Tyler residence."
+ },
+ {
+  "id": "test_317",
+  "prediction": "#Person1#: Hi. I'm here for flight 513 to New York but I thought I heard the paging system announce that it is canceled. Would you like to try to book tomorrow's flight? #Person1#: No way! I worked very"
+ },
+ {
+  "id": "test_318",
+  "prediction": "Person1 and Person2 will go to Burger Queen for lunch."
+ },
+ {
+  "id": "test_319",
+  "prediction": "#Person1#: Your luggage is over 8 kilograms. #Person2#: OK. You have to pay the excess luggage charge. #Person1#: OK. Attach the label to your luggage and put your bag here."
+ },
+ {
+  "id": "test_32",
+  "prediction": "#Person1#: This is the interview class. #Person2#: We are all learning things that will help us in our interview. #Person1#: I think that we should dress neatly and appropriately. #Person2#: Second, as you can imagine"
+ },
+ {
+  "id": "test_320",
+  "prediction": "#Person1#: I'm thirsty. #Person2#: Soda is bad for you. #Person1#: I don't know what else to drink. #Person2#: You're supposed to drink water when you're de"
+ },
+ {
+  "id": "test_321",
+  "prediction": "Mr. Green has an urgent case and he wants to apologize to Mr. Liang. Mr. Green has an appointment with Mr. Liang tomorrow morning, but there is a minor change in tomorrow's schedule. Mr. Green has an abrupt urgent case tomorrow and he has to"
+ },
+ {
+  "id": "test_322",
+  "prediction": "#Person1 wants a pair of leather shoes in size 30. #Person2 wants a pair of leather shoes in size 30. #Person1 wants a pair of leather shoes in size 30. #Person2 wants a pair of leather shoes in size 30."
+ },
+ {
+  "id": "test_323",
+  "prediction": "#Person1#: Hey, Benjamin, have you finished your report on the project? #Person2#: Not yet. #Person1#: Oh, I've considered it for several days. #Person2#: Oh, I forgot that you are a"
+ },
+ {
+  "id": "test_324",
+  "prediction": "Pizza House has a two-for-one special on large pizzas."
+ },
+ {
+  "id": "test_325",
+  "prediction": "Person1 wants to have a prawn cocktail, and tomato soup for the main course, and egg soup for the main course."
+ },
+ {
+  "id": "test_326",
+  "prediction": "The house has a living room, a dining room and three bedrooms. The kitchen has a fridge, an electric stove and a dishwasher. There are two washrooms in the house."
+ },
+ {
+  "id": "test_327",
+  "prediction": "#Person1#: I've bought a personal stereo at your shop 3 days ago. It has a large scratch across the front of it. #Person2#: Well, first of all, there is a large scratch across the front of it. #Person"
+ },
+ {
+  "id": "test_328",
+  "prediction": "#Person1#: You've made your deposit for next year. #Person2#: No, I'm not sure I'm going to make it. #Person1#: You'd better hurry up if you want a dorm room next"
+ },
+ {
+  "id": "test_329",
+  "prediction": "The old book of children's stories is worth seventy-five cents."
+ },
+ {
+  "id": "test_33",
+  "prediction": "#Person1#: Jason and Laura have been together for three years. #Person2#: Jason and Laura have been together for three years. #Person1#: Jason and Laura have been together for three years. #Person2#: Jason and Laura have been together"
+ },
+ {
+  "id": "test_330",
+  "prediction": "#Person1#: Welcome to Beijing Tasty Restaurant. Can I help you? #Person2#: Sorry, there's no table beside the window. #Person1#: Sorry, there's no table in the centre. #Person2#:"
+ },
+ {
+  "id": "test_331",
+  "prediction": "#Person1#: I want to make sure my son receives this letter. #Person2#: OK. How about this package? #Person1#: A watch. #Person2#: You should insure it for the value of the watch."
+ },
+ {
+  "id": "test_332",
+  "prediction": "Sally and John will be in town in January. Please call me when you arrive so that I can pick you up at the station and then we may have dinner together in town."
+ },
+ {
+  "id": "test_333",
+  "prediction": "#Person1#: I'm frustrated because we're supposed to do our assignment on the computer, but I have difficulty getting access to the computers in the library. #Person2#: I understand the way you feel. I'm looking forward to the day when I can"
+ },
+ {
+  "id": "test_334",
+  "prediction": "It's a beautiful day. It's sunny and warm. It's a good time to have a picnic."
+ },
+ {
+  "id": "test_335",
+  "prediction": "#Person1#: Excuse me. Is this the Reference Desk? #Person2#: Yes, it's the Reference Desk. #Person1#: I'd like to find some general information on computers. #Person2#: Well. I just"
+ },
+ {
+  "id": "test_336",
+  "prediction": "#Person1#: Welcome to the French Garden Restaurant. Your waitress will be with you in a moment. #Person2#: Yes please. #Person3#: I'll have a bottle of water please. #Person2#: I'll"
+ },
+ {
+  "id": "test_337",
+  "prediction": "Person1 wants to order an appetizer and an order of barbeque wings. Person2 wants to order the baby-back ribs."
+ },
+ {
+  "id": "test_338",
+  "prediction": "#Person1#: Would you like anything else, sir? #Person2#: Would you like some water, please? #Person1#: Yes, please. Would you like your coffee, please? #Person2#: Yes, please. Would you like"
+ },
+ {
+  "id": "test_339",
+  "prediction": "If Eric asked you out on a date, you would say yes! If you won the lottery, you would buy two tickets for a trip around the world. If you won the lottery, you would buy two tickets for a trip around the world. If you told your mom you are"
+ },
+ {
+  "id": "test_34",
+  "prediction": "#Person1#: I'll see you later, Mrs. Todd. My wife is waiting for me to take her shopping. #Person2#: I'm glad you did."
+ },
+ {
+  "id": "test_340",
+  "prediction": "#Person1#: Jack's new puppy is a lot of trouble, but he's a lot of fun. #Person2#: I see what you mean. How old is he?"
+ },
+ {
+  "id": "test_341",
+  "prediction": "Aunt Jane buys a new bike for Tom. Tom's bike is better than Tom's. The bus hasn't come yet."
+ },
+ {
+  "id": "test_342",
+  "prediction": "Person1 wants to buy a skirt for Person2 for 400 dollars."
+ },
+ {
+  "id": "test_343",
+  "prediction": "200 years ago, it was just a small insignificant village. 200 years ago, it was just a small insignificant village. 200 years ago, it was just a small insignificant village. 200 years ago, it was just a small insignificant village. 200 years ago,"
+ },
+ {
+  "id": "test_344",
+  "prediction": "#Person1#: There are many environmental problems in the world today. #Person2#: We need to solve the air pollution before we destroy the atmosphere. #Person1#: We need to solve the air pollution before we destroy the atmosphere. #Person2#:"
+ },
+ {
+  "id": "test_345",
+  "prediction": "#Person1#: I've been busy lately, I've been spending a lot of time talking to people in chat rooms. #Person2#: So have you met someone yet? #Person1#: No, over 100 people wanted to talk to me as"
+ },
+ {
+  "id": "test_346",
+  "prediction": "Nathan is going to Chicago for his practice. He'll be back in a few months, in time for the first day of school."
+ },
+ {
+  "id": "test_347",
+  "prediction": "#Person1#: Hello, can I help you? #Person2#: Alright. I'd like to rent a Toyota Carola. #Person1#: Alright. How long will you need it? #Person2#: For 3 days."
+ },
+ {
+  "id": "test_348",
+  "prediction": "Visit the UN building, Columbia University, New York University, and New York University. Visit the visitor's office near the train station."
+ },
+ {
+  "id": "test_349",
+  "prediction": "The roll of film will be developed in 6 hours. If you are in a hurry we can develop it in 3 hours."
+ },
+ {
+  "id": "test_35",
+  "prediction": "#Person1#: I'm tired. #Person2#: Oh, I'm tired. #Person1#: I'm tired. #Person2#: I'm tired. #Person1#: I'm tired. #Person"
+ },
+ {
+  "id": "test_350",
+  "prediction": "#Person1#: Excuse me, Miss. #Person2#: I've just heard an announcement that my flight has been delayed. #Person1#: Yes, it's true. The delay is due to heavy rain. #Person2#: Yes"
+ },
+ {
+  "id": "test_351",
+  "prediction": "#Person1#: Excuse me, could you tell me where Peking University is on this map? #Person2#: Let me see. Here it is. #Person1#: Here it is. #Person2#: I 'm afraid I can"
+ },
+ {
+  "id": "test_352",
+  "prediction": "#Person1#: Good morning. #Person2#: Good morning. #Person1#: Well, what 's the weather report? #Person2#: Sunny and mild today, cloudy and rainy tomorrow. #Person1#: Did they"
+ },
+ {
+  "id": "test_353",
+  "prediction": "#Person1 hates computer games. #Person2 hates computer games. #Person1 hates computer games. #Person2 hates computer games. #Person1 hates computer games. #Person2 hates computer games."
+ },
+ {
+  "id": "test_354",
+  "prediction": "Jim and Mary are going for a walk to the gym. Mary and Sally are going to play pingpong. Mary and Sally are going to dance."
+ },
+ {
+  "id": "test_355",
+  "prediction": "Person1 and Person2 are going to order the chicken feet and steamed prawns."
+ },
+ {
+  "id": "test_356",
+  "prediction": "The waler-fall in Huangguoshu Falls is the largest waler-fall in China."
+ },
+ {
+  "id": "test_357",
+  "prediction": "The reservation was for a double, for three nights."
+ },
+ {
+  "id": "test_358",
+  "prediction": "#Person1#: Hello, Mark. #Person2#: Hello, Jill. #Person3#: Hello, this is Mark speaking. #Person3#: Hi! This is Jill. How come you didn't come in today? #Person"
+ },
+ {
+  "id": "test_359",
+  "prediction": "Person1 wants to go to the theatre with Person2 tomorrow night."
+ },
+ {
+  "id": "test_36",
+  "prediction": "Cleo is going to a demonstration to help stop the spread of nuclear weapons tomorrow."
+ },
+ {
+  "id": "test_360",
+  "prediction": "#Person1#: Cal Ripen just hit a home run. #Person2#: Well, it was 3 to 4, but Ripen's home run made it 5 to 4 since another player was on first base. #Person1#: This is a really"
+ },
+ {
+  "id": "test_361",
+  "prediction": "#Person1: I was happy to help. #Person2: I was happy to help. #Person1: I was happy to help. #Person2: You're a real friend in need."
+ },
+ {
+  "id": "test_362",
+  "prediction": "Our country exports a lot of natural resources to Europe, North America, and China. We import a little oil from Venezuela, but we are fairly self-sufficient. We recently discovered deposits of precious stone. The government is keen to exploit our natural resources to get money to improve our country"
+ },
+ {
+  "id": "test_363",
+  "prediction": "Person1 and Person2 are going to an art exhibition tomorrow at the national gallery. They will meet at the bus stop at 12:30."
+ },
+ {
+  "id": "test_364",
+  "prediction": "#Person1#: I would like to return this book and check out this video. #Person2#: That's all I need. #Person1#: Do you have your library card? #Person2#: Here it is. #Person1#"
+ },
+ {
+  "id": "test_365",
+  "prediction": "#Person1#: Have you gone bowling before? #Person2#: No. I want to play well. #Person1#: There are 10 frames in a bowling game."
+ },
+ {
+  "id": "test_366",
+  "prediction": "#Person1#: Hello, Sir. What can I do for you today? #Person2#: I received some leaflets in the post from you, one of them talked about a new service you have where you can transfer money between this bank and securities companies. Is"
+ },
+ {
+  "id": "test_367",
+  "prediction": "#Person1# is checking out in 30 minutes. #Person2#: Thank you, sir. #Person1#: Thank you, sir. #Person2#: Thank you, sir. #Person1#: Thank you, sir."
+ },
+ {
+  "id": "test_368",
+  "prediction": "#Person1#: Good evening. How many people are there at your party? #Person2#: Three. Two adults and one kid. #Person1#: Thirty for each adult, twenty for each kid. #Person2#: Do you have any"
+ },
+ {
+  "id": "test_369",
+  "prediction": "#Person1#: I'm going to be studying overseas next year and I'd like some info about suitable loans. #Person2#: No problem. We offer a Personal Loan for Studying Abroad for anyone who's studying overseas, regardless of the circumstances."
+ },
+ {
+  "id": "test_37",
+  "prediction": "Don't let strangers in unless you're expecting them."
+ },
+ {
+  "id": "test_370",
+  "prediction": "The English songs are in this book."
+ },
+ {
+  "id": "test_371",
+  "prediction": "#Person1#: Good morning."
+ },
+ {
+  "id": "test_372",
+  "prediction": "#Person1#: I think it's best that I actively ask for the results of the interview. #Person2#: It's OK. You could send an email to the employer via the internet. #Person1#: Certainly. #Person2#"
+ },
+ {
+  "id": "test_373",
+  "prediction": "#Person1#: We'd like to have a look around your house. #Person2#: Yes, of course. #Person1#: This is our courtyard. #Person2#: It's about 46 square metres. #Person1#"
+ },
+ {
+  "id": "test_374",
+  "prediction": "#Person1#: I'll be checking out of the hotel in about 40 minutes."
+ },
+ {
+  "id": "test_375",
+  "prediction": "#Person1#: Hey, Brandon. What are you doing? #Person2#: Oh, I'm signing up right now. #Person1#: Wow. Let me see that. #Person2#: Yeah. It's a new Web site"
+ },
+ {
+  "id": "test_376",
+  "prediction": "The headmaster hasn't talked to the teachers about building a new lab building."
+ },
+ {
+  "id": "test_377",
+  "prediction": "The bank gave the person a credit card."
+ },
+ {
+  "id": "test_378",
+  "prediction": "The visit to the village in the mountains is scheduled for tomorrow."
+ },
+ {
+  "id": "test_379",
+  "prediction": "Vet tells us what she usually does to deal with stress and depression."
+ },
+ {
+  "id": "test_38",
+  "prediction": "#Person1#: I'll borrow your notes for history tomorrow. #Person2#: OK. #Person1#: OK. #Person2#: Here you are. #Person1#: OK. #Person2#: Here you are."
+ },
+ {
+  "id": "test_380",
+  "prediction": "The first postage stamps were issued in Britain in 1840."
+ },
+ {
+  "id": "test_381",
+  "prediction": "In high school, Tom started a web-designed company. In high school, he started a web-designed company. In high school, he started a web-designed company. In high school, he started a web-designed company."
+ },
+ {
+  "id": "test_382",
+  "prediction": "Police in North London are treating as murder the death of a man thought to be in his forties whose body was found in a pedestrian subway in Neasden. The man leading the hunt is Detective Chief Superintendent John Day, who explains what they know of the man's"
+ },
+ {
+  "id": "test_383",
+  "prediction": "Bob and Sherry are going to Quebec next summer. They're going to visit a friend's wedding in Montreal. They're going to visit Quebec City. They're going to visit a friend from college in Quebec City. They're going to visit Quebec City."
+ },
+ {
+  "id": "test_384",
+  "prediction": "Person1 wants to go swimming with Tom, but he has a paper due on Friday. Person2 wants to go swimming with Tom, but he has a test tomorrow. Person1 wants to go swimming with Tom, but he has a test on Friday."
+ },
+ {
+  "id": "test_385",
+  "prediction": "The doctor told the person to take the medicine three times a day."
+ },
+ {
+  "id": "test_386",
+  "prediction": "Person1's cell phone is out of service again, so he needs 200 yuan to pay the mortgage. Fred will lend him 200 yuan."
+ },
+ {
+  "id": "test_387",
+  "prediction": "#Person1#: I want to improve my handwriting, and I've practiced it for several weeks, but nothing happened. #Person2#: A, whatever you do, the most important is perseverance. Then some day, you will find you've already"
+ },
+ {
+  "id": "test_388",
+  "prediction": "#Person1#: I'm a wimp. #Person2#: I'm a wimp. #Person1#: I'm a wimp. #Person2#: I'm a wimp. #Person1"
+ },
+ {
+  "id": "test_389",
+  "prediction": "#Person1#: Good afternoon, how can I help you? #Person2#: I would like to know something about the driving courses. #Person1#: Well, there are short full time courses during the summer. #Person2#: No, I am"
+ },
+ {
+  "id": "test_39",
+  "prediction": "Person1 wants to enroll in Professor Burman's Advanced Geology course next semester."
+ },
+ {
+  "id": "test_390",
+  "prediction": "Tina has been learning the piano for 8 years."
+ },
+ {
+  "id": "test_391",
+  "prediction": "#Person1 is looking for a new employee. #Person2 is looking for a new job. #Person1 is looking for a new employee. #Person2 is looking for a new job. #Person1 is looking for a new employee."
+ },
+ {
+  "id": "test_392",
+  "prediction": "Stephanie is pale and has a bad headache. Stephanie has a report due tomorrow. Stephanie will talk to Miss Jenkins on Friday morning."
+ },
+ {
+  "id": "test_393",
+  "prediction": "The ice on the lake is all over the lake, David's dad wants to spend Christmas at a country hotel."
+ },
+ {
+  "id": "test_394",
+  "prediction": "Bob went to a dance party last weekend."
+ },
+ {
+  "id": "test_395",
+  "prediction": "Person1 borrows $50 from Person2 because he doesn't have a job."
+ },
+ {
+  "id": "test_396",
+  "prediction": "#Person1#: Well, Sir, we have asked all our guests to wear a jacket and tie in our restaurant. #Person2#: That I have to return to the hotel and fetch mine. #Person1#: Well, Sir, we have asked all our"
+ },
+ {
+  "id": "test_397",
+  "prediction": "The children had a great time at the holiday camp."
+ },
+ {
+  "id": "test_398",
+  "prediction": "#Person1#: Dad, why were you asking so many questions about admission requirements of college? #Person2#: Uh, you've never asked about it before. #Person1#: Oh, come on, you've never asked about it before. #"
+ },
+ {
+  "id": "test_399",
+  "prediction": "Kalina ran her car into a tree yesterday and needs to miss a few days of school."
+ },
+ {
+  "id": "test_4",
+  "prediction": "The whole stadium is to be finished this June. There are 5000 seats in the stadium."
+ },
+ {
+  "id": "test_40",
+  "prediction": "The pendant that Person1 bought in your shop is broken. Then Person1 will come to our shop with the receipt by 10 o'clock to replace it."
+ },
+ {
+  "id": "test_400",
+  "prediction": "#Person1#: Hello. #Person2#: Hello. I'm having a problem with my house owner. The House owner is a nice enough guy, but he takes too long. When I first moved in, the heater was broken and it took him 3"
+ },
+ {
+  "id": "test_401",
+  "prediction": "Person1 is collecting L / C from Sayuri Beds, Tokyo, Japan."
+ },
+ {
+  "id": "test_402",
+  "prediction": "#Person1#: Myrdal, where is my purse? #Person2#: Yes, I did. I lost it. It disappeared. #Person1#: I had it when I left the house. I had it when we start to get the hotdog"
+ },
+ {
+  "id": "test_403",
+  "prediction": "Person1 has been washing the dishes for over a week now."
+ },
+ {
+  "id": "test_404",
+  "prediction": "Person1 is in love with Person2 and wants to know where this relationship is going."
+ },
+ {
+  "id": "test_405",
+  "prediction": "#Person1: The government has to face a lot of social problems now. #Person2: I think it is unemployment that gives rise to such social problems. #Person1: But it is very difficult for any government to handle it efficiently."
+ },
+ {
+  "id": "test_406",
+  "prediction": "Person1 wants to get a costume for a fancy dress party next Saturday."
+ },
+ {
+  "id": "test_407",
+  "prediction": "#Person1#: How is night life in Beijing? #Person2#: Very interesting! #Person1#: What do you suggest then? #Person2#: Going to a good nightclub nearby. #Person1#: That's a"
+ },
+ {
+  "id": "test_408",
+  "prediction": "#Person1#: I'd like to have my own farm. #Person2#: It would be very hard work. #Person1#: I'd like to get up early morning and the physical work would make me fit and healthy. #Person2#"
+ },
+ {
+  "id": "test_409",
+  "prediction": "Person1 will get a pint of Heineken and half a pint of Budweiser for 80 bucks."
+ },
+ {
+  "id": "test_41",
+  "prediction": "Person1 is trying to decide which gifts to keep and which to exchange for better ones when he goes to the Boxing Day sales this afternoon."
+ },
+ {
+  "id": "test_410",
+  "prediction": "Person1 had a big argument with Ann last night."
+ },
+ {
+  "id": "test_411",
+  "prediction": "The shop on the ground floor sells both Chinese and foreign cigarettes. The men's room is at the end of the corridor."
+ },
+ {
+  "id": "test_412",
+  "prediction": "The movie Fast Food Nation was inspired by a New York Times best-seller of the same name."
+ },
+ {
+  "id": "test_413",
+  "prediction": "#Person1#: Stand back from the door. Let the passengers off. #Person2#: I want to ask you if this bus goes down Fifth Avenue as far as Greenwich Village. #Person1#: That's right. Move along. #P"
+ },
+ {
+  "id": "test_414",
+  "prediction": "#Person1#: I was at home with my parents in New York City. #Person2#: did you see the hijacked planes crash into and destroy the twin towers? #Person1#: I didn't see the crash itself, but I did"
+ },
+ {
+  "id": "test_415",
+  "prediction": "Chuck Jones and his wife are moving in next door."
+ },
+ {
+  "id": "test_416",
+  "prediction": "#Person1# will take your order now."
+ },
+ {
+  "id": "test_417",
+  "prediction": "#Person1#: Steven, it's ten o'clock. I'm going to bed. #Person2#: Okay. But I'm not sleepy. I want to finish it today. #Person1#: Okay. Please close the door"
+ },
+ {
+  "id": "test_418",
+  "prediction": "Jane and Person1 are going to meet next Monday afternoon around three."
+ },
+ {
+  "id": "test_419",
+  "prediction": "Jess is very smart and has a great sense of humor. She's very feminine. . ."
+ },
+ {
+  "id": "test_42",
+  "prediction": "#Person1#: What do you want to do? #Person2#: Write for a magazine."
+ },
+ {
+  "id": "test_420",
+  "prediction": "#Person1#: Hi there! I am looking for a new car for the end of the year. #Person2#: That's the Ford Focus. #Person1#: I like the Ford Focus. #Person2#: It's a"
+ },
+ {
+  "id": "test_421",
+  "prediction": "#Person1# is looking for a computer engineer. #Person2# is looking for a computer engineer. #Person1# is looking for a computer engineer. #Person2# is looking for a computer engineer. #Person1# is looking for"
+ },
+ {
+  "id": "test_422",
+  "prediction": "#Person1#: I'd like to know about benefits and so forth. #Person2#: I'd like to know about benefits and so forth. #Person1#: With this agreement we can bring over you many benefits. #Person2#: We"
+ },
+ {
+  "id": "test_423",
+  "prediction": "Person1 is hungry, so he's going to get a snack."
+ },
+ {
+  "id": "test_424",
+  "prediction": "#Person1#: The doctor sent Person2#: Certainly, please have a seat and roll up your left sleeve. #Person1#: Well, today your doctor wants to check your white blood cell count. #Person1#: Well,"
+ },
+ {
+  "id": "test_425",
+  "prediction": "#Person1#: Steven, we've just suffered a power failure. What should I do now? #Person2#: Open the circuit box and check if there are any fuses blown out. #Person1#: Then what shall I do?"
+ },
+ {
+  "id": "test_426",
+  "prediction": "The landlord of the rented house is threatening to evict them for not paying the full rent."
+ },
+ {
+  "id": "test_427",
+  "prediction": "They are going to call a handyman to fix the air conditioning. They are also going to ask him to fix the bathroom toilet. They are also going to ask him to fix the electrical wiring. They are also going to ask him to fix the gutters outside."
+ },
+ {
+  "id": "test_428",
+  "prediction": "Person1 got laid off, and is looking for work."
+ },
+ {
+  "id": "test_429",
+  "prediction": "#Person1: We have a good working relationship, but there was a rough spot. #Person2: He has an amazing ability to analyze information and he is very good at making the right decision in tough situations."
+ },
+ {
+  "id": "test_43",
+  "prediction": "#Person1#: I'm bored. #Person2#: I'm bored. #Person1#: I'm bored. #Person2#: I'm bored. #Person1#: I'm bored. #Person2#"
+ },
+ {
+  "id": "test_430",
+  "prediction": "Mr. Tang will bring a copy of his Tour Guide Certificate with him to Youth International Travel Agency."
+ },
+ {
+  "id": "test_431",
+  "prediction": "#Person1#: I would like to look at some gold watches. #Person2#: OK. Here are the gold ones. #Person1#: OK. Here are the gold ones. #Person2#: OK. Here are the gold ones. #P"
+ },
+ {
+  "id": "test_432",
+  "prediction": "#Person1#: Sorry to bother you at supper time. #Person2#: Not at all. #Person1#: My little girl Maria has a high fever. We're taking her to hospital in a short time. #Person2#"
+ },
+ {
+  "id": "test_433",
+  "prediction": "When Amy graduated from college, she worked as a secretary to the General Manager."
+ },
+ {
+  "id": "test_434",
+  "prediction": "#Person1#: Hey, Andrew. #Person2#: Hey, Andrew. #Person1#: Hey, Andrew. #Person2#: Hey, Andrew. #Person1#: Hey, Andrew. #Person2#: Hey, Andrew."
+ },
+ {
+  "id": "test_435",
+  "prediction": "#Person1#: Hi, Mary. This is Greg Sonders from Brown College. #Person2#: Hi, Mary. This is Greg Sonders from Brown College. #Person1#: Hi, Mary. This is Greg Sonders from Brown College. #Person"
+ },
+ {
+  "id": "test_436",
+  "prediction": "#Person1#: Taxi! #Person2#: Taxi! #Person1#: I'd like to go to the railway station. #Person1#: It'll take about 20 minutes. #Person2#: It's the rush"
+ },
+ {
+  "id": "test_437",
+  "prediction": "Brian has been in the U.S. for 3 weeks. His wife just got here yesterday. He hasn't been to California before. He has been to Las Vegas once on a business trip."
+ },
+ {
+  "id": "test_438",
+  "prediction": "#Person1#: Hello, how are you? #Person2#: Good. #Person1#: Good. #Person2#: Good. #Person1#: Your basic physical exam will include lungs, heart, blood levels, and eyes, ears"
+ },
+ {
+  "id": "test_439",
+  "prediction": "#Person1 wants to win the Pools. #Person2 wants to buy a house. #Person1 wants to buy a mink coat. #Person2 wants to buy a Scotch. #Person1 wants to buy a Scotch"
+ },
+ {
+  "id": "test_44",
+  "prediction": "#Person1#: Have you ever thought about moving? #Person2#: We thought about it, but our husband and I can't afford it right now. #Person1#: Well, you can buy a house far away from the city center. #P"
+ },
+ {
+  "id": "test_440",
+  "prediction": "#Person1#: I can't go through with this! I just can't! I'm only thirty five years old! I've got my entire life ahead of me, adventures waiting! #Person2#: I know. I know! #Person1"
+ },
+ {
+  "id": "test_441",
+  "prediction": "#Person1#: I need to get business cards printed up. #Person2#: We can get started as soon as you fill out this form and my old card. #Person1#: Okay, I'm through. Here's the form and my old card"
+ },
+ {
+  "id": "test_442",
+  "prediction": "#Person1 will pick Brian up at his house at 6:00. #Person2 will pick Brian up at his house at 6:00. #Person1 will meet the Managing Director at the airport. #Person1 will read a program before work."
+ },
+ {
+  "id": "test_443",
+  "prediction": "Person1 is having Thanksgiving dinner at Paul's house on Thursday."
+ },
+ {
+  "id": "test_444",
+  "prediction": "Susan's cousin is coming to the college this weekend. She has an interview at the college. She is going to the game on Friday. She is going to the music festival in the auditorium. She is going to drop her off at Person1's place on her way to work around"
+ },
+ {
+  "id": "test_445",
+  "prediction": "The evening classes Ben sent off for this week are: Flower arranging, photography, web design, Indian cooking, and Indian cooking."
+ },
+ {
+  "id": "test_446",
+  "prediction": "They will go to the Steakhouse this evening. They will go to the Kingfisher this evening. They will go to the Carrots this evening. They will go to the Steakhouse this evening. They will go to the Carrots tomorrow evening."
+ },
+ {
+  "id": "test_447",
+  "prediction": "Gene is taking a driving test in Los Angeles on Saturday."
+ },
+ {
+  "id": "test_448",
+  "prediction": "#Person1#: I'd like to see the pen in the brown case. #Person2#: Here. #Person1#: It's very smooth. I'll take it. #Person2#: Charge."
+ },
+ {
+  "id": "test_449",
+  "prediction": "#Person1#: How did your company's fundraiser go? #Person2#: The fundraiser events went really well. We were able to partner with a few of our competitors, all in fun of course, to sponsor a marathon for the American Cancer Society. All"
+ },
+ {
+  "id": "test_45",
+  "prediction": "Mark Leach is an information officer at the Britain Business Center, which is a tourist office for the British tourist board in London."
+ },
+ {
+  "id": "test_450",
+  "prediction": "#Person1#: Excuse me. #Person2#: Yes? #Person1#: Right at the Hilton Hotel. #Person2#: Right at the Hilton. #Person1#: Right at the Hilton. #Person2#: Then"
+ },
+ {
+  "id": "test_451",
+  "prediction": "#Person1#: Good morning, Madam. How can I help you? #Person2#: I'd like to see some traditional Chinese arts and crafts. #Person1#: Of course. #Person2#: I'll show you some sandalwood"
+ },
+ {
+  "id": "test_452",
+  "prediction": "I think the main external factors are political, economic, social and technological factors. I think the internal factors are composed of human resources, team spirit, innovation spirit and coordination between different departments, etc."
+ },
+ {
+  "id": "test_453",
+  "prediction": "#Person1# wants to start working on this project this afternoon at 2:00. #Person2# will come by at around 3:00."
+ },
+ {
+  "id": "test_454",
+  "prediction": "Person1 recommends a one-day tour along the river."
+ },
+ {
+  "id": "test_455",
+  "prediction": "Person1 wants a beef-burger, a French fries and a milk shake."
+ },
+ {
+  "id": "test_456",
+  "prediction": "People gather at the Lantern Festival to enjoy the lighted lanterns and the gala performances. The characters on the lanterns are puzzles and it's a tradition to solve the puzzles on the lanterns during the Lantern Festival."
+ },
+ {
+  "id": "test_457",
+  "prediction": "Person1 has successfully passed the first two rounds of interview with ABC Company. They informed him to go to the final round next Monday. They will go for a celebration this evening at the cafe down their office building at 5 PM."
+ },
+ {
+  "id": "test_458",
+  "prediction": "#Person1#: It's getting late. It was nice talking to you, karren. #Person2#: Thanks, Tim. #Person1#: Yeah, we'll see each other around. #Person2#: You too."
+ },
+ {
+  "id": "test_459",
+  "prediction": "#Person1#: We're having a department meeting at 10 o'clock."
+ },
+ {
+  "id": "test_46",
+  "prediction": "Lin Fang's favorite subject is English. Nancy's favorite subject is math."
+ },
+ {
+  "id": "test_460",
+  "prediction": "#Person1#: Hello! I'm now trying to take a bath, but there are too many buttons, would you tell me how to use them?"
+ },
+ {
+  "id": "test_461",
+  "prediction": "#Person1#: Where is the shelf of best-sellers? #Person2#: In the first aisle, there are all best-sellers. #Person1#: Do you like novels? #Person2#: Yes, I do. #"
+ },
+ {
+  "id": "test_462",
+  "prediction": "The 78-year-old new emigrant from South America has never been to school. He's a new emigrant from South America and he's never been to school. He's a new emigrant from South America and he"
+ },
+ {
+  "id": "test_463",
+  "prediction": "#Person1#: I'm coming to pick up my ticket. This is my reservation note. #Person2#: Your reservation is right. Please fill in the ticket booking form. #Person1#: Here you are. How much is the ticket? #Person"
+ },
+ {
+  "id": "test_464",
+  "prediction": "#Person1#: I'd like to cook something healthy tonight. #Person2#: I'm totally useless at cooking. #Person1#: I can teach you how to cook something healthy. #Person2#: I recently saw a piece for spicy"
+ },
+ {
+  "id": "test_465",
+  "prediction": "If you have an IC card, you can insert it into this slot, wait for the dialing signal, dial the number, and then put the coin into the slot. If you have an IC card, you can insert it into this slot, wait for the dialing signal, dial"
+ },
+ {
+  "id": "test_466",
+  "prediction": "#Person1#: I heard that EDD has special services to help me get a job. #Person2#: Callous is a great Internet-based placement service that is available to you. #Person1#: I don't have access to a"
+ },
+ {
+  "id": "test_467",
+  "prediction": "#Person1#: I'm considering buying a second-hand computer for I'm short of money now. #Person2#: You know the car I'm driving, which is still in good condition though it is second-hand. #Person1#:"
+ },
+ {
+  "id": "test_468",
+  "prediction": "In China, many Chinese people take their leftover food home from a restaurant. In most cities in China, doggie bags are quite uncommon."
+ },
+ {
+  "id": "test_469",
+  "prediction": "Harry bought a bag at a market in China last Sunday, without trying to negotiate a bargain. He was told by his colleagues that he bought it overpriced."
+ },
+ {
+  "id": "test_47",
+  "prediction": "James will take Oscar for a walk on Saturdays."
+ },
+ {
+  "id": "test_470",
+  "prediction": "#Person1#: I think you are proficient in both written and spoken English. #Person2#: Yes, I have been studying English since junior high school. #Person1#: Well, then, please tell me about your English education. #Person2#:"
+ },
+ {
+  "id": "test_471",
+  "prediction": "#Person1#: Good morning. How can I help you? #Person2#: I'd like to open a new account. #Person1#: Have you filled out an application form? #Person2#: Yes. I've brought some documents"
+ },
+ {
+  "id": "test_472",
+  "prediction": "#Person1#: How can I get special discount coupons? #Person2#: You get a coupon for every 3 bags of sugar. #Person1#: But how much discount can I get if I use it to buy goods next time? #Person2"
+ },
+ {
+  "id": "test_473",
+  "prediction": "The kitchen is clean and the garbage is outside."
+ },
+ {
+  "id": "test_474",
+  "prediction": "#Person1#: I lost my train ticket. #Person2#: I'm supposed to be going to Shanghai. #Person1#: Ok. When is your train supposed to leave? #Person2#: It's supposed to leave in 30 minutes."
+ },
+ {
+  "id": "test_475",
+  "prediction": "#Person1#: Hi, Ann. How's your trip to the States? #Person2#: Very busy. I had a lot of meetings. So, of course, I didn't have much time to see New York. #Person1#: Wow"
+ },
+ {
+  "id": "test_476",
+  "prediction": "#Person1#: Hi, Mary. #Person2#: I'm fine. Are you going to John's party tonight? #Person1#: No, I can't. I've found a job. #Person2#: I work"
+ },
+ {
+  "id": "test_477",
+  "prediction": "Harry was crossing the street and almost hit by a car. He jumped back in time to report the car to the police."
+ },
+ {
+  "id": "test_478",
+  "prediction": "Mr. Steven Kayne has just taken over and established bicycle shop. He has always loved racing bikes and fixing them. When he was working full-time as a salesman for a big company, he seldom had time to enjoy his hobby. When he went down to the"
+ },
+ {
+  "id": "test_479",
+  "prediction": "#Person1#: They are a nice middle-aged couple, just like us. #Person2#: They are not middle-aged. #Person1#: Oh, you're old, and I'm aging. #Person2#: Oh"
+ },
+ {
+  "id": "test_48",
+  "prediction": "#Person1#: Spring is finally here. #Person2#: It's still very cold at night. #Person1#: They turned the heat off 6 days ago. #Person2#: Well, if you are outside and is a bit of"
+ },
+ {
+  "id": "test_480",
+  "prediction": "#Person1#: Did your meal meet with your approval? #Person2#: Our meal was absolutely perfect! #Person1#: How about a dessert to top off that wonderful meal? #Person2#: We have chocolate mousse cake, homemade fresh strawberry short"
+ },
+ {
+  "id": "test_481",
+  "prediction": "#Person1#: Alright, we need to have a plan. First of all, which bed do you want? #Person2#: Alright. Here's a quarter. I flip it, you call it in the air. #Person1#:"
+ },
+ {
+  "id": "test_482",
+  "prediction": "#Person1#: Excuse me. I am interested in getting a library card. #Person2#: Sure, let me give you an application. #Person1#: Here it is. #Person2#: Here it is. #Person1#"
+ },
+ {
+  "id": "test_483",
+  "prediction": "#Person1#: I have a typical 9 to 5 job. #Person2#: I get a bonus each month, depending on the value of the contracts I sign with clients. #Person1#: We have an hour-long lunch break from 12 to 1."
+ },
+ {
+  "id": "test_484",
+  "prediction": "#Person1#: Excuse me. #Person2#: Yeah? #Person1#: I've never used this place before. Can you give me some idea what I need to do? #Person1#: Yes, but. . . well"
+ },
+ {
+  "id": "test_485",
+  "prediction": "Person1 and Person2 haven't talked in a while."
+ },
+ {
+  "id": "test_486",
+  "prediction": "#Person1#: Have you looked at your evaluation yet? #Person2#: Yes, I have. #Person1#: Have you looked at your evaluation yet? #Person2#: Yes, I have. #Person1#: Have you looked at"
+ },
+ {
+  "id": "test_487",
+  "prediction": "#Person1#: It's grandpa's birthday next week. They're going to have a surprise party at their house. They're going to have pizzas, and grandma will make a birthday cake. They're going to have a"
+ },
+ {
+  "id": "test_488",
+  "prediction": "#Person1#: I'm Gian Luca Donatelli. I'm from Spain. #Person2#: I'm Gina. I'm from Finland."
+ },
+ {
+  "id": "test_489",
+  "prediction": "The birds have been calling for 17 years. They live in the mountains near the North Carolina Mountains and sing and do their special dances in the trees."
+ },
+ {
+  "id": "test_49",
+  "prediction": "#Person1#: Jason and Laura had been together for 3 years. #Person2#: Jason and Laura had been together for 3 years. #Person1#: Jason and Laura had been together for 3 years. #Person2#: Jason and Laura had been together"
+ },
+ {
+  "id": "test_490",
+  "prediction": "Person1 is ordering a turkey sandwich for lunch at Danny's."
+ },
+ {
+  "id": "test_491",
+  "prediction": "The train leaves at 4:30 and there are only 2 hours left. James is waiting for the jacket he lent to David last week. The jacket is black and the camera is a cellphone. The cookies are for David's grandparents. He'll be here in 10 minutes."
+ },
+ {
+  "id": "test_492",
+  "prediction": "#Person1#: Ted, where are you going for your holiday this year? #Person2#: My wife is going to stay at her parents' for a few weeks. #Person1#: Well, to be honest, I don't like living with my"
+ },
+ {
+  "id": "test_493",
+  "prediction": "The movie No Country for Old Men starts at 3:00 in the afternoon."
+ },
+ {
+  "id": "test_494",
+  "prediction": "The house was robbed last night and the thieves stole all the furniture."
+ },
+ {
+  "id": "test_495",
+  "prediction": "Charlie will come over to Charlie's house after school to play video games with him."
+ },
+ {
+  "id": "test_496",
+  "prediction": "Person1#: How did you get interested in country music? #Person2#: Well, when my wife and I first caught our record player, we started to buy all kinds of records, soon, I found that I was buying more country music records than any other kind. #P"
+ },
+ {
+  "id": "test_497",
+  "prediction": "The washing machines have soap in them. The washing machines don't have soap in them. The washing machines won't be able to remove the soap completely."
+ },
+ {
+  "id": "test_498",
+  "prediction": "#Person1#: Hi! #Person2#: Hi! How've you been? #Person1#: It's been almost a year. #Person2#: Hi! How've you been? #Person1#: It's"
+ },
+ {
+  "id": "test_499",
+  "prediction": "Person1 is going to throw a big party for all of his friends on Saturday."
+ },
+ {
+  "id": "test_5",
+  "prediction": "#Person1#: I am done working for a company that is taking me nowhere! #Person2#: Well, that's exactly what I am going to do! #Person1#: Well, all you have to do is explain your business, how you are"
+ },
+ {
+  "id": "test_50",
+  "prediction": "#Person1#: Taxi! #Person2#: OK, it's not far from here. #Person1#: I have something important to do, can you fast the speed? #Person2#: Sure, I'll try my best. Here"
+ },
+ {
+  "id": "test_51",
+  "prediction": "#Person1#: I'm broke, and I have to catch another bus. #Person2#: That was smart. #Person1#: I got hungry and bought some chips. #Person2#: I don't have any change. #Person"
+ },
+ {
+  "id": "test_52",
+  "prediction": "At the end of the hall, there is a staff restaurant."
+ },
+ {
+  "id": "test_53",
+  "prediction": "Lulu and Vic broke up and now they're asking for a transfer."
+ },
+ {
+  "id": "test_54",
+  "prediction": "#Person1#: Hello, 332440. #Person2#: Hello, Dave Thomson. #Person1#: I'm afraid he's not in at the moment Dave. He went out about an hour ago and he's not back yet."
+ },
+ {
+  "id": "test_55",
+  "prediction": "#Person1#: Excuse me. Can you tell me how to get to City Hall? #Person2#: Okay. First, go to the next corner and turn left onto Center Street. #Person1#: Uh-huh. #Person2#:"
+ },
+ {
+  "id": "test_56",
+  "prediction": "#Person1#: Excuse me, can you help me? #Person2#: Yes, I'm afraid not. Have you lost your passport? #Person1#: I think so. I can't find it anywhere in my hotel room and I remember the"
+ },
+ {
+  "id": "test_57",
+  "prediction": "Ms. Collins will not be able to call you back until next week."
+ },
+ {
+  "id": "test_58",
+  "prediction": "Sarah was scared when she told her that she would marry a man like Dick."
+ },
+ {
+  "id": "test_59",
+  "prediction": "Person1 and Person2 are at a party. The blond with the red dress is new in town. Person1 wants to talk to Janice."
+ },
+ {
+  "id": "test_6",
+  "prediction": "Person1 is scratching so much that he can't stand it anymore. Person2 is scratching so much that he can't stand it anymore that he can't stand it anymore that he can't stand it anymore that he can't stand it anymore"
+ },
+ {
+  "id": "test_60",
+  "prediction": "The poli-sci class is a favorite of Person2 and Person1 because it ranks up there with the business communication class."
+ },
+ {
+  "id": "test_61",
+  "prediction": "It was a nice day yesterday, but it was a heavy storm, with lots of thunder. It was a heavy storm, with lots of thunder. It was a heavy storm, with lots of thunder. It was a heavy storm, with lots of thunder. It was"
+ },
+ {
+  "id": "test_62",
+  "prediction": "Person1 and Person2 are going to see a war movie."
+ },
+ {
+  "id": "test_63",
+  "prediction": "The tallest building in the school is the white building near the playground. The library has more than 1, 000, 000 books. The building to the south of the library is the new classroom building for the senior high school. There is a swimming pool in the school, but it is only available"
+ },
+ {
+  "id": "test_64",
+  "prediction": "Person1 is going to be a father soon."
+ },
+ {
+  "id": "test_65",
+  "prediction": "John dates her seven times a week."
+ },
+ {
+  "id": "test_66",
+  "prediction": "#Person1#: Have you considered upgrading your system? #Person2#: Yes, but I'm not sure what exactly I would need. #Person1#: You could consider adding a painting program to your software. #Person2#: You might also"
+ },
+ {
+  "id": "test_67",
+  "prediction": "Crenshaw and Hawthorne are flying in from China."
+ },
+ {
+  "id": "test_68",
+  "prediction": "#Person1#: I eat too much. #Person2#: I don't think so. #Person1#: I wish I could lose weight. #Person2#: I've tried diets before but they've never worked. #P"
+ },
+ {
+  "id": "test_69",
+  "prediction": "Person1 wants to have a dinner in the dinning hall with a table for eight. He will ask the waitress to show him the way."
+ },
+ {
+  "id": "test_7",
+  "prediction": "#Person1#: I'm in Room 309. I'm checking out today. Can I have your laundry service charge now? #Person1#: Yes, please wait a moment. Here you are. #Person2#: Sorry, there has been a"
+ },
+ {
+  "id": "test_70",
+  "prediction": "The plant has a total area of 75, 000 square meters."
+ },
+ {
+  "id": "test_71",
+  "prediction": "After graduating from University, Rebecca worked as a junior local news reporter for a local paper in York called the York Herald. After two years, she was offered a position as a junior local news reporter. After leaving the York Herald in 2006, Rebecca moved to London and found"
+ },
+ {
+  "id": "test_72",
+  "prediction": "#Person1#: They need to make posters for their group report tomorrow. #Person2#: It's like a maze, it may take them a whole day to find what you want. #Person1#: Yes, it is easy to find what"
+ },
+ {
+  "id": "test_73",
+  "prediction": "#Person1#: Mary, why are you so tired? #Person2#: I go to the personnel market every day, and put a lot of energy into it. #Person1#: Well, it's very convenient and very popular now. #Person"
+ },
+ {
+  "id": "test_74",
+  "prediction": "#Person1#: What are you doing? #Person2#: I'm making a shopping budget. #Person1#: How much money can you spend? #Person2#: I can only spend $ 300 a month. #Person1#"
+ },
+ {
+  "id": "test_75",
+  "prediction": "Jane will take a number 13 bus to the hospital."
+ },
+ {
+  "id": "test_76",
+  "prediction": "#Person1 wants to talk to Person2 about sales projections for next year."
+ },
+ {
+  "id": "test_77",
+  "prediction": "#Person1#: I'm going to New York for the first time, but I don't have a tour guide. Can you give me some suggestions? #Person2#: There's a service called 'A friend in New York'. You give"
+ },
+ {
+  "id": "test_78",
+  "prediction": "If you want to work in the sales department, you'll have to pay 2, 000 yuan a month plus some allowances and bonus as that comes to about 3, 000 yuan a month."
+ },
+ {
+  "id": "test_79",
+  "prediction": "#Person1# is here to sign the agreement. #Person2#: I'm sorry. The agreement hasn't been fully prepared. #Person1#: I'm sorry. The agreement hasn't been fully prepared. #Person2#:"
+ },
+ {
+  "id": "test_8",
+  "prediction": "Person1 has an affair with her secretary, and she is going to divorce her."
+ },
+ {
+  "id": "test_80",
+  "prediction": "Person1 is in a car accident near the border."
+ },
+ {
+  "id": "test_81",
+  "prediction": "#Person1#: Excuse me, can you tell me how to get to the school clinic? #Person2#: Go straight ahead till you come to the traffic lights. #Person1#: Straight ahead to the traffic lights, left and then right. #Person"
+ },
+ {
+  "id": "test_82",
+  "prediction": "A tour company will be leaving tomorrow morning. There will be a room available for Person2 to choose from."
+ },
+ {
+  "id": "test_83",
+  "prediction": "#Person1#: There's a car waiting outside the door. #Person2#: OK! #Person1#: OK! #Person2#: OK! #Person1#: OK! #Person2#: OK! #Person"
+ },
+ {
+  "id": "test_84",
+  "prediction": "#Person1#: Excuse me, I'm lost. Can you tell me where I am? #Person2#: I'm right here. Pretty close to the Olympic Park. #Person1#: That's great! It's not my day."
+ },
+ {
+  "id": "test_85",
+  "prediction": "#Person1# has a computer that doesn't work well. #Person2# has a computer that doesn't work well. #Person1# has a computer that doesn't work well. #Person2# has a computer that doesn'"
+ },
+ {
+  "id": "test_86",
+  "prediction": "#Person1#: I'm looking for a nice gift for my mother. It's her birthday tomorrow. #Person2#: Yes, of course. #Person1#: I'm looking for a new watch with big, clear numbers. #P"
+ },
+ {
+  "id": "test_87",
+  "prediction": "#Person1#: Would you like some coffee? #Person2#: Yes, please. #Person1#: Oh, yes, please. #Person2#: Oh, yes, please. #Person1#: Yes, please. #Person2"
+ },
+ {
+  "id": "test_88",
+  "prediction": "In Canada, people are more relaxed in general than in Russia."
+ },
+ {
+  "id": "test_89",
+  "prediction": "#Person1#: It's a beautiful part of the world. #Person2#: It certainly is. #Person1#: It certainly is. #Person2#: But the weather can sometimes be really bad. #Person1#: They certainly"
+ },
+ {
+  "id": "test_9",
+  "prediction": "#Person1: Abraham Lincoln. #Person2: Abraham Lincoln. #Person3: Abraham Lincoln. #Person4: Abraham Lincoln. #Person5: Abraham Lincoln. #Person6: Abraham Lincoln. #Person7: Abraham Lincoln. #Person8"
+ },
+ {
+  "id": "test_90",
+  "prediction": "#Person1# will take the bananas and the oranges on the picnic."
+ },
+ {
+  "id": "test_91",
+  "prediction": "#Person1#: How much is it to rent an economy car for tomorrow morning? #Person2#: $19 a day or$129 a week, unlimited mileage. #Person1#: Okay, I'll take it. #Person2#:"
+ },
+ {
+  "id": "test_92",
+  "prediction": "#Person1#: If you are in an elevator and you smile, you will make other takers uncomfortable. #Person2#: If you are in an elevator and you smile, you will make other takers uncomfortable. #Person1#: If you are in"
+ },
+ {
+  "id": "test_93",
+  "prediction": "#Person1#: We're finally starting making money again! #Person2#: We've never sold this much before, our growth this year has been phenomenal. #Person1#: We've captured 8% of the market, up from last year by 12"
+ },
+ {
+  "id": "test_94",
+  "prediction": "Person2 lost his backpack. He took a taxi yesterday and left it in the car. He will borrow 50 dollars from the driver on Friday. He will take a bus home and ask for some money from his mom."
+ },
+ {
+  "id": "test_95",
+  "prediction": "People in China don't tip, so they don't accept gratuities."
+ },
+ {
+  "id": "test_96",
+  "prediction": "#Person1#: Bill, how can you hear so happy today? #Person2#: Aha. I've read of my roommate. I made a move today. #Person1#: Well, he's thin and tall. He has brown"
+ },
+ {
+  "id": "test_97",
+  "prediction": "#Person1#: I'd like to pay my bill now. #Person2#: Your name and room number, please? #Person1#: Tom Wilson in Room 306. #Person2#: Your name and room number, please? #Person1"
+ },
+ {
+  "id": "test_98",
+  "prediction": "Carrolite Susan's party is tomorrow night at 8:30 at Jills House."
+ },
+ {
+  "id": "test_99",
+  "prediction": "#Person1#: Hey, don't you know me from somewhere? #Person2#: No, I don't think so. #Person1#: Didn't you use to work at Common Fitness Gym? #Person2#: No,"
+ }
+]

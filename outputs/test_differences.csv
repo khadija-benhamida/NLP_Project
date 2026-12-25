@@ -1,0 +1,16 @@
+system_a,system_b,metric,difference,ci_low,ci_high
+classical,baseline_first23words,rouge1,7.87,6.66,8.97
+classical,baseline_first23words,rouge2,6.93,5.87,7.95
+classical,baseline_first23words,rougeL,7.32,6.23,8.30
+classical,qwen15_3shot,rouge1,0.47,-1.12,1.93
+classical,qwen15_3shot,rouge2,0.48,-1.03,1.96
+classical,qwen15_3shot,rougeL,-0.45,-1.90,1.02
+t5base_final,classical,rouge1,12.59,11.14,13.98
+t5base_final,classical,rouge2,11.09,9.70,12.54
+t5base_final,classical,rougeL,11.62,10.23,13.01
+t5base_final,t5small_full,rouge1,3.39,2.26,4.48
+t5base_final,t5small_full,rouge2,3.34,1.96,4.63
+t5base_final,t5small_full,rougeL,3.19,1.92,4.38
+t5base_final,flan_t5_base_zeroshot_nr0,rouge1,18.29,16.92,19.67
+t5base_final,flan_t5_base_zeroshot_nr0,rouge2,13.64,12.26,15.11
+t5base_final,flan_t5_base_zeroshot_nr0,rougeL,15.86,14.55,17.26

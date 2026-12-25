@@ -3,17 +3,17 @@
 ESILV NLP mini-project, Part A: a classical system against a fine-tuned transformer.
 Dataset: [`knkarthick/dialogsum`](https://huggingface.co/datasets/knkarthick/dialogsum) (CC BY-NC-SA 4.0).
 
-## Results (validation, 500 dialogues, 1 reference)
+## Results (test, 500 dialogues, 3 references)
 
 | System | ROUGE-1 | ROUGE-2 | ROUGE-L |
 |---|---|---|---|
-| First 23 words (baseline) | 28.5 | 7.7 | 22.6 |
-| Qwen2.5-1.5B, 3 examples | 34.5 | 11.9 | 28.6 |
-| **Classical system** | 38.6 | 14.9 | 31.3 |
-| Flan-T5-small, fine-tuned | 45.6 | 20.4 | 37.2 |
-| **Flan-T5-base, fine-tuned** | 49.5 | 24.2 | 41.6 |
+| First 23 words (baseline) | 33.0 | 10.4 | 26.3 |
+| Qwen2.5-1.5B, 3 examples | 40.4 | 16.9 | 34.1 |
+| **Classical system** | 40.9 | 17.3 | 33.6 |
+| Flan-T5-small, fine-tuned | 50.1 | 25.1 | 42.1 |
+| **Flan-T5-base, fine-tuned** | 53.4 | 28.4 | 45.3 |
 
-The test set has not been used yet. Confidence intervals, ablations and error analysis are in `report/report.md`.
+The test set was run once, with `notebooks/T7_final_test.ipynb`. Validation results, confidence intervals, ablations and error analysis are in `report/report.md`.
 
 ## Setup
 Python 3.12. Locally, install PyTorch first (Colab already has it).
@@ -28,6 +28,8 @@ python tests/test_classical.py
 ## Run
 ```
 python scripts/00_data_analysis.py                  # dataset statistics
+python -m nltk.downloader vader_lexicon
+python scripts/00b_opinions.py                      # how often dialogues express opinions
 python scripts/01_run_baselines.py                  # baselines
 python scripts/02_run_classical.py                  # classical system: train + predict (CPU, a few minutes)
 python scripts/02_run_classical.py --ablations      # remove one component at a time

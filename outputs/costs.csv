@@ -20,3 +20,14 @@ t5small_full,train,1319.9,Tesla T4,77M total / 76.96M trainable,google/flan-t5-s
 t5small_full,inference_validation,49.3,Tesla T4,77M,beams=4 lp=1.0 max_new=60 n=500
 classical,train,77.1,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",boosted trees,n_train=12460 6 processes
 classical,inference_validation,18.2,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",boosted trees,n=500 {'select': 'combine'}
+baseline_lead1,inference_test,0.0,Tesla T4,0,n=500
+baseline_lead2,inference_test,0.0,Tesla T4,0,n=500
+baseline_first23words,inference_test,0.0,Tesla T4,0,n=500
+baseline_constant,inference_test,0.0,Tesla T4,0,n=500
+classical,inference_test,22.9,Tesla T4,boosted trees,n=500 {'select': 'combine'}
+t5base_final,inference_test,173.7,Tesla T4,248M,beams=4 lp=1.0 max_new=80 n=500
+flan_t5_base_zeroshot_nr0,inference_test,141.0,Tesla T4,248M,beams=4 lp=1.0 max_new=60 n=500
+t5small_full,inference_test,57.9,Tesla T4,77M,beams=4 lp=1.0 max_new=60 n=500
+qwen15_zeroshot,inference_test,119.8,Tesla T4,1544M,shots=0 n=500
+qwen15_3shot,inference_test,168.0,Tesla T4,1544M,shots=3 n=500
+qwen05_3shot,inference_test,108.4,Tesla T4,494M,shots=3 n=500

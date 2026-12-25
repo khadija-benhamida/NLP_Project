@@ -1,0 +1,21 @@
+{
+ "name": "qwen15_3shot",
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "split": "test",
+ "shots": 3,
+ "shot_ids": [
+  "train_9913",
+  "train_1763",
+  "train_377"
+ ],
+ "n": 500,
+ "hardware": "Tesla T4",
+ "params_M": 1543.7,
+ "seconds": 168.0,
+ "seconds_per_dialogue": 0.336,
+ "rouge1": 40.39,
+ "rouge2": 16.85,
+ "rougeL": 34.08,
+ "faithfulness": 0.9336,
+ "avg_words": 17.0
+}
