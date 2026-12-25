@@ -24,3 +24,5 @@ partb_polarity_vader,inference_turns,0.5,"CPU (Intel64 Family 6 Model 154 Steppi
 partb_polarity_roberta,inference_turns,450.2,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",125M,"1040 dialogues, 9801 turns (model load 8 s not included)"
 partb_setting_tfidf_lr,train,292.7,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",linear,n_train=12460 best_C=4.0 cv_macro_f1=0.6089
 partb_setting_tfidf_lr,inference_collection,0.3,"CPU (Intel64 Family 6 Model 154 Stepping 4, GenuineIntel)",linear,n=1000
+t5small_full,train,1319.9,Tesla T4,77M total / 76.96M trainable,google/flan-t5-small n_train=12460 epochs=3.0 lr=0.0003 bs=16x1 fp32 lora=False resumed=False
+t5small_full,inference_validation,49.3,Tesla T4,77M,beams=4 lp=1.0 max_new=60 n=500

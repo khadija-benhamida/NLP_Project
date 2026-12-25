@@ -10,7 +10,8 @@ in appendix C of the report, as the brief requires.
 Validation results so far (500 dialogues, 1 reference, not test results): best baseline ROUGE-1/2/L 28.5 / 7.7 / 22.6,
 Flan-T5-base zero-shot 30.1 / 11.3 / 25.7, fine-tuned 45.1 / 21.5 / 37.9 with default decoding and 49.4 / 24.1 / 41.5
 with the decoding tuned on validation (details in `report/report.md`, section 4.1).
-Frozen decoding for the final test run: `--beams 4 --length_penalty 1.0 --max_new_tokens 60 --no_repeat 0`.
+Frozen decoding for the final test run (after the T3b length sweep): `--beams 4 --length_penalty 1.0 --max_new_tokens 80 --no_repeat 0`
+(validation ROUGE-1/2/L 49.6 / 24.3 / 41.6). Flan-T5-small with the same recipe: 45.6 / 20.4 / 37.2.
 
 ## Step 1: setup and sanity check
 ```powershell
@@ -69,7 +70,7 @@ GPU part: `notebooks/T0_gpu_dryrun.ipynb` (done, Colab T4: 7.7 training examples
 the cells in order: zero-shot reference, full fine-tuning of Flan-T5-base (checkpoints on Google Drive, resumable),
 decoding sweep, final validation table. About 2 hours on a free T4. Download `results_T1_T2_T3.zip` at the end.
 
-**T3b (to run):** `notebooks/T3b_length_and_size.ipynb` tests longer summary limits (60 / 80 / 100 / 128 tokens) on
+**T3b (done 25 Dec):** `notebooks/T3b_length_and_size.ipynb` tests longer summary limits (60 / 80 / 100 / 128 tokens) on
 validation with the full checkpoint on Drive, and optionally Flan-T5-small with the same recipe. Needs this repository
 pushed first (Colab clones it). Download `results_T3b.zip` and extract it into the project folder.
 

@@ -51,7 +51,8 @@
 ### Transformer audit (25 Dec)
 - [x] Audit of the validation outputs: 90/500 summaries hit the 60-token limit (78 end mid-sentence); all 24 remaining malformed tags are cut at the limit; 16 summaries repeat a 4-gram with n-gram blocking off; 8 inputs over 512 tokens (report 4.1, FAILURES.md)
 - [x] Fixed `09_decode_sweep.py` (crashed in grid mode when the default setting is not in the grid); `data.py` falls back to the CSV files when Smart App Control blocks pyarrow; requirements.txt completed (Part B libraries, matplotlib)
-- [ ] Push, then run `notebooks/T3b_length_and_size.ipynb` (about 15 min on a T4; + 35 min for the optional Flan-T5-small); extract `results_T3b.zip`; freeze the limit; update report 2.3 / 4.1 / 4.3 and the frozen command below
+- [x] T3b run (25 Dec): 80 tokens frozen (mean ROUGE +0.20, CI [+0.01, +0.41]; cut summaries 78 -> 20, malformed tags 24 -> 3); Flan-T5-small 45.6 / 20.4 / 37.2 vs base 49.4 / 24.1 / 41.5 (report 2.3, 4.1, 4.3, 4.7)
+- [x] Was: push, then run `notebooks/T3b_length_and_size.ipynb` (about 15 min on a T4; + 35 min for the optional Flan-T5-small); extract `results_T3b.zip`; freeze the limit; update report 2.3 / 4.1 / 4.3 and the frozen command below
 ### Next
 - [ ] T7 final test | T8 analysis
 ### Part B (code done, CPU only; see README "Part B")
