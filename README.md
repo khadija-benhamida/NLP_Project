@@ -37,7 +37,7 @@ python scripts/02_run_classical.py --sumy           # textbook methods for compa
 python scripts/06_evaluate_all.py --split validation --ci
 ```
 The transformer needs a GPU; the Colab notebooks run everything:
-`T1_T2_T3_train` (fine-tuning, decoding), `T4_T6_curve_and_llm` (less data, Qwen prompting), `T3b_length_and_size` (length limit, Flan-T5-small).
+`T1_T2_T3_train` (fine-tuning, decoding), `T4_T6_curve_and_llm` (less data, Qwen prompting), `T3b_length_and_size` (length limit, Flan-T5-small), `T7_final_test` (final test run).
 
 Final test run, once per system:
 ```
@@ -52,6 +52,6 @@ python scripts/06_evaluate_all.py --split test --final --ci
 - `src/dsproj/`: `rewrite.py` (first to third person rules), `classical.py`, `baselines.py`, `metrics.py`, `data.py`
 - `scripts/`: one script per experiment
 - `outputs/predictions/`: summaries of every system; `outputs/runs/`: settings and scores; `outputs/costs.csv`: time and hardware
-- `report/`: the report (AI assistance is declared in appendix C)
+- `report/`: the report
 
 Seed 42 everywhere. Scripts refuse the test split without `--final`.

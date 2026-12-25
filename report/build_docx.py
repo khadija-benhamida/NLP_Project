@@ -61,6 +61,7 @@ def add_table(rows):
     t.style = "Table Grid"
     t.alignment = WD_TABLE_ALIGNMENT.CENTER
     for i, row in enumerate(cells):
+        t.rows[i]._tr.get_or_add_trPr().append(OxmlElement("w:cantSplit"))  # keep a row on one page
         for j, text in enumerate(row):
             c = t.cell(i, j)
             c.paragraphs[0].paragraph_format.space_after = Pt(1)

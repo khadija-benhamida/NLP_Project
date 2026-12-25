@@ -2,7 +2,7 @@
 
   python scripts/04_predict_seq2seq.py --ckpt checkpoints/t5base_full --name t5base_full --beams 4
   python scripts/04_predict_seq2seq.py --ckpt google/flan-t5-base --name flan_t5_base_zeroshot           (T1)
-  python scripts/04_predict_seq2seq.py --ckpt checkpoints/dryrun_cpu --name dryrun_cpu --limit 10      (T0)
+  python scripts/04_predict_seq2seq.py --ckpt checkpoints/dryrun_cpu --name dryrun_cpu --limit 10      (quick trial)
 Tune --beams / --length_penalty / --max_new_tokens on VALIDATION (T3). Then run ONCE with --split test --final.
 Writes outputs/predictions/<name>__<split>.json and outputs/runs/<name>__<split>_predict.json; logs the cost.
 Score with: python scripts/06_evaluate_all.py --split validation --ci --systems <name>

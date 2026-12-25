@@ -1,6 +1,6 @@
 """Part A, System 2: fine-tune an encoder-decoder (Flan-T5 / BART) on TRAIN; best checkpoint by VALIDATION loss.
 
-Dry-run first (T0), then the real runs:
+Quick trial first, then the real runs:
   python scripts/03_finetune_seq2seq.py --model google/flan-t5-small --n_train 32 --n_val 50 --epochs 1 --bs 8 --out dryrun_cpu
   python scripts/03_finetune_seq2seq.py --model google/flan-t5-base --n_train 64 --n_val 50 --epochs 1 --out dryrun_gpu
   python scripts/03_finetune_seq2seq.py --model google/flan-t5-base --epochs 3 --out t5base_full          (T2)
