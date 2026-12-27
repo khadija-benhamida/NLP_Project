@@ -15,7 +15,7 @@ OUT = Path(__file__).resolve().parent / "figures"
 OUT.mkdir(exist_ok=True)
 INK, SOFT, GREY = "#191919", "#666666", "#b9bec6"
 CLASSICAL, TRANSFORMER = "#f47230", "#257de0"
-plt.rcParams.update({"font.family": ["Calibri", "Arial", "DejaVu Sans"], "font.size": 10, "text.color": INK,
+plt.rcParams.update({"font.family": ["Times New Roman", "DejaVu Serif"], "font.size": 10, "text.color": INK,
                      "axes.edgecolor": "#cccccc", "axes.labelcolor": SOFT, "xtick.color": SOFT, "ytick.color": INK,
                      "axes.spines.top": False, "axes.spines.right": False})
 

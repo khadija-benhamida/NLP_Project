@@ -1,6 +1,6 @@
 """Build report/report.docx from report/report.md.
-Markdown used: headings, paragraphs, bullets, tables, bold, `code`, images, '*captions*', '>' notes, and two comments:
-<!-- widths: 5 2 2 --> gives the column widths (cm) of the next table, <!-- tiles --> shows it as large numbers.
+Markdown used: headings, paragraphs, bullets, tables, bold, `code`, images, '*captions*', '>' notes, and one comment:
+<!-- widths: 5 2 2 --> gives the column widths (cm) of the next table.
 Usage: python report/build_docx.py            (use --no-notes to drop the '>' notes for the final version)"""
 import re
 import sys
@@ -15,10 +15,8 @@ from docx.shared import Cm, Pt, RGBColor
 
 HERE = Path(__file__).resolve().parent
 keep_notes = "--no-notes" not in sys.argv
-FONT, WIDTH = "Calibri", 17.0
-NAVY, SOFT = RGBColor(0x1B, 0x36, 0x5D), RGBColor(0x59, 0x5F, 0x69)
-WHITE, NOTE = RGBColor(255, 255, 255), RGBColor(0x7A, 0x5C, 0x00)
-TINT = {"Classical system": "FFF1E8", "Flan-T5-base, fine-tuned (final system)": "E6F0FC"}
+FONT, WIDTH = "Times New Roman", 17.0
+BLACK, NOTE = RGBColor(0, 0, 0), RGBColor(0x80, 0x80, 0x80)
 
 doc = Document()
 s = doc.sections[0]
@@ -48,8 +46,8 @@ def set_font(style, size, bold=None, color=None, before=0, after=0, line=None):
 
 set_font("Normal", 11, before=0, after=5, line=1.05)
 set_font("List Bullet", 11, before=0, after=3, line=1.05)
-set_font("Heading 1", 15, True, NAVY, before=13, after=5)
-set_font("Heading 2", 12, True, NAVY, before=9, after=3)
+set_font("Heading 1", 14, True, BLACK, before=12, after=4)
+set_font("Heading 2", 11.5, True, BLACK, before=8, after=3)
 
 
 def element(tag, **attrs):
@@ -77,18 +75,13 @@ def add_runs(par, text, italic=False, color=None, size=None):
     return par
 
 
-def shade(cell, fill):
-    cell._tc.get_or_add_tcPr().append(element("w:shd", val="clear", color="auto", fill=fill))
-
-
-def make_table(n_rows, widths, line="D5D9E0", pad=50):
+def make_table(n_rows, widths, pad=30):
     t = doc.add_table(rows=n_rows, cols=len(widths))
     t.alignment, t.autofit = WD_TABLE_ALIGNMENT.CENTER, False
     pr = t._tbl.tblPr
     borders = element("w:tblBorders")
-    if line:
-        for side in ("top", "bottom", "insideH"):
-            borders.append(element(f"w:{side}", val="single", sz=4, space=0, color=line))
+    for side in ("top", "bottom"):
+        borders.append(element(f"w:{side}", val="single", sz=8, space=0, color="000000"))
     pr.append(borders)
     mar = element("w:tblCellMar")
     for side, w in (("top", pad), ("left", 90), ("bottom", pad), ("right", 90)):
@@ -111,22 +104,12 @@ def gap(points):
     return p
 
 
-def add_table(lines, widths, tiles):
+def add_table(lines, widths):
     cells = [[c.strip() for c in r.strip().strip("|").split("|")] for r in lines
              if not re.match(r"^\|[\s\-|:]+\|$", r)]
     n = len(cells[0])
     if not widths or len(widths) != n:
         widths = [WIDTH / n] * n
-    if tiles:
-        t = make_table(2, widths, line=None, pad=40)
-        for j in range(n):
-            for i, (size, color) in enumerate(((24, NAVY), (10.5, SOFT))):
-                c = t.cell(i, j)
-                shade(c, "F1F4F9")
-                c.paragraphs[0].alignment = WD_ALIGN_PARAGRAPH.CENTER
-                r = c.paragraphs[0].add_run(cells[i][j])
-                r.font.size, r.font.color.rgb, r.bold = Pt(size), color, i == 0
-        return gap(4)
     # columns that hold only short values are centred
     short = [all(len(r[j]) <= 22 and not re.search(r"[a-z]{9}", r[j]) for r in cells[1:]) and j > 0 for j in range(n)]
     t = make_table(len(cells), widths)
@@ -142,56 +125,41 @@ def add_table(lines, widths, tiles):
                 p.alignment = WD_ALIGN_PARAGRAPH.CENTER
             if i < len(cells) - 1 and len(cells) <= 14:
                 p.paragraph_format.keep_with_next = True  # keep a small table on one page
-            add_runs(p, text, size=9.5, color=WHITE if i == 0 else None)
-            fill = "1B365D" if i == 0 else TINT.get(row[0].replace("*", "")) if row[0].startswith("**") else None
-            if fill:
-                shade(c, fill)
-            if i == 0:
+            add_runs(p, text, size=9.5)
+            if i == 0:  # a thin line under the header
+                b = element("w:tcBorders")
+                b.append(element("w:bottom", val="single", sz=4, space=0, color="000000"))
+                w = c._tc.get_or_add_tcPr()
+                w.insert(1, b)
                 for r in p.runs:
                     r.bold = True
     gap(8)
 
 
-def add_title(title, line):
-    t = make_table(1, [WIDTH], line=None, pad=170)
-    c = t.cell(0, 0)
-    shade(c, "1B365D")
-    r = c.paragraphs[0].add_run(title)
-    r.font.size, r.bold, r.font.color.rgb = Pt(23), True, WHITE
-    for k, text in enumerate(re.split(r"(?<=\.)\s+(?=Team:)", line)):
-        p = c.add_paragraph()
-        p.paragraph_format.space_before, p.paragraph_format.space_after = Pt(4 if k == 0 else 1), Pt(0)
-        add_runs(p, text, size=11, color=RGBColor(0xDD, 0xE6, 0xF2))
-    gap(8)
+def centred(text, size, bold=False, after=0):
+    p = doc.add_paragraph()
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p.paragraph_format.space_after = Pt(after)
+    r = p.add_run(text)
+    r.font.size, r.bold = Pt(size), bold
 
 
-def add_note(text):
-    t = make_table(1, [WIDTH], line=None, pad=90)
-    shade(t.cell(0, 0), "FFF8E1")
-    add_runs(t.cell(0, 0).paragraphs[0], text, italic=True, color=NOTE, size=10)
-    gap(6)
-
-
-def add_footer(text):
+def add_page_number():
     p = s.footer.paragraphs[0]
-    p.add_run(text + "\t\t")  # the footer style has a centre and a right tab
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     r = p.add_run()
-    for kind, code in (("begin", None), (None, "PAGE"), ("end", None)):
-        if kind:
-            r._r.append(element("w:fldChar", fldCharType=kind))
-        else:
-            e = element("w:instrText")
-            e.text = code
-            r._r.append(e)
-    for r in p.runs:
-        r.font.size, r.font.color.rgb = Pt(9), SOFT
+    r.font.size = Pt(10)
+    code = element("w:instrText")
+    code.text = "PAGE"
+    for e in (element("w:fldChar", fldCharType="begin"), code, element("w:fldChar", fldCharType="end")):
+        r._r.append(e)
 
 
 lines = (HERE / "report.md").read_text(encoding="utf-8").splitlines()
 title = next(ln[2:] for ln in lines if ln.startswith("# "))
 doc.core_properties.title, doc.core_properties.author = title, "Khadija Benhamida, Tasnime Boujjou"
-add_footer(title)
-i, in_code, widths, tiles = 0, False, None, False
+add_page_number()
+i, in_code, widths = 0, False, None
 while i < len(lines):
     ln = lines[i]
     if ln.startswith("```"):
@@ -204,29 +172,25 @@ while i < len(lines):
         p.paragraph_format.left_indent = Cm(0.5)
     elif ln.startswith("<!--"):
         m = re.search(r"widths: ([\d. ]+)", ln)
-        widths, tiles = ([float(x) for x in m[1].split()] if m else None), "tiles" in ln
+        widths = [float(x) for x in m[1].split()] if m else None
     elif ln.startswith("|"):
         block = []
         while i < len(lines) and lines[i].startswith("|"):
             block.append(lines[i])
             i += 1
-        add_table(block, widths, tiles)
-        widths, tiles = None, False
+        add_table(block, widths)
+        widths = None
         continue
     elif ln.startswith("# "):
+        centred(title, 18, bold=True, after=6)
         i += 1
-        while not lines[i].strip():
+        while not lines[i + 1].startswith("## "):  # authors, course
+            if lines[i].strip():
+                centred(lines[i], 11.5, after=2)
             i += 1
-        add_title(title, lines[i])
     elif ln.startswith("## "):
         h = doc.add_heading(ln[3:], level=1)
         h.paragraph_format.page_break_before = ln == "## Appendices"
-        h._p.get_or_add_pPr().append(element("w:pBdr"))
-        h._p.pPr.find(qn("w:pBdr")).append(element("w:bottom", val="single", sz=6, space=2, color="F47230"))
-        # the schema wants the border before the spacing
-        bdr, sp = h._p.pPr.find(qn("w:pBdr")), h._p.pPr.find(qn("w:spacing"))
-        if sp is not None:
-            sp.addprevious(bdr)
     elif ln.startswith("### "):
         doc.add_heading(ln[4:], level=2)
     elif m := re.match(r"!\[(.*?)\]\((.*?)\)", ln):
@@ -236,16 +200,17 @@ while i < len(lines):
         shape = p.add_run().add_picture(str(HERE / m[2]), width=Cm(WIDTH))
         shape._inline.docPr.set("descr", m[1])
     elif re.fullmatch(r"\*[^*].*\*", ln):  # caption: above a table, below a figure
-        p = add_runs(doc.add_paragraph(), ln.strip("*"), color=SOFT, size=9.5)
+        p = add_runs(doc.add_paragraph(), ln.strip("*"), italic=True, size=10)
         p.paragraph_format.space_after = Pt(3 if ln.startswith("*Table") else 8)
         p.paragraph_format.keep_with_next = ln.startswith("*Table")
     elif ln.startswith("> "):
         if keep_notes:
-            add_note(ln[2:])
+            add_runs(doc.add_paragraph(), ln[2:], italic=True, color=NOTE)
     elif ln.startswith("- "):
         add_runs(doc.add_paragraph(style="List Bullet"), ln[2:])
     elif ln.strip() and ln.strip() != "---":
         p = add_runs(doc.add_paragraph(), ln)
+        p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
         p.paragraph_format.keep_with_next = ln.rstrip().endswith(":") or ln.rstrip().endswith(":**")
     i += 1
 
