@@ -2,10 +2,20 @@
 
 ESILV, Natural Language Processing mini-project. Team: Khadija Benhamida (Part A), Tasnime Boujjou (Part B). January 2027.
 
+<!-- tiles -->
+| 53.4 | 40.9 | 33.0 |
+|---|---|---|
+| Fine-tuned transformer | Our classical system | Best simple baseline |
+
+*ROUGE-1 on the 500 test dialogues. Human summaries compared with each other reach 59.6.*
+
 ## 1. The data
 
 We use DialogSum (`knkarthick/dialogsum`, Chen et al., 2021): short everyday conversations between `#Person1#` and `#Person2#`, each with a summary written by a human and a free-text topic. The test file has 1,500 rows, but only 500 different dialogues, each with 3 summaries. We group these rows and score each dialogue once.
 
+*Table 1. The three splits of DialogSum.*
+
+<!-- widths: 7.4 3.2 3.2 3.2 -->
 | Statistic (speaker tags not counted as words) | train | validation | test |
 |---|---|---|---|
 | Dialogues / references per dialogue | 12,460 / 1 | 500 / 1 | 500 / 3 |
@@ -32,7 +42,11 @@ What we learned from reading and counting:
 Four simple methods show what a real system must beat: the first turn (**Lead-1**), the first two turns (**Lead-2**), the **first 23 words** (the average length of a train summary), and one **constant sentence** taken from train and given to every dialogue. The constant sentence never reads the dialogue, so its score shows how many points come from style alone.
 
 ### 2.2 System 1: the classical method
-This system uses only hand-written rules, word statistics and decision trees. It works in four steps (`rewrite.py` and `classical.py` in `src/dsproj/`). We follow one sentence from test_275 through them: "Could you hold my umbrella when I get my keys out, please?"
+This system uses only hand-written rules, word statistics and decision trees. It works in four steps (`rewrite.py` and `classical.py` in `src/dsproj/`). Figure 1 follows one real sentence, from test_275, through them.
+
+![The four steps](figures/pipeline.png)
+
+*Figure 1. The classical system on "Could you hold my umbrella when I get my keys out, please?"*
 
 - **Step 1, split.** Turns are cut into sentences, because one turn can be as long as a whole summary. Greetings, fillers and names used to call someone are removed ("please" disappears here).
 - **Step 2, rewrite.** About 25 rules put the sentence in the third person, depending on what the speaker is doing: asking, ordering, suggesting, wishing, giving an opinion or stating a fact. Our sentence is a request, so it becomes "#Person1# asks #Person2# to hold #Person1#'s umbrella when #Person1# gets #Person1#'s keys out." We rewrite before choosing, so the next step judges the text the reader will really see.
@@ -66,35 +80,30 @@ This system uses only hand-written rules, word statistics and decision trees. It
 ## 4. Results
 
 ### 4.1 Main results
-**Test set, 500 dialogues, 3 references, with 95% confidence intervals:**
+*Table 2. All systems and all metrics on the test set (500 dialogues, 3 references). Confidence intervals and direct comparisons are in appendix D.*
 
+<!-- widths: 6.6 2.0 2.0 2.0 2.4 2.0 -->
 | System | ROUGE-1 | ROUGE-2 | ROUGE-L | Faithfulness | Avg. words |
 |---|---|---|---|---|---|
-| Lead-1 | 27.32 [26.04, 28.57] | 8.14 [7.15, 9.07] | 24.01 [22.85, 25.13] | 1.00 | 12.1 |
-| Lead-2 | 32.15 [31.18, 33.09] | 9.86 [9.05, 10.74] | 25.35 [24.49, 26.17] | 1.00 | 26.2 |
-| First 23 words | 32.99 [32.08, 33.91] | 10.40 [9.60, 11.25] | 26.32 [25.44, 27.10] | 1.00 | 23.0 |
-| Constant summary | 29.83 [29.13, 30.55] | 4.17 [3.72, 4.62] | 22.00 [21.43, 22.58] | 1.00 | 21.0 |
-| **Classical system** | **40.85 [39.70, 41.93]** | **17.33 [16.26, 18.57]** | **33.64 [32.42, 34.81]** | 1.00 | 23.9 |
-| Flan-T5-base, zero-shot | 35.16 [33.95, 36.37] | 14.79 [13.69, 15.97] | 29.40 [28.20, 30.43] | 0.94 | 23.9 |
-| Flan-T5-small, fine-tuned | 50.06 [48.79, 51.34] | 25.08 [23.67, 26.58] | 42.07 [40.66, 43.37] | 0.98 | 22.8 |
-| **Flan-T5-base, fine-tuned (final system)** | **53.44 [52.31, 54.64]** | **28.42 [26.99, 29.89]** | **45.26 [43.86, 46.63]** | 0.97 | 22.4 |
-| Qwen2.5-1.5B-Instruct, zero-shot | 35.36 [34.36, 36.42] | 13.40 [12.44, 14.41] | 29.08 [28.11, 29.97] | 0.90 | 23.4 |
-| Qwen2.5-1.5B-Instruct, 3-shot | 40.39 [39.15, 41.62] | 16.85 [15.70, 18.03] | 34.08 [32.88, 35.19] | 0.93 | 17.0 |
-| Qwen2.5-0.5B-Instruct, 3-shot | 35.46 [34.41, 36.52] | 13.58 [12.58, 14.56] | 28.56 [27.49, 29.59] | 0.95 | 26.2 |
+| Lead-1 | 27.32 | 8.14 | 24.01 | 1.00 | 12.1 |
+| Lead-2 | 32.15 | 9.86 | 25.35 | 1.00 | 26.2 |
+| First 23 words | 32.99 | 10.40 | 26.32 | 1.00 | 23.0 |
+| Constant summary | 29.83 | 4.17 | 22.00 | 1.00 | 21.0 |
+| **Classical system** | **40.85** | **17.33** | **33.64** | 1.00 | 23.9 |
+| Flan-T5-base, zero-shot | 35.16 | 14.79 | 29.40 | 0.94 | 23.9 |
+| Flan-T5-small, fine-tuned | 50.06 | 25.08 | 42.07 | 0.98 | 22.8 |
+| **Flan-T5-base, fine-tuned (final system)** | **53.44** | **28.42** | **45.26** | 0.97 | 22.4 |
+| Qwen2.5-1.5B-Instruct, zero-shot | 35.36 | 13.40 | 29.08 | 0.90 | 23.4 |
+| Qwen2.5-1.5B-Instruct, 3-shot | 40.39 | 16.85 | 34.08 | 0.93 | 17.0 |
+| Qwen2.5-0.5B-Instruct, 3-shot | 35.46 | 13.58 | 28.56 | 0.95 | 26.2 |
 | Human references | 59.61 | 34.11 | 51.84 | | |
 
-Direct comparisons (ROUGE-1):
+![ROUGE-1 of every system](figures/results.png)
 
-| Comparison | Difference | 95% CI |
-|---|---|---|
-| Flan-T5-base final - classical | +12.59 | [11.14, 13.98] |
-| Flan-T5-base final - Flan-T5-small | +3.39 | [2.26, 4.48] |
-| Flan-T5-base final - Flan-T5-base zero-shot | +18.29 | [16.92, 19.67] |
-| Classical - first 23 words | +7.87 | [6.66, 8.97] |
-| Classical - Qwen2.5-1.5B, 3-shot | +0.47 | [-1.12, 1.93] |
+*Figure 2. ROUGE-1 on the test set. Orange: our classical system. Blue: our final transformer.*
 
-- **The fine-tuned transformer is clearly the best.** It beats the classical system on 406 of the 500 dialogues.
-- **The classical system beats every baseline and equals a much larger model.** Its difference with Qwen2.5-1.5B with 3 examples is too small to be significant.
+- **The fine-tuned transformer is clearly the best.** It is 12.6 points above the classical system (95% CI [11.1, 14.0]) and beats it on 406 of the 500 dialogues.
+- **The classical system beats every baseline and equals a much larger model.** It is 7.9 points above the first 23 words ([6.7, 9.0]). Its difference with Qwen2.5-1.5B with 3 examples is not significant (+0.5, between -1.1 and 1.9).
 - **Training matters more than size.** Flan-T5-small, once trained, is almost 10 points above Qwen2.5-1.5B with 3 examples, although Qwen is 20 times larger.
 - **ROUGE-1 rewards style.** The constant sentence gets 29.8 without reading anything. ROUGE-2 is harder to fool: the same sentence gets only 4.2.
 - **Long dialogues are harder.** Between the shortest and the longest third of the test set, ROUGE-1 falls from 57.3 to 50.1 for the transformer and from 42.5 to 39.4 for the classical system.
@@ -105,25 +114,23 @@ Qwen invents the most names and numbers (0.90 without examples, 0.93 with 3). Ou
 Neither metric sees **who** does what. In test_273, #Person2# leaves samples with Mr. Grant. Qwen without examples writes the opposite: "Mr. Grant leaves the samples with Person 2". This wrong summary still gets a ROUGE-1 of 71.4, twice the average of that system. This is why we also read the outputs (section 4.5).
 
 ### 4.3 What really helps
-**Classical system.** We removed or added one part at a time and trained again (validation):
+![What helps](figures/what_helps.png)
 
-| Variant | ROUGE-1 | ROUGE-2 | ROUGE-L | ROUGE-1 difference |
-|---|---|---|---|---|
-| Full system | 38.59 | 14.90 | 31.26 | |
-| Without rewriting | 32.92 | 10.68 | 26.53 | +5.67 [4.68, 6.69] |
-| Without learnt word statistics (salience, language model) | 37.25 | 14.18 | 30.42 | +1.34 [0.54, 2.14] |
-| With extra clause candidates (compression) | 38.02 | 14.52 | 30.83 | +0.56 [-0.02, 1.12] |
-| LexRank, 2 sentences (best textbook method) | 28.46 | 7.54 | 22.74 | |
-| LexRank, 2 sentences + our rewriting | 32.66 | 10.09 | 26.27 | |
+*Figure 3. Left: the classical system with and without its two main ideas. Right: the transformer with more and more training data.*
 
-- **Rewriting is the most useful step:** +5.7 points. It also adds about 4 points to LexRank, a method designed for news, which is already in the third person.
+**Classical system.** We removed or added one part at a time and trained again. The full table is in appendix A.
+
+- **Rewriting brings 5.7 points** (95% CI [4.7, 6.7]). It also adds about 4 points to LexRank, a method designed for news, which is already in the third person.
 - **Learning what to choose is just as useful:** from 32.7 (LexRank with our rewriting) to 38.6.
-- **Cutting sentences into smaller pieces did not help,** so we left it out.
+- **Word statistics learnt from train summaries** bring 1.3 points. Cutting sentences into smaller pieces did not help, so we left it out.
 
 **Transformer.** How much data is needed? On validation, ROUGE-1 is 31.0 without training, 45.5 with 500 examples, 46.5 with 2,000 and 49.4 with all 12,460. The first 500 examples already bring 79% of the gain, in 5 minutes of training instead of 83. For model size, the small version loses 3.4 points on test but trains almost 4 times faster.
 
 ### 4.4 Costs
 
+*Table 3. Hardware, time and size of each system.*
+
+<!-- widths: 4.6 2.4 2.2 3.6 4.2 -->
 | System | Hardware | Training | Inference per dialogue (test) | Size |
 |---|---|---|---|---|
 | Baselines | CPU | none | under 0.01 s | none |
@@ -137,13 +144,16 @@ Neither metric sees **who** does what. In test_273, #Person2# leaves samples wit
 ### 4.5 Reading the summaries
 Our two main systems on test dialogues. Every other system has one success and one failure in appendix F.
 
+*Table 4. What the two main systems write.*
+
+<!-- widths: 2.3 2.0 7.4 5.3 -->
 | System | Dialogue | Summary | What we see |
 |---|---|---|---|
 | Transformer | test_127, success | "Mr. Smith tells #Person1# he went to Yale University and has a B.A. in Economics. He has worked in a bank for the last five years." | Ten turns of interview become two clear sentences |
 | Transformer | test_187, failure | "...#Person2# agrees to treat #Person1#." | False: they agree to split the bill |
 | Transformer | test_16, failure | "...#Person1# and #Person2# think it's cruel." | Only #Person2# says it is cruel; #Person1# finds it fun |
 | Classical | test_319, success | "#Person1# advises #Person2# to pay the excess luggage charge." | One sentence of the dialogue says it all |
-| Classical | test_473, failure | "...#Person2# tells #Person1# #Person2# helped break." | The speaker corrects himself ("break... I mean WASH") and the rule keeps the wrong half |
+| Classical | test_473, failure | "...#Person2# tells #Person1# #Person2# helped break." | The speaker corrects a word ("break... I mean WASH") and the rule keeps the wrong one |
 | Classical | test_275, failure | "#Person1# asks #Person2# to hold #Person1#'s umbrella when #Person1# gets #Person1#'s keys out." | A detail; the main fact is the lift home |
 
 **The same dialogue, two systems.** In test_275, Mr. Lee offers Mrs. Word a lift home. The transformer writes "Mr. Lee gives Mrs. Word a lift home and asks her to hold his umbrella." It joins facts from different turns. The classical system must pick existing sentences, and it picked the umbrella.
@@ -153,6 +163,9 @@ Our two main systems on test dialogues. Every other system has one success and o
 
 ## 5. Strengths and weaknesses
 
+*Table 5. Strengths and weaknesses.*
+
+<!-- widths: 3.0 6.0 8.0 -->
 | System | Strengths | Weaknesses |
 |---|---|---|
 | Classical | Trains in 77 seconds without a GPU. We can explain every output by a sentence and a rule. | Cannot say what nobody said (test_275). Breaks on hesitations (test_473). Leaves unclear "it", "that" or "she" in 52 of 500 validation summaries. English only. |
@@ -179,9 +192,10 @@ We learned three things. Changing the point of view, from "I" to "#Person1#", ma
 ## Appendices
 
 ### A. Training data, model size and detailed costs
-Flan-T5-base on validation, same recipe, 60-token limit (plot in `outputs/data_curve.png`). The samples of 500 and 2,000 dialogues are drawn separately with seed 42.
+Flan-T5-base on validation, same recipe, 60-token limit (these are the points of Figure 3). The samples of 500 and 2,000 dialogues are drawn separately with seed 42.
 
-| Train dialogues | ROUGE-1 | ROUGE-2 | ROUGE-L | Faithfulness | Avg. words | Training (T4) |
+<!-- widths: 2.4 3.3 3.2 3.3 1.8 1.4 1.6 -->
+| Train dialogues | ROUGE-1 | ROUGE-2 | ROUGE-L | Faith. | Words | Time |
 |---|---|---|---|---|---|---|
 | 0 (zero-shot) | 31.00 [29.89, 32.14] | 10.86 [9.90, 11.85] | 25.61 [24.57, 26.71] | 0.96 | 24.1 | none |
 | 500 | 45.52 [44.45, 46.76] | 20.16 [18.91, 21.42] | 37.47 [36.36, 38.66] | 0.97 | 23.2 | 5.3 min |
@@ -192,6 +206,7 @@ Flan-T5-base on validation, same recipe, 60-token limit (plot in `outputs/data_c
 
 **Detailed costs** for the 500 validation dialogues. Qwen uses greedy decoding and Flan-T5 uses 4 beams, so their times cannot be compared directly.
 
+<!-- widths: 5.4 2.2 2.9 3.6 2.9 -->
 | System | Hardware | Training time | Inference (500 dialogues) | Parameters |
 |---|---|---|---|---|
 | Baselines (Lead-1/2, first N words, constant) | laptop CPU | none | under 1 s | none |
@@ -207,6 +222,18 @@ Flan-T5-base on validation, same recipe, 60-token limit (plot in `outputs/data_c
 
 For the final test, the classical system ran on the CPU of the Colab machine; `costs.csv` says "Tesla T4" because it records the GPU of the machine. Flan-T5-small was trained a second time with the same recipe, because its first checkpoint had not been kept.
 
+**Variants of the classical system** (validation, each one trained again):
+
+<!-- widths: 7.0 2.0 2.0 2.0 4.0 -->
+| Variant | ROUGE-1 | ROUGE-2 | ROUGE-L | ROUGE-1 difference |
+|---|---|---|---|---|
+| Full system | 38.59 | 14.90 | 31.26 | |
+| Without rewriting | 32.92 | 10.68 | 26.53 | +5.67 [4.68, 6.69] |
+| Without learnt word statistics (salience, language model) | 37.25 | 14.18 | 30.42 | +1.34 [0.54, 2.14] |
+| With extra clause candidates (compression) | 38.02 | 14.52 | 30.83 | +0.56 [-0.02, 1.12] |
+| LexRank, 2 sentences (best textbook method) | 28.46 | 7.54 | 22.74 | |
+| LexRank, 2 sentences + our rewriting | 32.66 | 10.09 | 26.27 | |
+
 ### B. Models, datasets and licences
 - Dataset: DialogSum, `knkarthick/dialogsum`, CC BY-NC-SA 4.0 (dataset card). Chen, Y., Liu, Y., Chen, L., Zhang, Y. (2021). DialogSum: A Real-Life Scenario Dialogue Summarization Dataset. Findings of ACL.
 - `google/flan-t5-base` (Hugging Face Hub), Apache 2.0 (model card, checked 20 Dec 2026). Chung, H. W. et al. (2022). Scaling Instruction-Finetuned Language Models. arXiv:2210.11416.
@@ -215,8 +242,10 @@ For the final test, the classical system ran on the CPU of the Colab machine; `c
 - Libraries (version tested locally, licence in the package metadata): PyTorch 2.15.0 (BSD and others; Colab uses its own build), transformers 5.27.1, datasets 5.2.0, accelerate 1.16.0, sentencepiece 0.2.3, peft 0.22.0, rouge-score 0.1.2, sumy 0.15.0, nltk 3.10.4 (Apache 2.0); pandas 3.1.1, numpy 2.5.5, scikit-learn 1.9.1 (BSD); PyYAML 6.0.3, python-docx 1.2.0 (MIT); matplotlib 3.11.2 (PSF licence). Colab may use other versions.
 - VADER lexicon: Hutto, C., Gilbert, E. (2014). VADER: A Parsimonious Rule-based Model for Sentiment Analysis of Social Media Text. ICWSM.
 
-### C. How to reproduce
-Seed 42; the test set is all 500 dialogues (`outputs/test_subset_decision.json`).
+### C. Exact settings and how to reproduce
+- **Decision trees** (scikit-learn, histogram gradient boosting): 300 trees, learning rate 0.06, at most 31 leaves, at least 60 examples per leaf, L2 = 1.0. The first model learns from 199,993 sentences and the second from 272,702 candidate summaries, in 3 folds. The 3 models of each step are averaged.
+- **Qwen prompt** (`prompts/summarize.txt`): "You summarize short dialogues between two people. Write a summary of one to three sentences in the third person, in the style of the examples. Refer to the speakers with their tags exactly as written (#Person1#, #Person2#). Only use facts stated in the dialogue: do not add names, numbers or details that are not there. Output only the summary." The 3 examples are train_9913, train_1763 and train_377.
+- **Seed** 42; the test set is all 500 dialogues (`outputs/test_subset_decision.json`).
 ```
 python -m venv .venv && .venv\Scripts\Activate.ps1 && pip install -r requirements.txt
 python tests/test_smoke.py
@@ -229,10 +258,40 @@ python scripts/06_evaluate_all.py --split validation --ci
 ```
 The transformer runs are in the Colab notebooks (`notebooks/`); `T7_final_test.ipynb` reproduces the final test.
 
-### D. Validation results
-We used these numbers to make our choices. They are not test results, and they are lower partly because validation has only 1 reference per dialogue.
+### D. Detailed scores
+**Test set, with 95% confidence intervals:**
 
-| System | ROUGE-1 | ROUGE-2 | ROUGE-L | Avg. words |
+<!-- widths: 4.2 3.3 3.2 3.3 1.5 1.5 -->
+| System | ROUGE-1 | ROUGE-2 | ROUGE-L | Faith. | Words |
+|---|---|---|---|---|---|
+| Lead-1 | 27.32 [26.04, 28.57] | 8.14 [7.15, 9.07] | 24.01 [22.85, 25.13] | 1.00 | 12.1 |
+| Lead-2 | 32.15 [31.18, 33.09] | 9.86 [9.05, 10.74] | 25.35 [24.49, 26.17] | 1.00 | 26.2 |
+| First 23 words | 32.99 [32.08, 33.91] | 10.40 [9.60, 11.25] | 26.32 [25.44, 27.10] | 1.00 | 23.0 |
+| Constant summary | 29.83 [29.13, 30.55] | 4.17 [3.72, 4.62] | 22.00 [21.43, 22.58] | 1.00 | 21.0 |
+| **Classical system** | **40.85 [39.70, 41.93]** | **17.33 [16.26, 18.57]** | **33.64 [32.42, 34.81]** | 1.00 | 23.9 |
+| Flan-T5-base, zero-shot | 35.16 [33.95, 36.37] | 14.79 [13.69, 15.97] | 29.40 [28.20, 30.43] | 0.94 | 23.9 |
+| Flan-T5-small, fine-tuned | 50.06 [48.79, 51.34] | 25.08 [23.67, 26.58] | 42.07 [40.66, 43.37] | 0.98 | 22.8 |
+| **Flan-T5-base, fine-tuned (final system)** | **53.44 [52.31, 54.64]** | **28.42 [26.99, 29.89]** | **45.26 [43.86, 46.63]** | 0.97 | 22.4 |
+| Qwen2.5-1.5B-Instruct, zero-shot | 35.36 [34.36, 36.42] | 13.40 [12.44, 14.41] | 29.08 [28.11, 29.97] | 0.90 | 23.4 |
+| Qwen2.5-1.5B-Instruct, 3-shot | 40.39 [39.15, 41.62] | 16.85 [15.70, 18.03] | 34.08 [32.88, 35.19] | 0.93 | 17.0 |
+| Qwen2.5-0.5B-Instruct, 3-shot | 35.46 [34.41, 36.52] | 13.58 [12.58, 14.56] | 28.56 [27.49, 29.59] | 0.95 | 26.2 |
+| Human references | 59.61 | 34.11 | 51.84 | | |
+
+**Direct comparisons between two systems** (ROUGE-1, test set):
+
+<!-- widths: 8.4 3.6 5.0 -->
+| Comparison | Difference | 95% CI |
+|---|---|---|
+| Flan-T5-base final - classical | +12.59 | [11.14, 13.98] |
+| Flan-T5-base final - Flan-T5-small | +3.39 | [2.26, 4.48] |
+| Flan-T5-base final - Flan-T5-base zero-shot | +18.29 | [16.92, 19.67] |
+| Classical - first 23 words | +7.87 | [6.66, 8.97] |
+| Classical - Qwen2.5-1.5B, 3-shot | +0.47 | [-1.12, 1.93] |
+
+**Validation set.** We used these numbers to make our choices. They are not test results, and they are lower partly because validation has only 1 reference per dialogue.
+
+<!-- widths: 5.6 3.3 3.2 3.3 1.6 -->
+| System | ROUGE-1 | ROUGE-2 | ROUGE-L | Words |
 |---|---|---|---|---|
 | Lead-1 | 22.39 [21.25, 23.54] | 6.06 [5.26, 6.91] | 19.72 [18.72, 20.79] | 11.8 |
 | Lead-2 | 28.15 [27.24, 29.17] | 7.52 [6.77, 8.29] | 21.88 [21.06, 22.78] | 25.9 |
@@ -268,6 +327,7 @@ We changed one setting at a time around the default (4 beams, 60 tokens, no repe
 ### F. More examples
 **Test dialogues, one success and one failure for each other system:**
 
+<!-- widths: 3.2 2.0 6.8 5.0 -->
 | System | Dialogue | Summary | What we see |
 |---|---|---|---|
 | First 23 words | test_333, success | "#Person1#: I'm frustrated. We're supposed to do our assignment on the computer, but I have difficulty getting access to the computers in the" | The problem is said at once, but the text is cut |
@@ -287,7 +347,8 @@ Lead-1 and Lead-2 behave like the first 23 words. The constant sentence is the s
 
 **Validation dialogues** read during development:
 
-| System | Id | Output (shortened) | Comment |
+<!-- widths: 3.2 2.0 6.8 5.0 -->
+| System | Dialogue | Summary (shortened) | What we see |
 |---|---|---|---|
 | Lead-2 | dev_118, success | "#Person1#: This is 911. #Person2#: Send an ambulance fast! My husband is having a heart attack!" | The purpose is stated in the first two turns |
 | Lead-2 | dev_374, failure | "#Person1#: Hello, is this house keeper? #Person2#: Yes, Madam, may I help you?" | The call only starts here; the request (clean the room) comes later |
