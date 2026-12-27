@@ -1,0 +1,152 @@
+{
+  "split": "filtered_train",
+  "fingerprint": "f7f7ec281ca8d08f859483b0e3b64fd55bd27039da5a0f27dcce4f33504603f9",
+  "size": 12426,
+  "version": "3.3.2",
+  "threshold": 0.25,
+  "counts": {
+    "0.05": {
+      "positive": 5799,
+      "neutral": 4712,
+      "mixed": 1194,
+      "negative": 721
+    },
+    "0.25": {
+      "positive": 5834,
+      "neutral": 4773,
+      "mixed": 1125,
+      "negative": 694
+    },
+    "0.35": {
+      "positive": 6070,
+      "neutral": 4926,
+      "mixed": 861,
+      "negative": 569
+    },
+    "0.5": {
+      "neutral": 6820,
+      "positive": 4664,
+      "mixed": 423,
+      "negative": 519
+    }
+  },
+  "scoring_and_threshold_seconds": 3.359417099971324,
+  "examples": [
+    {
+      "id": "train_368",
+      "polarity": "mixed",
+      "evidence": [
+        {
+          "turn": 2,
+          "speaker": "#Person2#",
+          "clause": "Ben is not a bad man.",
+          "target_source": "subject",
+          "target_hint": "Ben",
+          "compound": 0.431,
+          "sign": "positive"
+        },
+        {
+          "turn": 3,
+          "speaker": "#Person1#",
+          "clause": "he disappointed us very much this time.",
+          "target_source": "previous_turn",
+          "target_hint": "But Ben is not a bad man. I know him from A to Z.",
+          "compound": -0.4767,
+          "sign": "negative"
+        }
+      ]
+    },
+    {
+      "id": "train_1287",
+      "polarity": "positive",
+      "evidence": [
+        {
+          "turn": 2,
+          "speaker": "#Person2#",
+          "clause": "I love it there.",
+          "target_source": "previous_turn",
+          "target_hint": "We were advised to have a holiday by the lake. What's your opinion?",
+          "compound": 0.6369,
+          "sign": "positive"
+        },
+        {
+          "turn": 4,
+          "speaker": "#Person2#",
+          "clause": "That's a good idea.",
+          "target_source": "previous_turn",
+          "target_hint": "But it is too far away. How about going to the mountains?",
+          "compound": 0.4404,
+          "sign": "positive"
+        }
+      ]
+    },
+    {
+      "id": "train_3128",
+      "polarity": "negative",
+      "evidence": [
+        {
+          "turn": 1,
+          "speaker": "#Person1#",
+          "clause": "Allan, I am really disappointed by your lack of effort on this project.",
+          "target_source": "object",
+          "target_hint": "your lack of effort on this project",
+          "compound": -0.6901,
+          "sign": "negative"
+        }
+      ]
+    },
+    {
+      "id": "train_4327",
+      "polarity": "positive",
+      "evidence": [
+        {
+          "turn": 2,
+          "speaker": "#Person2#",
+          "clause": "Oh, that sounds great!",
+          "target_source": "previous_turn",
+          "target_hint": "Would you like to have dinner with me tonight?",
+          "compound": 0.6588,
+          "sign": "positive"
+        },
+        {
+          "turn": 4,
+          "speaker": "#Person2#",
+          "clause": "that would be perfect.",
+          "target_source": "previous_turn",
+          "target_hint": "I'll pick you up at. . . say, 7, 30?",
+          "compound": 0.5719,
+          "sign": "positive"
+        }
+      ]
+    },
+    {
+      "id": "train_5437",
+      "polarity": "neutral",
+      "evidence": []
+    },
+    {
+      "id": "train_9213",
+      "polarity": "mixed",
+      "evidence": [
+        {
+          "turn": 2,
+          "speaker": "#Person2#",
+          "clause": "I don't like pictures of people who pose for the camera.",
+          "target_source": "object",
+          "target_hint": "pictures of people who pose for the camera",
+          "compound": -0.2755,
+          "sign": "negative"
+        },
+        {
+          "turn": 2,
+          "speaker": "#Person2#",
+          "clause": "I like people who are going about their daily business without being aware of the camera.",
+          "target_source": "object",
+          "target_hint": "people who are going about their daily business without being aware of the camera",
+          "compound": 0.3612,
+          "sign": "positive"
+        }
+      ]
+    }
+  ]
+}

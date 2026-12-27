@@ -1,0 +1,37 @@
+{
+  "lead2_s": 0.004484400153160095,
+  "vader_s": 0.6965639996342361,
+  "cpu": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+  "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+  "torch": "2.5.1",
+  "cuda": "12.1",
+  "transformers": "4.52.4",
+  "roberta_load_s": 21.53201759979129,
+  "roberta_s": 20.649849500041455,
+  "encoder_load_s": 7.935203700326383,
+  "sbert_index_s": 6.571611299645156,
+  "cache_hit": false,
+  "coverage": {
+    "limit": 128,
+    "content_limit": 126,
+    "max_content_tokens": 1021,
+    "over_limit": 615,
+    "chunks": 1808,
+    "covered_tokens": 167365,
+    "dropped_tokens": 0
+  },
+  "bm25_index_s": 0.17084750020876527,
+  "settings_with_anchor_load_s": 3.524971699807793,
+  "bm25_ms": {
+    "n": 30,
+    "median": 4.622949752956629,
+    "p95": 8.164864894933997
+  },
+  "sbert_ms": {
+    "n": 30,
+    "median": 37.151800002902746,
+    "p95": 46.50555993430314
+  },
+  "peak_gpu": 667246080,
+  "peak_process": 1692758016
+}

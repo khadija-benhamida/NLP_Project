@@ -1,0 +1,15 @@
+{
+  "minimum": 0.6,
+  "margin": 0.08,
+  "minimum_distinct_dialogues": 2,
+  "methods": [
+    "lexical",
+    "clause_only",
+    "semantic",
+    "hybrid"
+  ],
+  "selected": "hybrid",
+  "bank_hash": "be2c1afa81feeac2d15771adc3518b9e0adca20ad9ba86f8b0c5d6b77e087a32",
+  "spec_hash": "e359c75f1f93a0cfa5c590e527b5e4fba95344132bb40b1522a5a0e317907a1a",
+  "code_sha256": "5c0e4ba8fc11620a8c76596f00e32d7468a863fb26f1fdb8862205f5a80ebdca"
+}

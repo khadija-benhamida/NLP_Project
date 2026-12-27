@@ -1,0 +1,1255 @@
+{
+  "reference": "Two independent annotators on 30 dialogues, A alone on 50. Codex resolved the three conflicts using the guide and dialogue turns.",
+  "order": [
+    "positive",
+    "negative",
+    "neutral",
+    "mixed"
+  ],
+  "vader": {
+    "accuracy": 0.6,
+    "macro_f1": 0.5443353576248313,
+    "classes": {
+      "positive": {
+        "support": 31,
+        "precision": 0.5909090909090909,
+        "recall": 0.8387096774193549,
+        "f1": 0.6933333333333334
+      },
+      "negative": {
+        "support": 12,
+        "precision": 0.7142857142857143,
+        "recall": 0.4166666666666667,
+        "f1": 0.5263157894736842
+      },
+      "neutral": {
+        "support": 18,
+        "precision": 0.5909090909090909,
+        "recall": 0.7222222222222222,
+        "f1": 0.65
+      },
+      "mixed": {
+        "support": 19,
+        "precision": 0.5714285714285714,
+        "recall": 0.21052631578947367,
+        "f1": 0.3076923076923077
+      }
+    },
+    "matrix": [
+      [
+        26,
+        0,
+        5,
+        0
+      ],
+      [
+        2,
+        5,
+        2,
+        3
+      ],
+      [
+        4,
+        1,
+        13,
+        0
+      ],
+      [
+        12,
+        1,
+        2,
+        4
+      ]
+    ]
+  },
+  "roberta": {
+    "accuracy": 0.65,
+    "macro_f1": 0.5808143625307804,
+    "classes": {
+      "positive": {
+        "support": 31,
+        "precision": 0.7222222222222222,
+        "recall": 0.8387096774193549,
+        "f1": 0.7761194029850746
+      },
+      "negative": {
+        "support": 12,
+        "precision": 0.5333333333333333,
+        "recall": 0.6666666666666666,
+        "f1": 0.5925925925925926
+      },
+      "neutral": {
+        "support": 18,
+        "precision": 0.75,
+        "recall": 0.16666666666666666,
+        "f1": 0.2727272727272727
+      },
+      "mixed": {
+        "support": 19,
+        "precision": 0.6,
+        "recall": 0.7894736842105263,
+        "f1": 0.6818181818181818
+      }
+    },
+    "matrix": [
+      [
+        26,
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        8,
+        0,
+        4
+      ],
+      [
+        6,
+        7,
+        3,
+        2
+      ],
+      [
+        4,
+        0,
+        0,
+        15
+      ]
+    ]
+  },
+  "audit": [
+    {
+      "id": "test_237",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "mixed",
+      "turns": 11,
+      "A": "positive",
+      "B": "positive",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "dev_200",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "mixed",
+      "turns": 16,
+      "A": "mixed",
+      "B": "mixed",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "dev_120",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "mixed",
+      "turns": 12,
+      "A": "positive",
+      "B": "positive",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "test_331",
+      "reference": "positive",
+      "vader": "neutral",
+      "roberta": "positive",
+      "turns": 6,
+      "A": "positive",
+      "B": "neutral",
+      "origin": "AI-assisted adjudication"
+    },
+    {
+      "id": "dev_351",
+      "reference": "negative",
+      "vader": "negative",
+      "roberta": "negative",
+      "turns": 5,
+      "A": "negative",
+      "B": "negative",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "dev_323",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "neutral",
+      "turns": 9,
+      "A": "neutral",
+      "B": "neutral",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "dev_303",
+      "reference": "negative",
+      "vader": "negative",
+      "roberta": "mixed",
+      "turns": 14,
+      "A": "negative",
+      "B": "negative",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "dev_226",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "negative",
+      "turns": 14,
+      "A": "mixed",
+      "B": "neutral",
+      "origin": "AI-assisted adjudication"
+    },
+    {
+      "id": "test_327",
+      "reference": "negative",
+      "vader": "negative",
+      "roberta": "mixed",
+      "turns": 18,
+      "A": "negative",
+      "B": "negative",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "dev_192",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 7,
+      "A": "positive",
+      "B": "positive",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "test_271",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "mixed",
+      "turns": 11,
+      "A": "mixed",
+      "B": "mixed",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "test_330",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 13,
+      "A": "positive",
+      "B": "positive",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "test_470",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 6,
+      "A": "positive",
+      "B": "positive",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "test_150",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "negative",
+      "turns": 7,
+      "A": "neutral",
+      "B": "neutral",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "dev_179",
+      "reference": "negative",
+      "vader": "mixed",
+      "roberta": "mixed",
+      "turns": 10,
+      "A": "negative",
+      "B": "negative",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "test_192",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "mixed",
+      "turns": 9,
+      "A": "positive",
+      "B": "positive",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "dev_488",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 9,
+      "A": "positive",
+      "B": "positive",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "dev_127",
+      "reference": "negative",
+      "vader": "mixed",
+      "roberta": "mixed",
+      "turns": 14,
+      "A": "negative",
+      "B": "negative",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "dev_125",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "mixed",
+      "turns": 15,
+      "A": "mixed",
+      "B": "mixed",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "dev_184",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 7,
+      "A": "positive",
+      "B": "positive",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "dev_3",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "mixed",
+      "turns": 13,
+      "A": "mixed",
+      "B": "negative",
+      "origin": "AI-assisted adjudication"
+    },
+    {
+      "id": "dev_312",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 9,
+      "A": "positive",
+      "B": "positive",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "test_113",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "mixed",
+      "turns": 14,
+      "A": "mixed",
+      "B": "mixed",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "test_202",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "negative",
+      "turns": 6,
+      "A": "neutral",
+      "B": "neutral",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "dev_122",
+      "reference": "mixed",
+      "vader": "mixed",
+      "roberta": "mixed",
+      "turns": 13,
+      "A": "mixed",
+      "B": "mixed",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "test_165",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "negative",
+      "turns": 4,
+      "A": "neutral",
+      "B": "neutral",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "dev_281",
+      "reference": "positive",
+      "vader": "neutral",
+      "roberta": "positive",
+      "turns": 2,
+      "A": "positive",
+      "B": "positive",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "test_308",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 5,
+      "A": "positive",
+      "B": "positive",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "test_247",
+      "reference": "negative",
+      "vader": "negative",
+      "roberta": "negative",
+      "turns": 9,
+      "A": "negative",
+      "B": "negative",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "test_295",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 13,
+      "A": "positive",
+      "B": "positive",
+      "origin": "A and B agree"
+    },
+    {
+      "id": "dev_485",
+      "reference": "neutral",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 16,
+      "A": "neutral",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_300",
+      "reference": "positive",
+      "vader": "neutral",
+      "roberta": "neutral",
+      "turns": 8,
+      "A": "positive",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_62",
+      "reference": "negative",
+      "vader": "positive",
+      "roberta": "negative",
+      "turns": 12,
+      "A": "negative",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_191",
+      "reference": "negative",
+      "vader": "negative",
+      "roberta": "negative",
+      "turns": 10,
+      "A": "negative",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_354",
+      "reference": "mixed",
+      "vader": "neutral",
+      "roberta": "mixed",
+      "turns": 6,
+      "A": "mixed",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_394",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 9,
+      "A": "mixed",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_45",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 8,
+      "A": "positive",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_103",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 7,
+      "A": "positive",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_348",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 6,
+      "A": "positive",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_391",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 11,
+      "A": "mixed",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_245",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "mixed",
+      "turns": 8,
+      "A": "neutral",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_291",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "positive",
+      "turns": 4,
+      "A": "neutral",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_411",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 7,
+      "A": "positive",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_241",
+      "reference": "negative",
+      "vader": "neutral",
+      "roberta": "negative",
+      "turns": 16,
+      "A": "negative",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_297",
+      "reference": "mixed",
+      "vader": "mixed",
+      "roberta": "mixed",
+      "turns": 8,
+      "A": "mixed",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_81",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "negative",
+      "turns": 5,
+      "A": "neutral",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_351",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "mixed",
+      "turns": 6,
+      "A": "neutral",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_408",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 9,
+      "A": "positive",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_183",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 25,
+      "A": "positive",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_449",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 8,
+      "A": "positive",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_188",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "neutral",
+      "turns": 8,
+      "A": "neutral",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_429",
+      "reference": "positive",
+      "vader": "neutral",
+      "roberta": "positive",
+      "turns": 14,
+      "A": "positive",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_429",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 4,
+      "A": "mixed",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_415",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 8,
+      "A": "positive",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_204",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 12,
+      "A": "positive",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_341",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "negative",
+      "turns": 12,
+      "A": "neutral",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_392",
+      "reference": "negative",
+      "vader": "mixed",
+      "roberta": "negative",
+      "turns": 7,
+      "A": "negative",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_138",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 14,
+      "A": "positive",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_320",
+      "reference": "neutral",
+      "vader": "negative",
+      "roberta": "negative",
+      "turns": 12,
+      "A": "neutral",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_72",
+      "reference": "neutral",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 14,
+      "A": "neutral",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_142",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "mixed",
+      "turns": 13,
+      "A": "mixed",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_212",
+      "reference": "negative",
+      "vader": "neutral",
+      "roberta": "negative",
+      "turns": 7,
+      "A": "negative",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_96",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "positive",
+      "turns": 7,
+      "A": "neutral",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_499",
+      "reference": "mixed",
+      "vader": "mixed",
+      "roberta": "mixed",
+      "turns": 8,
+      "A": "mixed",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_447",
+      "reference": "positive",
+      "vader": "neutral",
+      "roberta": "mixed",
+      "turns": 6,
+      "A": "positive",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_170",
+      "reference": "neutral",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 12,
+      "A": "neutral",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_157",
+      "reference": "negative",
+      "vader": "positive",
+      "roberta": "negative",
+      "turns": 6,
+      "A": "negative",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_369",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 7,
+      "A": "positive",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_412",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "mixed",
+      "turns": 16,
+      "A": "mixed",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_227",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "mixed",
+      "turns": 9,
+      "A": "mixed",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_218",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 9,
+      "A": "positive",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_464",
+      "reference": "mixed",
+      "vader": "negative",
+      "roberta": "mixed",
+      "turns": 18,
+      "A": "mixed",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_442",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 9,
+      "A": "mixed",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_431",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 10,
+      "A": "positive",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_180",
+      "reference": "mixed",
+      "vader": "mixed",
+      "roberta": "mixed",
+      "turns": 8,
+      "A": "mixed",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_275",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "neutral",
+      "turns": 9,
+      "A": "neutral",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_298",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 17,
+      "A": "positive",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_162",
+      "reference": "mixed",
+      "vader": "neutral",
+      "roberta": "mixed",
+      "turns": 8,
+      "A": "mixed",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "dev_14",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 12,
+      "A": "positive",
+      "B": null,
+      "origin": "A only"
+    },
+    {
+      "id": "test_258",
+      "reference": "neutral",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 8,
+      "A": "neutral",
+      "B": null,
+      "origin": "A only"
+    }
+  ],
+  "bm25": {
+    "rows": [
+      {
+        "q": 1,
+        "hits": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "p5": 0.6,
+        "p10": 0.4
+      },
+      {
+        "q": 2,
+        "hits": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "p5": 0.4,
+        "p10": 0.2
+      },
+      {
+        "q": 3,
+        "hits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "p5": 0.0,
+        "p10": 0.0
+      },
+      {
+        "q": 4,
+        "hits": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "p5": 0.4,
+        "p10": 0.4
+      },
+      {
+        "q": 5,
+        "hits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "p5": 1.0,
+        "p10": 1.0
+      },
+      {
+        "q": 6,
+        "hits": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "p5": 0.2,
+        "p10": 0.3
+      }
+    ],
+    "p5": 0.43333333333333335,
+    "p10": 0.38333333333333336
+  },
+  "sbert": {
+    "rows": [
+      {
+        "q": 1,
+        "hits": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "p5": 0.6,
+        "p10": 0.7
+      },
+      {
+        "q": 2,
+        "hits": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "p5": 0.6,
+        "p10": 0.7
+      },
+      {
+        "q": 3,
+        "hits": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "p5": 0.8,
+        "p10": 0.8
+      },
+      {
+        "q": 4,
+        "hits": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "p5": 0.2,
+        "p10": 0.4
+      },
+      {
+        "q": 5,
+        "hits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "p5": 1.0,
+        "p10": 1.0
+      },
+      {
+        "q": 6,
+        "hits": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "p5": 0.6,
+        "p10": 0.6
+      }
+    ],
+    "p5": 0.6333333333333333,
+    "p10": 0.7
+  },
+  "classifier_agreement": {
+    "n": 80,
+    "observed": 0.5625,
+    "kappa": 0.37050359712230213
+  },
+  "inputs": [
+    {
+      "file": "blind_A.xlsx",
+      "sha256": "3496d5e9e9a721f0353deaae23f6b7004cce2703f5761733292b045a7525c1dd",
+      "rows": 80,
+      "uncertain": 26
+    },
+    {
+      "file": "blind_B.xlsx",
+      "sha256": "a04561de139c7967637d25927f7c763e6f25f2528ad094a7e2eb974f373997f0",
+      "rows": 30,
+      "uncertain": 7
+    },
+    {
+      "file": "blind_relevance.xlsx",
+      "sha256": "d11fc4f1ba39ca16f336d294a9cbdfe578726618b831548fb4887d7d7660a9b5",
+      "rows": 101,
+      "uncertain": 36
+    },
+    {
+      "file": "adjudication.json",
+      "sha256": "da0a16623c516558a781c86a1c56682d6ff409f2738176143cc01e1798db55e8"
+    }
+  ],
+  "inter_annotator_agreement": {
+    "n": 30,
+    "observed": 0.9,
+    "kappa": 0.8600311041990669,
+    "conflicts": [
+      [
+        "test_331",
+        "positive",
+        "neutral"
+      ],
+      [
+        "dev_226",
+        "mixed",
+        "neutral"
+      ],
+      [
+        "dev_3",
+        "mixed",
+        "negative"
+      ]
+    ]
+  },
+  "distribution": {
+    "positive": 31,
+    "mixed": 19,
+    "negative": 12,
+    "neutral": 18
+  },
+  "changed_from_A": [
+    "dev_226"
+  ],
+  "adjudication": {
+    "test_331": {
+      "A": "positive",
+      "B": "neutral",
+      "label": "positive",
+      "evidence": [
+        [
+          6,
+          "#Person2#",
+          "As it's the safest way."
+        ]
+      ],
+      "reason": "Person2 recommends registered mail for the watch and explicitly ranks it highest for safety. The price comparison in turn 2 alone would be factual. The recommendation and the safety judgment together support a favorable opinion."
+    },
+    "dev_226": {
+      "A": "mixed",
+      "B": "neutral",
+      "label": "neutral",
+      "evidence": [
+        [
+          7,
+          "#Person1#",
+          "Your light cardboard box won't do."
+        ],
+        [
+          10,
+          "#Person2#",
+          "Is it all right this time?"
+        ],
+        [
+          11,
+          "#Person1#",
+          "Yes."
+        ]
+      ],
+      "reason": "The clerk explains a packing requirement for fragile vases. Rejecting the first box and confirming that the replacement meets the rule are procedural decisions. Neither turn expresses a complaint or praise."
+    },
+    "dev_3": {
+      "A": "mixed",
+      "B": "negative",
+      "label": "mixed",
+      "evidence": [
+        [
+          4,
+          "#Person2#",
+          "Are you stupid?"
+        ],
+        [
+          13,
+          "#Person1#",
+          "Wow. Sounds fantastic!"
+        ]
+      ],
+      "reason": "Person2 insults Person1. Person1 later reacts to the alien story with apparent enthusiasm. Disbelief is plausible, but the exclamations support a favorable reading and there is no clear sarcasm cue. Both speakers and both targets count."
+    }
+  }
+}

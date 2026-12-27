@@ -1,0 +1,296 @@
+{
+  "source": "AI-assisted exploratory review of frozen outputs",
+  "rubric": "Require the stated sign and specific target in context. Exclude unclear. A recurring claim needs two distinct supported texts. No exhaustive recall labels.",
+  "methods": {
+    "lexical": {
+      "total": 12,
+      "with_reason": 1,
+      "groups": 1,
+      "citations": 2,
+      "contextual": 0,
+      "median_ms": 7.25260004401207,
+      "repeats": 3,
+      "supported_groups": 0,
+      "supported_runs": 0,
+      "yes": 1,
+      "unclear": 1,
+      "exact": 0
+    },
+    "clause_only": {
+      "total": 12,
+      "with_reason": 4,
+      "groups": 5,
+      "citations": 12,
+      "contextual": 0,
+      "median_ms": 6.722349673509598,
+      "repeats": 3,
+      "yes": 9,
+      "exact": 3,
+      "supported_groups": 3,
+      "supported_runs": 3,
+      "unclear": 2,
+      "no": 1
+    },
+    "semantic": {
+      "total": 12,
+      "with_reason": 4,
+      "groups": 5,
+      "citations": 15,
+      "contextual": 3,
+      "median_ms": 7.748799864202738,
+      "repeats": 3,
+      "yes": 11,
+      "exact": 3,
+      "supported_groups": 4,
+      "supported_runs": 3,
+      "unclear": 2,
+      "no": 2
+    },
+    "hybrid": {
+      "total": 12,
+      "with_reason": 5,
+      "groups": 7,
+      "citations": 20,
+      "contextual": 3,
+      "median_ms": 7.69979995675385,
+      "repeats": 3,
+      "yes": 11,
+      "exact": 1,
+      "supported_groups": 3,
+      "supported_runs": 2,
+      "unclear": 3,
+      "no": 6
+    }
+  },
+  "review": [
+    {
+      "extractor": "lexical",
+      "ranking": "bm25",
+      "qid": 4,
+      "sign": "positive",
+      "reason": "appealing appearance",
+      "automatic": 2,
+      "supported_ids": [
+        "test_298"
+      ],
+      "recurring": false
+    },
+    {
+      "extractor": "clause_only",
+      "ranking": "bm25",
+      "qid": 1,
+      "sign": "positive",
+      "reason": "food or taste",
+      "automatic": 3,
+      "supported_ids": [
+        "dev_479",
+        "test_294",
+        "test_480"
+      ],
+      "recurring": true
+    },
+    {
+      "extractor": "clause_only",
+      "ranking": "bm25",
+      "qid": 4,
+      "sign": "positive",
+      "reason": "enjoyable experiences",
+      "automatic": 3,
+      "supported_ids": [
+        "test_298"
+      ],
+      "recurring": false
+    },
+    {
+      "extractor": "clause_only",
+      "ranking": "sbert",
+      "qid": 1,
+      "sign": "positive",
+      "reason": "food or taste",
+      "automatic": 2,
+      "supported_ids": [
+        "dev_457",
+        "test_330"
+      ],
+      "recurring": true
+    },
+    {
+      "extractor": "clause_only",
+      "ranking": "sbert",
+      "qid": 6,
+      "sign": "positive",
+      "reason": "appealing style or appearance",
+      "automatic": 2,
+      "supported_ids": [
+        "dev_380",
+        "test_342"
+      ],
+      "recurring": true
+    },
+    {
+      "extractor": "clause_only",
+      "ranking": "sbert",
+      "qid": 6,
+      "sign": "negative",
+      "reason": "high cost",
+      "automatic": 2,
+      "supported_ids": [
+        "dev_185"
+      ],
+      "recurring": false
+    },
+    {
+      "extractor": "semantic",
+      "ranking": "bm25",
+      "qid": 1,
+      "sign": "positive",
+      "reason": "food or taste",
+      "automatic": 3,
+      "supported_ids": [
+        "dev_479",
+        "test_294",
+        "test_480"
+      ],
+      "recurring": true
+    },
+    {
+      "extractor": "semantic",
+      "ranking": "bm25",
+      "qid": 4,
+      "sign": "positive",
+      "reason": "enjoyable experiences",
+      "automatic": 3,
+      "supported_ids": [
+        "test_298"
+      ],
+      "recurring": false
+    },
+    {
+      "extractor": "semantic",
+      "ranking": "sbert",
+      "qid": 1,
+      "sign": "positive",
+      "reason": "food or taste",
+      "automatic": 2,
+      "supported_ids": [
+        "dev_457",
+        "test_330"
+      ],
+      "recurring": true
+    },
+    {
+      "extractor": "semantic",
+      "ranking": "sbert",
+      "qid": 6,
+      "sign": "positive",
+      "reason": "appealing style or appearance",
+      "automatic": 3,
+      "supported_ids": [
+        "dev_185",
+        "dev_380",
+        "test_342"
+      ],
+      "recurring": true
+    },
+    {
+      "extractor": "semantic",
+      "ranking": "sbert",
+      "qid": 6,
+      "sign": "negative",
+      "reason": "high cost",
+      "automatic": 4,
+      "supported_ids": [
+        "dev_185",
+        "test_342"
+      ],
+      "recurring": true
+    },
+    {
+      "extractor": "hybrid",
+      "ranking": "bm25",
+      "qid": 1,
+      "sign": "positive",
+      "reason": "food or taste",
+      "automatic": 3,
+      "supported_ids": [
+        "dev_479",
+        "test_294",
+        "test_480"
+      ],
+      "recurring": true
+    },
+    {
+      "extractor": "hybrid",
+      "ranking": "bm25",
+      "qid": 4,
+      "sign": "positive",
+      "reason": "enjoyment or excitement",
+      "automatic": 3,
+      "supported_ids": [
+        "test_298"
+      ],
+      "recurring": false
+    },
+    {
+      "extractor": "hybrid",
+      "ranking": "bm25",
+      "qid": 4,
+      "sign": "positive",
+      "reason": "appealing style or appearance",
+      "automatic": 2,
+      "supported_ids": [
+        "test_298"
+      ],
+      "recurring": false
+    },
+    {
+      "extractor": "hybrid",
+      "ranking": "bm25",
+      "qid": 6,
+      "sign": "positive",
+      "reason": "appealing style or appearance",
+      "automatic": 2,
+      "supported_ids": [],
+      "recurring": false
+    },
+    {
+      "extractor": "hybrid",
+      "ranking": "sbert",
+      "qid": 1,
+      "sign": "positive",
+      "reason": "food or taste",
+      "automatic": 2,
+      "supported_ids": [
+        "dev_457"
+      ],
+      "recurring": false
+    },
+    {
+      "extractor": "hybrid",
+      "ranking": "sbert",
+      "qid": 6,
+      "sign": "positive",
+      "reason": "appealing style or appearance",
+      "automatic": 4,
+      "supported_ids": [
+        "dev_185",
+        "dev_380",
+        "test_342"
+      ],
+      "recurring": true
+    },
+    {
+      "extractor": "hybrid",
+      "ranking": "sbert",
+      "qid": 6,
+      "sign": "negative",
+      "reason": "high cost",
+      "automatic": 4,
+      "supported_ids": [
+        "dev_185",
+        "test_342"
+      ],
+      "recurring": true
+    }
+  ]
+}

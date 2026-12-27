@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "status": "frozen before setting classification",
+  "basis": "Exploratory AI-only training references, no human validation",
+  "vader": {"mode": "baseline", "thresholds": [0.25, 0.35], "active": "abs(compound) >= 0.25"},
+  "transformer": {"mode": "strict", "thresholds": [0.5, 0.7], "active": "signed probability > 0.70"},
+  "aggregation": "Both direct signs imply mixed. No sign implies neutral. Otherwise keep the only sign."
+}

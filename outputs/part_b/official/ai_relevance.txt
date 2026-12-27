@@ -1,0 +1,101 @@
+1 4 Cold medication and rest recommended
+0 4 Insurance application rather than employment
+0 11 Music teacher interview, also criticizes loud music
+0 4 Retrospective illness story without ordering or service
+1 4 Enjoyed picnic and outdoor games
+1 7 Interview asks for work qualifications
+1 3 Deli sandwich delivery order
+1 2 Hotel dates and rate, routine acceptance
+0 8 General discussion of ordering customs, no active order
+1 4 Factual hotel availability inquiry
+1 2 Keep room despite flight delay
+1 3 Concrete dinner order
+0 25 Family diet dispute, no retail interaction
+0 5 Waste treatment rather than medical treatment
+0 2 Study fatigue alongside music preference, mixed
+0 3 Workplace mistreatment
+0 4 Farewell only
+0 6 Bargain hunting praised, no clear adverse evaluation
+0 1 Conference administration dominates and hotel preference is reported
+1 4 Football viewing preference, no adverse appraisal
+1 3 Beach walks and swimming welcomed
+0 7 Restaurant selection and table booking only
+0 8 Current jobs rather than applying
+1 8 Concrete application preparation workshops
+1 2 Flight booking and price choice
+0 9 Rental procedure without favorable evaluation
+0 4 Social goodbye
+1 5,9 Heavy pan rejected, replacement praised
+1 3 Applying to computer center
+1 6 Train ticket purchase
+1 2 Prescribed medication dosing
+1 10,12 Discomfort versus better replacement
+1 3 Antibiotics prescribed
+1 9 Mild approval during golf instruction
+0 2 Billing and insurance only
+0 3 Wedding party plans
+0 4 Meal suggestion
+1 6,8 Skirt praised but price condemned
+0 11 Paper cuts endorsed without adverse judgment
+1 1,8,9 Purchase planning, attractive fish but unsuitable container and cost concerns
+1 11 Sandwich and soup ordered
+1 4 Inpatient ulcer treatment follow-up
+1 1 Interview closing and hiring decision
+1 10 Seeking ear treatment
+1 7 Seeking urgent medication
+1 2 Vacancy inquiry and application
+0 5 Party compliments rather than a hobby
+1 1,2 Picnic and walking plan welcomed
+1 4,5 Photography hobby praised
+1 4 Restaurant explains dishes and ordering hours
+1 7 Online application instructions
+1 3 Taxi destination and practical instructions
+0 8 Insurance benefit without patient care
+0 4 Parking and directions only
+1 7 Tests offered during physical
+1 8 Dessert order
+0 4 Research career, no treatment episode
+0 3 Travel itinerary dominates over recreational activity
+0 1 Office message taking rather than arranging travel
+1 13 Interview, resume and decision
+1 8 Dessert order same as other ID
+0 8 Salon performance, not recruitment
+1 6 Specific waiter recommendation of baked fish
+1 4,6,8 Shirt colors and fit judged both ways
+0 4,8 Dance disliked despite tennis enthusiasm
+1 6 Hotel bill logistics
+0 1 Unemployment eligibility only
+1 2 Flight reservation without evaluative commentary
+0 10 Informal stress coping, no care sought
+1 8,16 High price criticized and tie praised
+1 1 Interview decision pending
+1 2 Steak order
+0 2 Online shopping praised, lack of payment knowledge factual
+1 3,9 Enthusiasm for watching football
+1 10,16 Shoes good value but perfume costly
+0 1 Clinic directions only
+1 4,18 Grocery receipt review, excessive purchases but steaks appreciated
+1 1 Manager application
+1 6,7 Travel route and cost, routine acceptance
+1 5,7 Favorite store and inadequate shoe size during exchange planning
+1 2,10 Flight booking with routine acceptance
+0 4,7 Vacation itinerary rather than a sport or hobby
+0 2,5,6 Benefits of a job already obtained, no application process
+1 1,2 Scheduling an interview with the manager
+1 3,7 Shirt admired on display but disliked when worn
+0 8,12 Negative product complaint without substantive praise
+1 5,6 Seafood recommendation and order
+0 4,6 Reported preferences and gender debate, no personal endorsement of a hobby
+1 3,6 Taxi destination and duration without judgment
+1 7,8 Actual restaurant order
+0 5,6 College admissions screening rather than recreational setting
+1 5,6,7 Shop advises against modification while customer praises bike during trade discussions
+1 4,7 Agreement on dishes and wine
+0 2,4 Reservation and seating only
+0 1,10 Hypothetical job loss and finances without application
+0 1,5 General job seeking while borrowing money, no specific application
+1 3,4,7 Seeking dental examination for pain
+0 1,6 Celebrity lifestyle debate, no shopping interaction
+0 1,2 Directions only
+0 5,8 Cultural debate rather than ordering a meal
+1 3,4 Baggage fee and label request without judgment

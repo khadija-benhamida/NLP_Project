@@ -1,0 +1,1194 @@
+[
+  {
+    "id": "train_40",
+    "turn": 6,
+    "sign": "positive",
+    "context": false,
+    "name": "good value",
+    "text": "That's really a bargain."
+  },
+  {
+    "id": "train_94",
+    "turn": 5,
+    "sign": "positive",
+    "context": false,
+    "name": "good value",
+    "text": "That sounds like a good deal."
+  },
+  {
+    "id": "train_149",
+    "turn": 3,
+    "sign": "positive",
+    "context": false,
+    "name": "good value",
+    "text": "At 45 dollars for three days, it is a good deal."
+  },
+  {
+    "id": "train_178",
+    "turn": 11,
+    "sign": "positive",
+    "context": false,
+    "name": "good value",
+    "text": "It's very cheap."
+  },
+  {
+    "id": "train_210",
+    "turn": 11,
+    "sign": "positive",
+    "context": false,
+    "name": "good value",
+    "text": "Probably good prices."
+  },
+  {
+    "id": "train_647",
+    "turn": 10,
+    "sign": "positive",
+    "context": false,
+    "name": "good value",
+    "text": "The rent is very cheap."
+  },
+  {
+    "id": "train_17",
+    "turn": 1,
+    "sign": "positive",
+    "context": false,
+    "name": "appealing style or appearance",
+    "text": "They're beautiful!"
+  },
+  {
+    "id": "train_31",
+    "turn": 7,
+    "sign": "positive",
+    "context": false,
+    "name": "appealing style or appearance",
+    "text": "Well, the brown one is beautiful indeed"
+  },
+  {
+    "id": "train_40",
+    "turn": 2,
+    "sign": "positive",
+    "context": false,
+    "name": "appealing style or appearance",
+    "text": "You look really great in it."
+  },
+  {
+    "id": "train_179",
+    "turn": 10,
+    "sign": "positive",
+    "context": false,
+    "name": "appealing style or appearance",
+    "text": "They look nice."
+  },
+  {
+    "id": "train_451",
+    "turn": 10,
+    "sign": "positive",
+    "context": false,
+    "name": "appealing style or appearance",
+    "text": "They're cute."
+  },
+  {
+    "id": "train_528",
+    "turn": 4,
+    "sign": "positive",
+    "context": false,
+    "name": "appealing style or appearance",
+    "text": "I like this style."
+  },
+  {
+    "id": "train_529",
+    "turn": 2,
+    "sign": "positive",
+    "context": false,
+    "name": "appealing style or appearance",
+    "text": "I like the colour very much."
+  },
+  {
+    "id": "train_104",
+    "turn": 4,
+    "sign": "positive",
+    "context": false,
+    "name": "appealing style or appearance",
+    "text": "Wow, it is so beautiful."
+  },
+  {
+    "id": "train_342",
+    "turn": 2,
+    "sign": "positive",
+    "context": false,
+    "name": "good fit or comfort",
+    "text": "They fit me well and I like the style"
+  },
+  {
+    "id": "train_160",
+    "turn": 5,
+    "sign": "positive",
+    "context": false,
+    "name": "good fit or comfort",
+    "text": "Try this new couch, it is so comfortable."
+  },
+  {
+    "id": "train_195",
+    "turn": 5,
+    "sign": "positive",
+    "context": false,
+    "name": "good fit or comfort",
+    "text": "It is our warmest coat and it is also fashionable and very comfortable."
+  },
+  {
+    "id": "train_2245",
+    "turn": 4,
+    "sign": "positive",
+    "context": false,
+    "name": "good fit or comfort",
+    "text": "Our place's so comfortable and warm."
+  },
+  {
+    "id": "train_108",
+    "turn": 4,
+    "sign": "positive",
+    "context": false,
+    "name": "enjoyment of sports or outdoor activities",
+    "text": "I love hiking because you can really get in touch with nature."
+  },
+  {
+    "id": "train_224",
+    "turn": 2,
+    "sign": "positive",
+    "context": false,
+    "name": "enjoyment of sports or outdoor activities",
+    "text": "I love playing badminton, table tennis and computer games."
+  },
+  {
+    "id": "train_241",
+    "turn": 5,
+    "sign": "positive",
+    "context": false,
+    "name": "enjoyment of sports or outdoor activities",
+    "text": "I like sports."
+  },
+  {
+    "id": "train_1165",
+    "turn": 4,
+    "sign": "positive",
+    "context": false,
+    "name": "enjoyment of sports or outdoor activities",
+    "text": "I like playing basketball."
+  },
+  {
+    "id": "train_1372",
+    "turn": 2,
+    "sign": "positive",
+    "context": false,
+    "name": "enjoyment of sports or outdoor activities",
+    "text": "I love football!"
+  },
+  {
+    "id": "train_1564",
+    "turn": 3,
+    "sign": "positive",
+    "context": false,
+    "name": "enjoyment of sports or outdoor activities",
+    "text": "I like swimming and skating."
+  },
+  {
+    "id": "train_2158",
+    "turn": 4,
+    "sign": "positive",
+    "context": false,
+    "name": "enjoyment of sports or outdoor activities",
+    "text": "I love winter sports very much, such as skiing and snowboarding."
+  },
+  {
+    "id": "train_14",
+    "turn": 2,
+    "sign": "positive",
+    "context": false,
+    "name": "enjoyment of music, dance or film",
+    "text": "I like music that has a fast beat and is lively, like dance music."
+  },
+  {
+    "id": "train_64",
+    "turn": 6,
+    "sign": "positive",
+    "context": false,
+    "name": "enjoyment of music, dance or film",
+    "text": "I like the slow dance."
+  },
+  {
+    "id": "train_105",
+    "turn": 2,
+    "sign": "positive",
+    "context": false,
+    "name": "enjoyment of music, dance or film",
+    "text": "I love to dance the fast music."
+  },
+  {
+    "id": "train_175",
+    "turn": 7,
+    "sign": "positive",
+    "context": false,
+    "name": "enjoyment of music, dance or film",
+    "text": "Besides, I like movies with a happy ending best."
+  },
+  {
+    "id": "train_352",
+    "turn": 3,
+    "sign": "positive",
+    "context": false,
+    "name": "enjoyment of music, dance or film",
+    "text": "Yeah, I love horror movies."
+  },
+  {
+    "id": "train_426",
+    "turn": 2,
+    "sign": "positive",
+    "context": false,
+    "name": "enjoyment of music, dance or film",
+    "text": "Well, I like music."
+  },
+  {
+    "id": "train_37",
+    "turn": 2,
+    "sign": "positive",
+    "context": false,
+    "name": "enjoyable experiences",
+    "text": "We had a great time."
+  },
+  {
+    "id": "train_89",
+    "turn": 1,
+    "sign": "positive",
+    "context": false,
+    "name": "enjoyable experiences",
+    "text": "I enjoyed it very much."
+  },
+  {
+    "id": "train_134",
+    "turn": 4,
+    "sign": "positive",
+    "context": false,
+    "name": "enjoyable experiences",
+    "text": "I made good use of this long vacation and enjoyed myself."
+  },
+  {
+    "id": "train_39",
+    "turn": 7,
+    "sign": "positive",
+    "context": false,
+    "name": "food or taste",
+    "text": "it's delicious!"
+  },
+  {
+    "id": "train_530",
+    "turn": 1,
+    "sign": "positive",
+    "context": false,
+    "name": "food or taste",
+    "text": "It looks delicious."
+  },
+  {
+    "id": "train_597",
+    "turn": 6,
+    "sign": "positive",
+    "context": false,
+    "name": "food or taste",
+    "text": "Well, the avocado sandwich is delicious, and it's the healthiest thing on the menu."
+  },
+  {
+    "id": "train_783",
+    "turn": 6,
+    "sign": "positive",
+    "context": false,
+    "name": "food or taste",
+    "text": "And the seafood is tastier!"
+  },
+  {
+    "id": "train_934",
+    "turn": 2,
+    "sign": "positive",
+    "context": false,
+    "name": "food or taste",
+    "text": "It tastes great"
+  },
+  {
+    "id": "train_1048",
+    "turn": 11,
+    "sign": "positive",
+    "context": false,
+    "name": "food or taste",
+    "text": "That was a great lunch , the food was good"
+  },
+  {
+    "id": "train_1437",
+    "turn": 14,
+    "sign": "positive",
+    "context": false,
+    "name": "food or taste",
+    "text": "I especially liked the food."
+  },
+  {
+    "id": "train_7",
+    "turn": 14,
+    "sign": "positive",
+    "context": false,
+    "name": "helpful people or good service",
+    "text": "You have been very helpful."
+  },
+  {
+    "id": "train_318",
+    "turn": 14,
+    "sign": "positive",
+    "context": false,
+    "name": "helpful people or good service",
+    "text": "Your service is wonderful."
+  },
+  {
+    "id": "train_675",
+    "turn": 6,
+    "sign": "positive",
+    "context": false,
+    "name": "helpful people or good service",
+    "text": "People here are very friendly."
+  },
+  {
+    "id": "train_1402",
+    "turn": 2,
+    "sign": "positive",
+    "context": false,
+    "name": "helpful people or good service",
+    "text": "It sounds like an excellent service."
+  },
+  {
+    "id": "train_3649",
+    "turn": 6,
+    "sign": "positive",
+    "context": false,
+    "name": "helpful people or good service",
+    "text": "One day I found that she was very friendly and helpful."
+  },
+  {
+    "id": "train_195",
+    "turn": 3,
+    "sign": "positive",
+    "context": false,
+    "name": "product quality",
+    "text": "It's made of very high quality wool."
+  },
+  {
+    "id": "train_210",
+    "turn": 16,
+    "sign": "positive",
+    "context": false,
+    "name": "product quality",
+    "text": "their quality is usually decent."
+  },
+  {
+    "id": "train_296",
+    "turn": 12,
+    "sign": "positive",
+    "context": false,
+    "name": "product quality",
+    "text": "The quality is fantastic."
+  },
+  {
+    "id": "train_27",
+    "turn": 3,
+    "sign": "positive",
+    "context": false,
+    "name": "work or career prospects",
+    "text": "And it also gives me the opportunity of promotion."
+  },
+  {
+    "id": "train_127",
+    "turn": 6,
+    "sign": "positive",
+    "context": false,
+    "name": "work or career prospects",
+    "text": "It sounds like a great chance to get some experience."
+  },
+  {
+    "id": "train_154",
+    "turn": 2,
+    "sign": "positive",
+    "context": false,
+    "name": "work or career prospects",
+    "text": "It's an amazing growth opportunity!"
+  },
+  {
+    "id": "train_166",
+    "turn": 5,
+    "sign": "positive",
+    "context": false,
+    "name": "work or career prospects",
+    "text": "That must be a very interesting job."
+  },
+  {
+    "id": "train_632",
+    "turn": 2,
+    "sign": "positive",
+    "context": false,
+    "name": "work or career prospects",
+    "text": "Well, I've really enjoyed my work at Ray Stones."
+  },
+  {
+    "id": "train_1614",
+    "turn": 13,
+    "sign": "positive",
+    "context": false,
+    "name": "work or career prospects",
+    "text": "It's an interesting job, and your company is one of the best known."
+  },
+  {
+    "id": "train_418",
+    "turn": 6,
+    "sign": "positive",
+    "context": false,
+    "name": "candidate qualifications",
+    "text": "Actually, I think Logan is the best candidate."
+  },
+  {
+    "id": "train_916",
+    "turn": 8,
+    "sign": "positive",
+    "context": false,
+    "name": "candidate qualifications",
+    "text": "Well, it seems that your qualifications for the job are excellent."
+  },
+  {
+    "id": "train_1359",
+    "turn": 5,
+    "sign": "positive",
+    "context": false,
+    "name": "candidate qualifications",
+    "text": "We looked into your resume and thought you might be a good candidate."
+  },
+  {
+    "id": "train_1594",
+    "turn": 3,
+    "sign": "positive",
+    "context": false,
+    "name": "candidate qualifications",
+    "text": "Well, Ted, this is a very impressive resume."
+  },
+  {
+    "id": "train_13",
+    "turn": 8,
+    "sign": "positive",
+    "context": false,
+    "name": "other",
+    "text": "Good idea!"
+  },
+  {
+    "id": "train_2",
+    "turn": 7,
+    "sign": "positive",
+    "context": false,
+    "name": "other",
+    "text": "It's very kind of you."
+  },
+  {
+    "id": "train_324",
+    "turn": 9,
+    "sign": "positive",
+    "context": false,
+    "name": "other",
+    "text": "Wow!"
+  },
+  {
+    "id": "train_93",
+    "turn": 2,
+    "sign": "positive",
+    "context": false,
+    "name": "other",
+    "text": "Rod, it's lovely to see you again."
+  },
+  {
+    "id": "train_547",
+    "turn": 11,
+    "sign": "positive",
+    "context": false,
+    "name": "other",
+    "text": "Yes, I'll take it."
+  },
+  {
+    "id": "train_766",
+    "turn": 5,
+    "sign": "positive",
+    "context": false,
+    "name": "other",
+    "text": "That sounds good."
+  },
+  {
+    "id": "train_1588",
+    "turn": 8,
+    "sign": "positive",
+    "context": false,
+    "name": "other",
+    "text": "Very good."
+  },
+  {
+    "id": "train_267",
+    "turn": 11,
+    "sign": "positive",
+    "context": false,
+    "name": "other",
+    "text": "It certainly sounds impressive."
+  },
+  {
+    "id": "train_263",
+    "turn": 8,
+    "sign": "negative",
+    "context": false,
+    "name": "high cost",
+    "text": "That is expensive."
+  },
+  {
+    "id": "train_411",
+    "turn": 6,
+    "sign": "negative",
+    "context": false,
+    "name": "high cost",
+    "text": "I don't think I can afford that."
+  },
+  {
+    "id": "train_490",
+    "turn": 6,
+    "sign": "negative",
+    "context": false,
+    "name": "high cost",
+    "text": "Oh no, that's really expensive."
+  },
+  {
+    "id": "train_521",
+    "turn": 4,
+    "sign": "negative",
+    "context": false,
+    "name": "high cost",
+    "text": "That's too expensive."
+  },
+  {
+    "id": "train_570",
+    "turn": 11,
+    "sign": "negative",
+    "context": false,
+    "name": "high cost",
+    "text": "These are really expensive!"
+  },
+  {
+    "id": "train_667",
+    "turn": 4,
+    "sign": "negative",
+    "context": false,
+    "name": "high cost",
+    "text": "Too expensive!"
+  },
+  {
+    "id": "train_1162",
+    "turn": 3,
+    "sign": "negative",
+    "context": false,
+    "name": "high cost",
+    "text": "It costs a lot of money."
+  },
+  {
+    "id": "train_393",
+    "turn": 6,
+    "sign": "negative",
+    "context": false,
+    "name": "high cost",
+    "text": "Your unit price is 100 dollars higher than we want."
+  },
+  {
+    "id": "train_972",
+    "turn": 4,
+    "sign": "negative",
+    "context": false,
+    "name": "high cost",
+    "text": "I really don't have enough money."
+  },
+  {
+    "id": "train_529",
+    "turn": 4,
+    "sign": "negative",
+    "context": false,
+    "name": "poor fit or size",
+    "text": "I'm afraid this green dress is too small for me as well."
+  },
+  {
+    "id": "train_687",
+    "turn": 2,
+    "sign": "negative",
+    "context": false,
+    "name": "poor fit or size",
+    "text": "I think what I am using now does not fit me well."
+  },
+  {
+    "id": "train_1711",
+    "turn": 4,
+    "sign": "negative",
+    "context": false,
+    "name": "poor fit or size",
+    "text": "this year they don't fit me very well."
+  },
+  {
+    "id": "train_2222",
+    "turn": 6,
+    "sign": "negative",
+    "context": false,
+    "name": "poor fit or size",
+    "text": "I am afraid it is too big."
+  },
+  {
+    "id": "train_2409",
+    "turn": 1,
+    "sign": "negative",
+    "context": false,
+    "name": "poor fit or size",
+    "text": "This skirt is too tight."
+  },
+  {
+    "id": "train_3425",
+    "turn": 7,
+    "sign": "negative",
+    "context": false,
+    "name": "poor fit or size",
+    "text": "That bag is clearly too big."
+  },
+  {
+    "id": "train_24",
+    "turn": 9,
+    "sign": "negative",
+    "context": false,
+    "name": "discomfort or pain",
+    "text": "my stomach muscles hurt afterwards."
+  },
+  {
+    "id": "train_1107",
+    "turn": 2,
+    "sign": "negative",
+    "context": false,
+    "name": "discomfort or pain",
+    "text": "I have a terrible pain in my stomach."
+  },
+  {
+    "id": "train_1197",
+    "turn": 4,
+    "sign": "negative",
+    "context": false,
+    "name": "discomfort or pain",
+    "text": "it did feel uncomfortable."
+  },
+  {
+    "id": "train_2186",
+    "turn": 2,
+    "sign": "negative",
+    "context": false,
+    "name": "discomfort or pain",
+    "text": "my right arm hurts."
+  },
+  {
+    "id": "train_2245",
+    "turn": 8,
+    "sign": "negative",
+    "context": false,
+    "name": "discomfort or pain",
+    "text": "It's uncomfortable."
+  },
+  {
+    "id": "train_2257",
+    "turn": 1,
+    "sign": "negative",
+    "context": false,
+    "name": "discomfort or pain",
+    "text": "Damn, it hurts!"
+  },
+  {
+    "id": "train_3084",
+    "turn": 16,
+    "sign": "negative",
+    "context": false,
+    "name": "discomfort or pain",
+    "text": "And it was really painful."
+  },
+  {
+    "id": "train_424",
+    "turn": 3,
+    "sign": "negative",
+    "context": false,
+    "name": "discomfort or pain",
+    "text": "I'm afraid I've got a terrible cold and a bad headache."
+  },
+  {
+    "id": "train_133",
+    "turn": 2,
+    "sign": "negative",
+    "context": false,
+    "name": "feeling ill",
+    "text": "I have a terrible cold."
+  },
+  {
+    "id": "train_203",
+    "turn": 3,
+    "sign": "negative",
+    "context": false,
+    "name": "feeling ill",
+    "text": "I'm not feeling too well."
+  },
+  {
+    "id": "train_437",
+    "turn": 5,
+    "sign": "negative",
+    "context": false,
+    "name": "feeling ill",
+    "text": "I feel sick and coughed a lot at night."
+  },
+  {
+    "id": "train_460",
+    "turn": 2,
+    "sign": "negative",
+    "context": false,
+    "name": "feeling ill",
+    "text": "When I woke up this morning I had a really sore throat and a really bad cough."
+  },
+  {
+    "id": "train_928",
+    "turn": 3,
+    "sign": "negative",
+    "context": false,
+    "name": "feeling ill",
+    "text": "I am not feeling well."
+  },
+  {
+    "id": "train_69",
+    "turn": 2,
+    "sign": "negative",
+    "context": false,
+    "name": "poor condition",
+    "text": "It's broken now."
+  },
+  {
+    "id": "train_547",
+    "turn": 11,
+    "sign": "negative",
+    "context": false,
+    "name": "poor condition",
+    "text": "Xiaohui's jeans are always dirty."
+  },
+  {
+    "id": "train_948",
+    "turn": 4,
+    "sign": "negative",
+    "context": false,
+    "name": "poor condition",
+    "text": "Oh no, this type of coffee table gets dirty very easily and it's difficult to clean."
+  },
+  {
+    "id": "train_2036",
+    "turn": 1,
+    "sign": "negative",
+    "context": false,
+    "name": "poor condition",
+    "text": "It's very dirty."
+  },
+  {
+    "id": "train_398",
+    "turn": 8,
+    "sign": "negative",
+    "context": false,
+    "name": "poor service",
+    "text": "I've never been to such a dirty restaurant, and never seen such slow service."
+  },
+  {
+    "id": "train_413",
+    "turn": 7,
+    "sign": "negative",
+    "context": false,
+    "name": "poor service",
+    "text": "I don't think that the service was good, either."
+  },
+  {
+    "id": "train_413",
+    "turn": 8,
+    "sign": "negative",
+    "context": false,
+    "name": "poor service",
+    "text": "Yes, the service certainly didn't add to the experience."
+  },
+  {
+    "id": "train_1048",
+    "turn": 11,
+    "sign": "negative",
+    "context": false,
+    "name": "poor service",
+    "text": "the service was lousy."
+  },
+  {
+    "id": "train_39",
+    "turn": 8,
+    "sign": "negative",
+    "context": false,
+    "name": "unsatisfactory food",
+    "text": "It's a bit bitter for my taste."
+  },
+  {
+    "id": "train_413",
+    "turn": 6,
+    "sign": "negative",
+    "context": false,
+    "name": "unsatisfactory food",
+    "text": "The food wasn't all that exciting."
+  },
+  {
+    "id": "train_1546",
+    "turn": 1,
+    "sign": "negative",
+    "context": false,
+    "name": "unsatisfactory food",
+    "text": "The carrots taste awful and salty."
+  },
+  {
+    "id": "train_1561",
+    "turn": 1,
+    "sign": "negative",
+    "context": false,
+    "name": "unsatisfactory food",
+    "text": "It has no taste."
+  },
+  {
+    "id": "train_167",
+    "turn": 2,
+    "sign": "negative",
+    "context": false,
+    "name": "delays",
+    "text": "Well, I'm afraid we've had a slight delay."
+  },
+  {
+    "id": "train_242",
+    "turn": 4,
+    "sign": "negative",
+    "context": false,
+    "name": "delays",
+    "text": "By 10:00 it's too late I'm afraid."
+  },
+  {
+    "id": "train_276",
+    "turn": 18,
+    "sign": "negative",
+    "context": false,
+    "name": "delays",
+    "text": "Oh, they're too late."
+  },
+  {
+    "id": "train_328",
+    "turn": 3,
+    "sign": "negative",
+    "context": false,
+    "name": "delays",
+    "text": "there's a bus every ten minutes, and you are over an hour late."
+  },
+  {
+    "id": "train_208",
+    "turn": 6,
+    "sign": "negative",
+    "context": false,
+    "name": "noise",
+    "text": "I can't hear you, the music's too loud."
+  },
+  {
+    "id": "train_475",
+    "turn": 4,
+    "sign": "negative",
+    "context": false,
+    "name": "noise",
+    "text": "I don't like young children, because they're noisy and it's difficult to study."
+  },
+  {
+    "id": "train_1601",
+    "turn": 5,
+    "sign": "negative",
+    "context": false,
+    "name": "noise",
+    "text": "It's noisy too."
+  },
+  {
+    "id": "train_34",
+    "turn": 10,
+    "sign": "negative",
+    "context": false,
+    "name": "boredom",
+    "text": "for me, it was pretty boring."
+  },
+  {
+    "id": "train_198",
+    "turn": 4,
+    "sign": "negative",
+    "context": false,
+    "name": "boredom",
+    "text": "Ah, that's boring."
+  },
+  {
+    "id": "train_400",
+    "turn": 2,
+    "sign": "negative",
+    "context": false,
+    "name": "boredom",
+    "text": "Besides the story was so boring that it put me to sleep."
+  },
+  {
+    "id": "train_222",
+    "turn": 2,
+    "sign": "negative",
+    "context": false,
+    "name": "work or study pressure",
+    "text": "I am always busy with this job, I feel a bit tired."
+  },
+  {
+    "id": "train_474",
+    "turn": 2,
+    "sign": "negative",
+    "context": false,
+    "name": "work or study pressure",
+    "text": "All this studying, all this pressure, I just can't stand it."
+  },
+  {
+    "id": "train_1153",
+    "turn": 7,
+    "sign": "negative",
+    "context": false,
+    "name": "work or study pressure",
+    "text": "Work was stressful for me, too."
+  },
+  {
+    "id": "train_533",
+    "turn": 9,
+    "sign": "negative",
+    "context": false,
+    "name": "work or study pressure",
+    "text": "Oh, I'm tired of studying."
+  },
+  {
+    "id": "train_58",
+    "turn": 3,
+    "sign": "negative",
+    "context": false,
+    "name": "other",
+    "text": "This is terrible."
+  },
+  {
+    "id": "train_133",
+    "turn": 2,
+    "sign": "negative",
+    "context": false,
+    "name": "other",
+    "text": "Not so good."
+  },
+  {
+    "id": "train_2470",
+    "turn": 8,
+    "sign": "negative",
+    "context": false,
+    "name": "other",
+    "text": "That's not high enough."
+  },
+  {
+    "id": "train_896",
+    "turn": 8,
+    "sign": "negative",
+    "context": false,
+    "name": "other",
+    "text": "That's way too low."
+  },
+  {
+    "id": "train_1946",
+    "turn": 10,
+    "sign": "negative",
+    "context": false,
+    "name": "other",
+    "text": "That's too little."
+  },
+  {
+    "id": "train_392",
+    "turn": 5,
+    "sign": "negative",
+    "context": false,
+    "name": "other",
+    "text": "I don't like them!"
+  },
+  {
+    "id": "train_179",
+    "turn": 6,
+    "sign": "negative",
+    "context": false,
+    "name": "other",
+    "text": "Sorry, I don't like white."
+  },
+  {
+    "id": "train_37",
+    "turn": 10,
+    "sign": "negative",
+    "context": false,
+    "name": "other",
+    "text": "I'm so tired."
+  },
+  {
+    "id": "train_1874",
+    "turn": 13,
+    "sign": "positive",
+    "context": true,
+    "name": "good value",
+    "text": "We're having a clearance sale. $ 4 plus tax. That's quite reasonable."
+  },
+  {
+    "id": "train_2504",
+    "turn": 10,
+    "sign": "positive",
+    "context": true,
+    "name": "good value",
+    "text": "Twilight rates are 21 dollars. That's pretty good."
+  },
+  {
+    "id": "train_647",
+    "turn": 10,
+    "sign": "positive",
+    "context": true,
+    "name": "good value",
+    "text": "It's only $ 725 a month. That's amazing."
+  },
+  {
+    "id": "train_40",
+    "turn": 2,
+    "sign": "positive",
+    "context": true,
+    "name": "appealing style or appearance",
+    "text": "I just bought a new dress. What do you think of it? You look really great in it."
+  },
+  {
+    "id": "train_31",
+    "turn": 7,
+    "sign": "positive",
+    "context": true,
+    "name": "appealing style or appearance",
+    "text": "Let me see. Do you think a brown one will do? Well, the brown one is beautiful indeed"
+  },
+  {
+    "id": "train_31",
+    "turn": 11,
+    "sign": "positive",
+    "context": true,
+    "name": "appealing style or appearance",
+    "text": "Is this dress made of pure silk? It's brilliant."
+  },
+  {
+    "id": "train_37",
+    "turn": 5,
+    "sign": "positive",
+    "context": true,
+    "name": "enjoyable experiences",
+    "text": "No. We camped in the mountains, near Snowdon. We cooked all our meals over an open fire. Sounds wonderful."
+  },
+  {
+    "id": "train_37",
+    "turn": 2,
+    "sign": "positive",
+    "context": true,
+    "name": "enjoyable experiences",
+    "text": "Morning, Sue. Did you enjoy your holiday in the country? We had a great time."
+  },
+  {
+    "id": "train_711",
+    "turn": 11,
+    "sign": "positive",
+    "context": true,
+    "name": "other",
+    "text": "Oh, yes. You seem like a very nice young man. What about $ 40? That's good, Mrs. ..."
+  },
+  {
+    "id": "train_104",
+    "turn": 4,
+    "sign": "positive",
+    "context": true,
+    "name": "other",
+    "text": "This is your first Christmas in the US. Here is the gift for you. It's very thoughtful of you."
+  },
+  {
+    "id": "train_1785",
+    "turn": 5,
+    "sign": "negative",
+    "context": true,
+    "name": "high cost",
+    "text": "300 dollars. That's sheer robbery!"
+  },
+  {
+    "id": "train_2470",
+    "turn": 5,
+    "sign": "negative",
+    "context": true,
+    "name": "high cost",
+    "text": "The rent is $ 1050 every month. That's way too much."
+  },
+  {
+    "id": "train_7295",
+    "turn": 7,
+    "sign": "negative",
+    "context": true,
+    "name": "high cost",
+    "text": "50 dollars. That's too much."
+  },
+  {
+    "id": "train_3753",
+    "turn": 5,
+    "sign": "negative",
+    "context": true,
+    "name": "high cost",
+    "text": "This t. v is only $ 2500. You can't be serious."
+  },
+  {
+    "id": "train_667",
+    "turn": 4,
+    "sign": "negative",
+    "context": true,
+    "name": "high cost",
+    "text": "2,999 dollars. Too expensive!"
+  },
+  {
+    "id": "train_896",
+    "turn": 8,
+    "sign": "negative",
+    "context": true,
+    "name": "other",
+    "text": "What about $ 800? That's way too low."
+  },
+  {
+    "id": "train_1946",
+    "turn": 10,
+    "sign": "negative",
+    "context": true,
+    "name": "other",
+    "text": "I offer you 110 yuan. That's too little."
+  },
+  {
+    "id": "train_3672",
+    "turn": 10,
+    "sign": "negative",
+    "context": true,
+    "name": "other",
+    "text": "It looks like you only have $ 57 left in your account. That can't be right!"
+  },
+  {
+    "id": "train_3846",
+    "turn": 10,
+    "sign": "negative",
+    "context": true,
+    "name": "other",
+    "text": "Apparently there is only $ 57 left in your account. You can't be serious!"
+  },
+  {
+    "id": "train_3940",
+    "turn": 3,
+    "sign": "negative",
+    "context": true,
+    "name": "other",
+    "text": "It's broken. I just bought it yesterday, you know, it costs me $ 556. It sounds too bad."
+  }
+]

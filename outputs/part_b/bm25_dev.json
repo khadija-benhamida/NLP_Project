@@ -1,0 +1,270 @@
+{
+  "split": "filtered_train",
+  "k1": 1.5,
+  "b": 0.75,
+  "size": 12426,
+  "average_tokens": 121.38097537421535,
+  "queries": {
+    "hotel reservation": [
+      {
+        "rank": 1,
+        "id": "train_3771",
+        "score": 13.737747848797248,
+        "term_scores": {
+          "hotel": 5.894544747537545,
+          "reservation": 7.843203101259702
+        }
+      },
+      {
+        "rank": 2,
+        "id": "train_10506",
+        "score": 11.732172805856496,
+        "term_scores": {
+          "hotel": 3.6150291359574864,
+          "reservation": 8.11714366989901
+        }
+      },
+      {
+        "rank": 3,
+        "id": "train_10203",
+        "score": 11.131005346381574,
+        "term_scores": {
+          "hotel": 5.100753821759412,
+          "reservation": 6.030251524622162
+        }
+      },
+      {
+        "rank": 4,
+        "id": "train_8715",
+        "score": 10.72159703496109,
+        "term_scores": {
+          "hotel": 3.3256803950783174,
+          "reservation": 7.395916639882771
+        }
+      },
+      {
+        "rank": 5,
+        "id": "train_8237",
+        "score": 10.675177448038454,
+        "term_scores": {
+          "hotel": 4.8918718904167005,
+          "reservation": 5.783305557621754
+        }
+      },
+      {
+        "rank": 6,
+        "id": "train_8795",
+        "score": 10.620810595921487,
+        "term_scores": {
+          "hotel": 4.866958423925302,
+          "reservation": 5.753852171996185
+        }
+      },
+      {
+        "rank": 7,
+        "id": "train_508",
+        "score": 10.460982612510207,
+        "term_scores": {
+          "hotel": 4.793717672363343,
+          "reservation": 5.6672649401468655
+        }
+      },
+      {
+        "rank": 8,
+        "id": "train_9610",
+        "score": 10.460982612510207,
+        "term_scores": {
+          "hotel": 4.793717672363343,
+          "reservation": 5.6672649401468655
+        }
+      },
+      {
+        "rank": 9,
+        "id": "train_2950",
+        "score": 10.390043967836224,
+        "term_scores": {
+          "hotel": 6.033864291419208,
+          "reservation": 4.356179676417015
+        }
+      },
+      {
+        "rank": 10,
+        "id": "train_9805",
+        "score": 10.390043967836224,
+        "term_scores": {
+          "hotel": 6.033864291419208,
+          "reservation": 4.356179676417015
+        }
+      }
+    ],
+    "book accommodation": [
+      {
+        "rank": 1,
+        "id": "train_4184",
+        "score": 9.421309421218254,
+        "term_scores": {
+          "accommodation": 9.421309421218254
+        }
+      },
+      {
+        "rank": 2,
+        "id": "train_4826",
+        "score": 8.870770236348493,
+        "term_scores": {
+          "accommodation": 8.870770236348493
+        }
+      },
+      {
+        "rank": 3,
+        "id": "train_1816",
+        "score": 6.864977370131077,
+        "term_scores": {
+          "accommodation": 6.864977370131077
+        }
+      },
+      {
+        "rank": 4,
+        "id": "train_47",
+        "score": 6.615663241055911,
+        "term_scores": {
+          "accommodation": 6.615663241055911
+        }
+      },
+      {
+        "rank": 5,
+        "id": "train_7908",
+        "score": 6.615663241055911,
+        "term_scores": {
+          "accommodation": 6.615663241055911
+        }
+      },
+      {
+        "rank": 6,
+        "id": "train_8776",
+        "score": 6.583330382287123,
+        "term_scores": {
+          "book": 6.583330382287123
+        }
+      },
+      {
+        "rank": 7,
+        "id": "train_1964",
+        "score": 6.4205074841891685,
+        "term_scores": {
+          "book": 6.4205074841891685
+        }
+      },
+      {
+        "rank": 8,
+        "id": "train_10616",
+        "score": 6.378461558633412,
+        "term_scores": {
+          "book": 6.378461558633412
+        }
+      },
+      {
+        "rank": 9,
+        "id": "train_2219",
+        "score": 6.361529678698617,
+        "term_scores": {
+          "accommodation": 6.361529678698617
+        }
+      },
+      {
+        "rank": 10,
+        "id": "train_8884",
+        "score": 6.342879987627036,
+        "term_scores": {
+          "book": 6.342879987627036
+        }
+      }
+    ],
+    "toothache dentist": [
+      {
+        "rank": 1,
+        "id": "train_1557",
+        "score": 22.260413285099524,
+        "term_scores": {
+          "toothache": 10.15437157171596,
+          "dentist": 12.106041713383565
+        }
+      },
+      {
+        "rank": 2,
+        "id": "train_9008",
+        "score": 22.17634521739003,
+        "term_scores": {
+          "toothache": 12.047370732936876,
+          "dentist": 10.128974484453154
+        }
+      },
+      {
+        "rank": 3,
+        "id": "train_7010",
+        "score": 21.852606475604134,
+        "term_scores": {
+          "toothache": 11.159603346414427,
+          "dentist": 10.693003129189705
+        }
+      },
+      {
+        "rank": 4,
+        "id": "train_5609",
+        "score": 16.861935414257772,
+        "term_scores": {
+          "toothache": 10.013436006302815,
+          "dentist": 6.848499407954957
+        }
+      },
+      {
+        "rank": 5,
+        "id": "train_3395",
+        "score": 16.645112977969433,
+        "term_scores": {
+          "toothache": 9.903473386836295,
+          "dentist": 6.741639591133136
+        }
+      },
+      {
+        "rank": 6,
+        "id": "train_8667",
+        "score": 8.49364418837048,
+        "term_scores": {
+          "toothache": 8.49364418837048
+        }
+      },
+      {
+        "rank": 7,
+        "id": "train_9036",
+        "score": 8.17701827982923,
+        "term_scores": {
+          "dentist": 8.17701827982923
+        }
+      },
+      {
+        "rank": 8,
+        "id": "train_8409",
+        "score": 7.898524355550284,
+        "term_scores": {
+          "toothache": 7.898524355550284
+        }
+      },
+      {
+        "rank": 9,
+        "id": "train_12241",
+        "score": 7.601563306086924,
+        "term_scores": {
+          "dentist": 7.601563306086924
+        }
+      },
+      {
+        "rank": 10,
+        "id": "train_680",
+        "score": 7.351255403432739,
+        "term_scores": {
+          "toothache": 7.351255403432739
+        }
+      }
+    ]
+  }
+}

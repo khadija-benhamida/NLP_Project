@@ -1,0 +1,904 @@
+{
+  "reference": "AI only, preliminary",
+  "order": [
+    "positive",
+    "negative",
+    "neutral",
+    "mixed"
+  ],
+  "vader": {
+    "accuracy": 0.6,
+    "macro_f1": 0.5505016294489978,
+    "classes": {
+      "positive": {
+        "support": 30,
+        "precision": 0.5909090909090909,
+        "recall": 0.8666666666666667,
+        "f1": 0.7027027027027027
+      },
+      "negative": {
+        "support": 14,
+        "precision": 0.8571428571428571,
+        "recall": 0.42857142857142855,
+        "f1": 0.5714285714285714
+      },
+      "neutral": {
+        "support": 16,
+        "precision": 0.5454545454545454,
+        "recall": 0.75,
+        "f1": 0.631578947368421
+      },
+      "mixed": {
+        "support": 20,
+        "precision": 0.5714285714285714,
+        "recall": 0.2,
+        "f1": 0.2962962962962963
+      }
+    },
+    "matrix": [
+      [
+        26,
+        0,
+        4,
+        0
+      ],
+      [
+        2,
+        6,
+        3,
+        3
+      ],
+      [
+        4,
+        0,
+        12,
+        0
+      ],
+      [
+        12,
+        1,
+        3,
+        4
+      ]
+    ]
+  },
+  "roberta": {
+    "accuracy": 0.6625,
+    "macro_f1": 0.5895855102751655,
+    "classes": {
+      "positive": {
+        "support": 30,
+        "precision": 0.6944444444444444,
+        "recall": 0.8333333333333334,
+        "f1": 0.7575757575757576
+      },
+      "negative": {
+        "support": 14,
+        "precision": 0.6666666666666666,
+        "recall": 0.7142857142857143,
+        "f1": 0.6896551724137931
+      },
+      "neutral": {
+        "support": 16,
+        "precision": 0.5,
+        "recall": 0.125,
+        "f1": 0.2
+      },
+      "mixed": {
+        "support": 20,
+        "precision": 0.64,
+        "recall": 0.8,
+        "f1": 0.7111111111111111
+      }
+    },
+    "matrix": [
+      [
+        25,
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        10,
+        0,
+        4
+      ],
+      [
+        7,
+        5,
+        2,
+        2
+      ],
+      [
+        4,
+        0,
+        0,
+        16
+      ]
+    ]
+  },
+  "model_agreement": {
+    "n": 80,
+    "observed": 0.5625,
+    "kappa": 0.37050359712230213
+  },
+  "audit": [
+    {
+      "id": "test_237",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "mixed",
+      "turns": 11
+    },
+    {
+      "id": "dev_200",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "mixed",
+      "turns": 16
+    },
+    {
+      "id": "dev_120",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "mixed",
+      "turns": 12
+    },
+    {
+      "id": "test_331",
+      "reference": "positive",
+      "vader": "neutral",
+      "roberta": "positive",
+      "turns": 6
+    },
+    {
+      "id": "dev_351",
+      "reference": "negative",
+      "vader": "negative",
+      "roberta": "negative",
+      "turns": 5
+    },
+    {
+      "id": "dev_323",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "neutral",
+      "turns": 9
+    },
+    {
+      "id": "dev_303",
+      "reference": "negative",
+      "vader": "negative",
+      "roberta": "mixed",
+      "turns": 14
+    },
+    {
+      "id": "dev_226",
+      "reference": "negative",
+      "vader": "neutral",
+      "roberta": "negative",
+      "turns": 14
+    },
+    {
+      "id": "test_327",
+      "reference": "negative",
+      "vader": "negative",
+      "roberta": "mixed",
+      "turns": 18
+    },
+    {
+      "id": "dev_192",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 7
+    },
+    {
+      "id": "test_271",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "mixed",
+      "turns": 11
+    },
+    {
+      "id": "test_330",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 13
+    },
+    {
+      "id": "test_470",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 6
+    },
+    {
+      "id": "test_150",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "negative",
+      "turns": 7
+    },
+    {
+      "id": "dev_179",
+      "reference": "negative",
+      "vader": "mixed",
+      "roberta": "mixed",
+      "turns": 10
+    },
+    {
+      "id": "test_192",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "mixed",
+      "turns": 9
+    },
+    {
+      "id": "dev_488",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 9
+    },
+    {
+      "id": "dev_127",
+      "reference": "negative",
+      "vader": "mixed",
+      "roberta": "mixed",
+      "turns": 14
+    },
+    {
+      "id": "dev_125",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "mixed",
+      "turns": 15
+    },
+    {
+      "id": "dev_184",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 7
+    },
+    {
+      "id": "dev_3",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "mixed",
+      "turns": 13
+    },
+    {
+      "id": "dev_312",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 9
+    },
+    {
+      "id": "test_113",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "mixed",
+      "turns": 14
+    },
+    {
+      "id": "test_202",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "negative",
+      "turns": 6
+    },
+    {
+      "id": "dev_122",
+      "reference": "mixed",
+      "vader": "mixed",
+      "roberta": "mixed",
+      "turns": 13
+    },
+    {
+      "id": "test_165",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "negative",
+      "turns": 4
+    },
+    {
+      "id": "dev_281",
+      "reference": "positive",
+      "vader": "neutral",
+      "roberta": "positive",
+      "turns": 2
+    },
+    {
+      "id": "test_308",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 5
+    },
+    {
+      "id": "test_247",
+      "reference": "negative",
+      "vader": "negative",
+      "roberta": "negative",
+      "turns": 9
+    },
+    {
+      "id": "test_295",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 13
+    },
+    {
+      "id": "dev_485",
+      "reference": "neutral",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 16
+    },
+    {
+      "id": "dev_300",
+      "reference": "positive",
+      "vader": "neutral",
+      "roberta": "neutral",
+      "turns": 8
+    },
+    {
+      "id": "dev_62",
+      "reference": "negative",
+      "vader": "positive",
+      "roberta": "negative",
+      "turns": 12
+    },
+    {
+      "id": "test_191",
+      "reference": "negative",
+      "vader": "negative",
+      "roberta": "negative",
+      "turns": 10
+    },
+    {
+      "id": "dev_354",
+      "reference": "mixed",
+      "vader": "neutral",
+      "roberta": "mixed",
+      "turns": 6
+    },
+    {
+      "id": "test_394",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 9
+    },
+    {
+      "id": "test_45",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 8
+    },
+    {
+      "id": "dev_103",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 7
+    },
+    {
+      "id": "test_348",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 6
+    },
+    {
+      "id": "test_391",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 11
+    },
+    {
+      "id": "dev_245",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "mixed",
+      "turns": 8
+    },
+    {
+      "id": "test_291",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "positive",
+      "turns": 4
+    },
+    {
+      "id": "dev_411",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 7
+    },
+    {
+      "id": "dev_241",
+      "reference": "negative",
+      "vader": "neutral",
+      "roberta": "negative",
+      "turns": 16
+    },
+    {
+      "id": "dev_297",
+      "reference": "mixed",
+      "vader": "mixed",
+      "roberta": "mixed",
+      "turns": 8
+    },
+    {
+      "id": "test_81",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "negative",
+      "turns": 5
+    },
+    {
+      "id": "test_351",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "mixed",
+      "turns": 6
+    },
+    {
+      "id": "dev_408",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 9
+    },
+    {
+      "id": "dev_183",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 25
+    },
+    {
+      "id": "dev_449",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 8
+    },
+    {
+      "id": "dev_188",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "neutral",
+      "turns": 8
+    },
+    {
+      "id": "dev_429",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "positive",
+      "turns": 14
+    },
+    {
+      "id": "test_429",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 4
+    },
+    {
+      "id": "dev_415",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 8
+    },
+    {
+      "id": "test_204",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 12
+    },
+    {
+      "id": "dev_341",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "negative",
+      "turns": 12
+    },
+    {
+      "id": "test_392",
+      "reference": "negative",
+      "vader": "mixed",
+      "roberta": "negative",
+      "turns": 7
+    },
+    {
+      "id": "dev_138",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 14
+    },
+    {
+      "id": "test_320",
+      "reference": "negative",
+      "vader": "negative",
+      "roberta": "negative",
+      "turns": 12
+    },
+    {
+      "id": "dev_72",
+      "reference": "neutral",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 14
+    },
+    {
+      "id": "test_142",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "mixed",
+      "turns": 13
+    },
+    {
+      "id": "dev_212",
+      "reference": "negative",
+      "vader": "neutral",
+      "roberta": "negative",
+      "turns": 7
+    },
+    {
+      "id": "test_96",
+      "reference": "neutral",
+      "vader": "neutral",
+      "roberta": "positive",
+      "turns": 7
+    },
+    {
+      "id": "test_499",
+      "reference": "mixed",
+      "vader": "mixed",
+      "roberta": "mixed",
+      "turns": 8
+    },
+    {
+      "id": "dev_447",
+      "reference": "mixed",
+      "vader": "neutral",
+      "roberta": "mixed",
+      "turns": 6
+    },
+    {
+      "id": "dev_170",
+      "reference": "neutral",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 12
+    },
+    {
+      "id": "test_157",
+      "reference": "negative",
+      "vader": "positive",
+      "roberta": "negative",
+      "turns": 6
+    },
+    {
+      "id": "dev_369",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 7
+    },
+    {
+      "id": "test_412",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "mixed",
+      "turns": 16
+    },
+    {
+      "id": "test_227",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "mixed",
+      "turns": 9
+    },
+    {
+      "id": "test_218",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 9
+    },
+    {
+      "id": "test_464",
+      "reference": "mixed",
+      "vader": "negative",
+      "roberta": "mixed",
+      "turns": 18
+    },
+    {
+      "id": "test_442",
+      "reference": "mixed",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 9
+    },
+    {
+      "id": "dev_431",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 10
+    },
+    {
+      "id": "test_180",
+      "reference": "mixed",
+      "vader": "mixed",
+      "roberta": "mixed",
+      "turns": 8
+    },
+    {
+      "id": "dev_275",
+      "reference": "positive",
+      "vader": "neutral",
+      "roberta": "neutral",
+      "turns": 9
+    },
+    {
+      "id": "test_298",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 17
+    },
+    {
+      "id": "dev_162",
+      "reference": "mixed",
+      "vader": "neutral",
+      "roberta": "mixed",
+      "turns": 8
+    },
+    {
+      "id": "dev_14",
+      "reference": "positive",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 12
+    },
+    {
+      "id": "test_258",
+      "reference": "neutral",
+      "vader": "positive",
+      "roberta": "positive",
+      "turns": 8
+    }
+  ],
+  "bm25": {
+    "rows": [
+      {
+        "q": 1,
+        "hits": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "p5": 0.6,
+        "p10": 0.4
+      },
+      {
+        "q": 2,
+        "hits": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "p5": 0.6,
+        "p10": 0.4
+      },
+      {
+        "q": 3,
+        "hits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "p5": 0.0,
+        "p10": 0.0
+      },
+      {
+        "q": 4,
+        "hits": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "p5": 0.2,
+        "p10": 0.3
+      },
+      {
+        "q": 5,
+        "hits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "p5": 1.0,
+        "p10": 0.8
+      },
+      {
+        "q": 6,
+        "hits": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "p5": 0.8,
+        "p10": 0.6
+      }
+    ],
+    "p5": 0.5333333333333333,
+    "p10": 0.4166666666666667
+  },
+  "sbert": {
+    "rows": [
+      {
+        "q": 1,
+        "hits": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "p5": 0.6,
+        "p10": 0.8
+      },
+      {
+        "q": 2,
+        "hits": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "p5": 0.8,
+        "p10": 0.9
+      },
+      {
+        "q": 3,
+        "hits": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "p5": 0.8,
+        "p10": 0.8
+      },
+      {
+        "q": 4,
+        "hits": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "p5": 0.4,
+        "p10": 0.5
+      },
+      {
+        "q": 5,
+        "hits": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "p5": 1.0,
+        "p10": 1.0
+      },
+      {
+        "q": 6,
+        "hits": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "p5": 0.8,
+        "p10": 0.7
+      }
+    ],
+    "p5": 0.7333333333333334,
+    "p10": 0.7833333333333333
+  }
+}

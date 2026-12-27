@@ -1,0 +1,1511 @@
+{
+  "source": "official",
+  "rules_sha256": "d363638ef52561dad896c0e584774071056f362f7a85138101d5be14d7588a78",
+  "cpu": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+  "python": "3.13.4",
+  "part_a_loading_ms": 3.733700141310692,
+  "timing_ms": {
+    "n": 120,
+    "median": 7.121900096535683,
+    "p95": 16.21419982984662
+  },
+  "runs": [
+    {
+      "qid": 1,
+      "query": "ordering a meal at a restaurant",
+      "method": "bm25",
+      "polarity_method": "roberta",
+      "mode": "hard",
+      "criteria": {
+        "polarity": null,
+        "setting": null,
+        "min_score": null
+      },
+      "checked_citations": 11,
+      "text": "Of 10 conversations, the classifier labeled 5 positive, 0 negative, 0 neutral and 5 mixed. Topics mentioned include meals and dining (9) and lodging (2). No recurring reason was identified in distinct dialogues.",
+      "ids": [
+        "test_468",
+        "dev_473",
+        "dev_345",
+        "dev_479",
+        "test_480",
+        "test_355",
+        "test_294",
+        "dev_39",
+        "test_225",
+        "test_412"
+      ],
+      "counts": {
+        "positive": 5,
+        "negative": 0,
+        "neutral": 0,
+        "mixed": 5
+      },
+      "topics": [
+        {
+          "name": "meals and dining",
+          "count": 9,
+          "evidence": [
+            {
+              "id": "test_468",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "I was just wondering if many Chinese people take their leftover food home from a restaurant.",
+              "cue": "restaurant"
+            },
+            {
+              "id": "dev_473",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "I had a wonderful time. The rooms are not very big, but they are well furnished. The restaurant is excellent and reasonably priced. There's a sauna and a Jacuzzi.",
+              "cue": "restaurant"
+            },
+            {
+              "id": "dev_345",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "But I thought we had to be at the restaurant by 7:30 for the surprise party, we will never make it there with all this evening traffic.",
+              "cue": "restaurant"
+            },
+            {
+              "id": "dev_479",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Did your meal meet with your approval?",
+              "cue": "meal"
+            },
+            {
+              "id": "test_480",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Did your meal meet with your approval?",
+              "cue": "meal"
+            },
+            {
+              "id": "test_294",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "The doctor thinks it was food poisoning. I went to a nice restaurant for lunch with a few of my classmates last Sunday. It was a great meal. So many dishes, barbecued beef, roast mutton and lots of vegetables.",
+              "cue": "restaurant"
+            },
+            {
+              "id": "dev_39",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Excuse me, can you tell me how to get to the Rainbow Restaurant from here?",
+              "cue": "Restaurant"
+            },
+            {
+              "id": "test_225",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "So, now I need your help again, if you don't mind. I'm taking a date to a restaurant.",
+              "cue": "restaurant"
+            },
+            {
+              "id": "test_412",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "Exactly. It reveals the dark side of the all-American meal.",
+              "cue": "meal"
+            }
+          ]
+        },
+        {
+          "name": "lodging",
+          "count": 2,
+          "evidence": [
+            {
+              "id": "dev_473",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Did you enjoy your weekend at the highland hotel? I heard it's and excellent place to stay and has good facilities.",
+              "cue": "hotel"
+            },
+            {
+              "id": "test_225",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "Well, what do you think about our very own hotel restaurant? It is very upscale, with a three-star rating.",
+              "cue": "hotel"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "qid": 2,
+      "query": "applying for a job",
+      "method": "bm25",
+      "polarity_method": "roberta",
+      "mode": "hard",
+      "criteria": {
+        "polarity": null,
+        "setting": null,
+        "min_score": null
+      },
+      "checked_citations": 11,
+      "text": "Of 10 conversations, the classifier labeled 5 positive, 0 negative, 1 neutral and 4 mixed. Topics mentioned include employment (9) and education (2). No recurring reason was identified in distinct dialogues.",
+      "ids": [
+        "test_73",
+        "dev_45",
+        "test_438",
+        "dev_232",
+        "dev_82",
+        "test_20",
+        "test_466",
+        "test_142",
+        "dev_313",
+        "test_395"
+      ],
+      "counts": {
+        "positive": 5,
+        "negative": 0,
+        "neutral": 1,
+        "mixed": 4
+      },
+      "topics": [
+        {
+          "name": "employment",
+          "count": 9,
+          "evidence": [
+            {
+              "id": "test_73",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "Why don't you think about applying for a job on the Internet?",
+              "cue": "job"
+            },
+            {
+              "id": "dev_45",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "It's the job I'm interested in. And your company is the best-known. Although I don't have much experience as a manager, the job description you sent to me was very interesting. It's a job I've been dreaming of and I feel suited to fill it.",
+              "cue": "job"
+            },
+            {
+              "id": "dev_232",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "I didn't know you had a job.",
+              "cue": "job"
+            },
+            {
+              "id": "dev_82",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I'd like to find a job.",
+              "cue": "job"
+            },
+            {
+              "id": "test_20",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hey, Frank. I heard you got a new job.",
+              "cue": "job"
+            },
+            {
+              "id": "test_466",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I heard that EDD has special services to help me get a job.",
+              "cue": "job"
+            },
+            {
+              "id": "test_142",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I don't know what I'm going to do! It's going to be impossible to make ends meet if I lose my job!",
+              "cue": "job"
+            },
+            {
+              "id": "dev_313",
+              "turn": 8,
+              "speaker": "#Person2#",
+              "text": "Thanks. I'm glad that I did a good job.",
+              "cue": "job"
+            },
+            {
+              "id": "test_395",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "Come on! If I had a job, I'd lend you $50 without asking any questions.",
+              "cue": "job"
+            }
+          ]
+        },
+        {
+          "name": "education",
+          "count": 2,
+          "evidence": [
+            {
+              "id": "test_438",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Your basic physical exam will include lungs, heart, blood levels, and eyes, ears, and nose.",
+              "cue": "exam"
+            },
+            {
+              "id": "dev_232",
+              "turn": 12,
+              "speaker": "#Person2#",
+              "text": "Ha. Ha. I think every job has its shortcomings. There are times when get pretty tired of carrying things around at my job. But a job's a job Gotta earn money for school.",
+              "cue": "school"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "qid": 3,
+      "query": "getting medical treatment",
+      "method": "bm25",
+      "polarity_method": "roberta",
+      "mode": "hard",
+      "criteria": {
+        "polarity": null,
+        "setting": null,
+        "min_score": null
+      },
+      "checked_citations": 6,
+      "text": "Of 10 conversations, the classifier labeled 3 positive, 2 negative, 0 neutral and 5 mixed. Topics mentioned include employment (3) and health and treatment (3). No recurring reason was identified in distinct dialogues.",
+      "ids": [
+        "dev_61",
+        "dev_224",
+        "test_20",
+        "dev_286",
+        "dev_494",
+        "test_253",
+        "test_152",
+        "test_313",
+        "test_458",
+        "dev_89"
+      ],
+      "counts": {
+        "positive": 3,
+        "negative": 2,
+        "neutral": 0,
+        "mixed": 5
+      },
+      "topics": [
+        {
+          "name": "employment",
+          "count": 3,
+          "evidence": [
+            {
+              "id": "test_20",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hey, Frank. I heard you got a new job.",
+              "cue": "job"
+            },
+            {
+              "id": "dev_286",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Thanks. Now, I have to find a job.",
+              "cue": "job"
+            },
+            {
+              "id": "test_152",
+              "turn": 9,
+              "speaker": "#Person1#",
+              "text": "Do they do a good job on the food?",
+              "cue": "job"
+            }
+          ]
+        },
+        {
+          "name": "health and treatment",
+          "count": 3,
+          "evidence": [
+            {
+              "id": "dev_61",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Well, direct ones are the pollution directly from factories, refineries waste treatment plants etc. , aren't they?",
+              "cue": "treatment"
+            },
+            {
+              "id": "dev_224",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Please wait till your name is called. OK. Your bill includes the doctor's fee and the cost for a 3 - day supply of medicine. It comes to one hundred yuan.",
+              "cue": "doctor"
+            },
+            {
+              "id": "dev_494",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "He constantly lets inappropriate things slip out, referring to the women employees as girls or calling us sweetheart or darling. I doubt any of my male colleagues would stand for such treatment.",
+              "cue": "treatment"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "qid": 4,
+      "query": "sports and hobbies",
+      "method": "bm25",
+      "polarity_method": "roberta",
+      "mode": "hard",
+      "criteria": {
+        "polarity": "positive",
+        "setting": "leisure",
+        "min_score": null
+      },
+      "checked_citations": 10,
+      "text": "Of 10 conversations, the classifier labeled 10 positive, 0 negative, 0 neutral and 0 mixed. Topics mentioned include music and entertainment (4) and sports and exercise (4). Recurring positive cues include appealing appearance (2).",
+      "ids": [
+        "dev_13",
+        "test_435",
+        "test_298",
+        "test_166",
+        "test_184",
+        "test_394",
+        "dev_471",
+        "test_155",
+        "test_103",
+        "test_3"
+      ],
+      "counts": {
+        "positive": 10,
+        "negative": 0,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "music and entertainment",
+          "count": 4,
+          "evidence": [
+            {
+              "id": "test_184",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Yeah. I'd like to rent these movies.",
+              "cue": "movies"
+            },
+            {
+              "id": "test_394",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "No, I visited a friend, then I went to a dance party.",
+              "cue": "dance"
+            },
+            {
+              "id": "test_155",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Good morning, thanks for coming. Shall we begin? Why do you want to be a music teacher?",
+              "cue": "music"
+            },
+            {
+              "id": "test_3",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "Brian, may I have a pleasure to have a dance with you?",
+              "cue": "dance"
+            }
+          ]
+        },
+        {
+          "name": "sports and exercise",
+          "count": 4,
+          "evidence": [
+            {
+              "id": "dev_13",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "What sports do you think women excel at most?",
+              "cue": "sports"
+            },
+            {
+              "id": "test_435",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Well, your papers mention your impressive grade point average. And your test scores meet our admission standards. But we'd like to know if you'd be interested in college sports.",
+              "cue": "sports"
+            },
+            {
+              "id": "test_394",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "I watch TV on Saturday morning and went shopping in the afternoon. I played tennis on Sunday.",
+              "cue": "tennis"
+            },
+            {
+              "id": "dev_471",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "For the first drive, put the golf ball on the tee, and push the tee into the ground.",
+              "cue": "golf"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [
+          {
+            "name": "appealing appearance",
+            "count": 2,
+            "evidence": [
+              {
+                "id": "test_298",
+                "turn": 10,
+                "speaker": "#Person2#",
+                "text": "Yes, it was sunny and there were lots of people, we had lunch near the river. Then, after lunch. We went for a walk along the river and looked at the beautiful view there.",
+                "cue": "beautiful view"
+              },
+              {
+                "id": "test_3",
+                "turn": 7,
+                "speaker": "#Person1#",
+                "text": "Thanks, that's very kind of you to say. I hope my necklace goes with my dress, and they both make me look good I feel.",
+                "cue": "look good"
+              }
+            ]
+          }
+        ],
+        "negative": []
+      }
+    },
+    {
+      "qid": 5,
+      "query": "transportation and accommodation",
+      "method": "bm25",
+      "polarity_method": "roberta",
+      "mode": "hard",
+      "criteria": {
+        "polarity": "neutral",
+        "setting": "travel",
+        "min_score": null
+      },
+      "checked_citations": 10,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 0 negative, 10 neutral and 0 mixed. Topics mentioned include transport (8) and lodging (2).",
+      "ids": [
+        "test_228",
+        "test_97",
+        "dev_180",
+        "dev_119",
+        "test_319",
+        "dev_404",
+        "test_436",
+        "dev_445",
+        "dev_269",
+        "dev_144"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 10,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "transport",
+          "count": 8,
+          "evidence": [
+            {
+              "id": "test_228",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Yes, I'd like to make a flight reservation for the twenty third of this month.",
+              "cue": "flight"
+            },
+            {
+              "id": "dev_180",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Hello! I'd like to book a flight to Berlin for the 23rd this month.",
+              "cue": "flight"
+            },
+            {
+              "id": "dev_119",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Yes. When is the next train to New York City?",
+              "cue": "train"
+            },
+            {
+              "id": "test_319",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Your luggage is over 8 kilograms.",
+              "cue": "luggage"
+            },
+            {
+              "id": "dev_404",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Taxi! Taxi!",
+              "cue": "Taxi"
+            },
+            {
+              "id": "test_436",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Taxi! Taxi!",
+              "cue": "Taxi"
+            },
+            {
+              "id": "dev_445",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I'm now at the airport to meet Mr. Dale, who is arriving at 3:00 PM. There will be some calls for me while I'm away. So please take a message.",
+              "cue": "airport"
+            },
+            {
+              "id": "dev_144",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Excuse me. Do you think I can get there in time to catch the 11:30 train?",
+              "cue": "train"
+            }
+          ]
+        },
+        {
+          "name": "lodging",
+          "count": 2,
+          "evidence": [
+            {
+              "id": "test_97",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "Have you used any hotel services this morning?",
+              "cue": "hotel"
+            },
+            {
+              "id": "dev_269",
+              "turn": 6,
+              "speaker": "#Person2#",
+              "text": "The clients like the Shangri-La Hotel more.",
+              "cue": "Hotel"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "qid": 6,
+      "query": "buying clothes or other products",
+      "method": "bm25",
+      "polarity_method": "roberta",
+      "mode": "hard",
+      "criteria": {
+        "polarity": "mixed",
+        "setting": "shopping",
+        "min_score": null
+      },
+      "checked_citations": 12,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 0 negative, 0 neutral and 10 mixed. Topics mentioned include buying and selling (7) and clothing (5). No recurring reason was identified in distinct dialogues.",
+      "ids": [
+        "test_181",
+        "dev_346",
+        "dev_157",
+        "dev_178",
+        "dev_334",
+        "dev_409",
+        "test_327",
+        "test_434",
+        "dev_379",
+        "dev_116"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 0,
+        "mixed": 10
+      },
+      "topics": [
+        {
+          "name": "buying and selling",
+          "count": 7,
+          "evidence": [
+            {
+              "id": "test_181",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Mary, do you often do your shopping online?",
+              "cue": "shopping"
+            },
+            {
+              "id": "dev_346",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I saw a beautiful fish in the market the other day, it was orange and blue. I'm thinking of buying some next Sunday.",
+              "cue": "buying"
+            },
+            {
+              "id": "dev_157",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Loving to look beautiful is women's nature. In fact, I am thinking about going to my favorite clothing shop today.",
+              "cue": "shop"
+            },
+            {
+              "id": "dev_178",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Yeah. Do you work on bicycles in addition to selling them?",
+              "cue": "selling"
+            },
+            {
+              "id": "dev_334",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hey. Can you give me a hand with the groceries? And I told you I could do the shopping.",
+              "cue": "shopping"
+            },
+            {
+              "id": "dev_409",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I think that show biz stars have a really easy life. They have lots of money, so they can buy almost anything they want. They're famous, so everyone loves them.",
+              "cue": "buy"
+            },
+            {
+              "id": "test_327",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Yes. You see, I've bought this personal stereo at your shop 3 days ago. And I'm afraid it hasn't really matched up to what I was told about.",
+              "cue": "bought"
+            }
+          ]
+        },
+        {
+          "name": "clothing",
+          "count": 5,
+          "evidence": [
+            {
+              "id": "test_181",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Last week, I tried to buy some clothes online, but I didn't know how to pay for them.",
+              "cue": "clothes"
+            },
+            {
+              "id": "dev_157",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Come on, you think about what to wear almost every day. There are thousands of clothes in your wardrobe.",
+              "cue": "clothes"
+            },
+            {
+              "id": "dev_409",
+              "turn": 6,
+              "speaker": "#Person2#",
+              "text": "Show biz stars have plenty of expenses. That's why they need so much money. They need million of dollars to buy big, seclude houses and wonderful dresses. I bet most show biz stars would prefer to wear jeans and a t-shirt, but they can't because their managers force them to wear clothes they don't like.",
+              "cue": "dresses"
+            },
+            {
+              "id": "test_434",
+              "turn": 28,
+              "speaker": "#Person2#",
+              "text": "Okay, uh, well, look. Look at my running shoes over there.",
+              "cue": "shoes"
+            },
+            {
+              "id": "dev_379",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Yes. How much are these T-shirts?",
+              "cue": "shirts"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "qid": 1,
+      "query": "ordering a meal at a restaurant",
+      "method": "sbert",
+      "polarity_method": "roberta",
+      "mode": "hard",
+      "criteria": {
+        "polarity": null,
+        "setting": null,
+        "min_score": null
+      },
+      "checked_citations": 9,
+      "text": "Of 10 conversations, the classifier labeled 6 positive, 0 negative, 1 neutral and 3 mixed. Topics mentioned include meals and dining (9). No recurring reason was identified in distinct dialogues.",
+      "ids": [
+        "dev_256",
+        "dev_457",
+        "test_330",
+        "test_69",
+        "test_225",
+        "test_325",
+        "test_355",
+        "test_336",
+        "test_223",
+        "dev_23"
+      ],
+      "counts": {
+        "positive": 6,
+        "negative": 0,
+        "neutral": 1,
+        "mixed": 3
+      },
+      "topics": [
+        {
+          "name": "meals and dining",
+          "count": 9,
+          "evidence": [
+            {
+              "id": "dev_256",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "I need to place an order for a couple of sandwiches and drinks. Can you deliver?",
+              "cue": "sandwiches"
+            },
+            {
+              "id": "dev_457",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Yes. Can you show me the menu, please?",
+              "cue": "menu"
+            },
+            {
+              "id": "test_330",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Welcome to Beijing Tasty Restaurant. What can I do for you?",
+              "cue": "Restaurant"
+            },
+            {
+              "id": "test_69",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Good evening. Welcome to our restaurant.",
+              "cue": "restaurant"
+            },
+            {
+              "id": "test_225",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "So, now I need your help again, if you don't mind. I'm taking a date to a restaurant.",
+              "cue": "restaurant"
+            },
+            {
+              "id": "test_325",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Would you show us the menu?",
+              "cue": "menu"
+            },
+            {
+              "id": "test_336",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello sir, welcome to the French Garden Restaurant. How many?",
+              "cue": "Restaurant"
+            },
+            {
+              "id": "test_223",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Is that the Japanese Restaurant?",
+              "cue": "Restaurant"
+            },
+            {
+              "id": "dev_23",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Yes, please. I'd like the steak and mushrooms.",
+              "cue": "steak"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "qid": 2,
+      "query": "applying for a job",
+      "method": "sbert",
+      "polarity_method": "roberta",
+      "mode": "hard",
+      "criteria": {
+        "polarity": null,
+        "setting": null,
+        "min_score": null
+      },
+      "checked_citations": 12,
+      "text": "Of 10 conversations, the classifier labeled 8 positive, 0 negative, 2 neutral and 0 mixed. Topics mentioned include employment (10) and education (2). No recurring reason was identified in distinct dialogues.",
+      "ids": [
+        "test_73",
+        "dev_82",
+        "dev_123",
+        "dev_121",
+        "dev_117",
+        "test_21",
+        "dev_258",
+        "dev_268",
+        "dev_96",
+        "test_466"
+      ],
+      "counts": {
+        "positive": 8,
+        "negative": 0,
+        "neutral": 2,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "employment",
+          "count": 10,
+          "evidence": [
+            {
+              "id": "test_73",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "Why don't you think about applying for a job on the Internet?",
+              "cue": "job"
+            },
+            {
+              "id": "dev_82",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I'd like to find a job.",
+              "cue": "job"
+            },
+            {
+              "id": "dev_123",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Thank you for your interest in this job. You'll be hearing from us. Send the next applicant in on your way out, please.",
+              "cue": "job"
+            },
+            {
+              "id": "dev_121",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Do all jobs provide unemployment?",
+              "cue": "jobs"
+            },
+            {
+              "id": "dev_117",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Hello, Lucy, this is Monica. I'm calling for the accountant position. I saw the information about the vacancy on your company's website. Is it still available?",
+              "cue": "vacancy"
+            },
+            {
+              "id": "test_21",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "Please tell me about work you have done, which qualifies you for this job.",
+              "cue": "job"
+            },
+            {
+              "id": "dev_258",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "In this office, we encourage full attendance by offering a bonus. If you take any leaves, we'll deduct money from your salary.",
+              "cue": "salary"
+            },
+            {
+              "id": "dev_268",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Well, that's all for the interview. Thank you for your interest in this job.",
+              "cue": "interview"
+            },
+            {
+              "id": "dev_96",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "So, now ,have you been asked for an interview, yet?",
+              "cue": "interview"
+            },
+            {
+              "id": "test_466",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I heard that EDD has special services to help me get a job.",
+              "cue": "job"
+            }
+          ]
+        },
+        {
+          "name": "education",
+          "count": 2,
+          "evidence": [
+            {
+              "id": "test_21",
+              "turn": 6,
+              "speaker": "#Person2#",
+              "text": "I passed both the Cambridge Examinations, First Certificate and the Certificate of Proficiency in English. And studied for a year in London at the Lucas Secretarial College, ending with speeds of 120 words per minute in English shorthand and 50 words per minute in typing. I was also trained in office procedure.",
+              "cue": "College"
+            },
+            {
+              "id": "dev_258",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "Well. During the college years, I worked as a trainee every summer at lawyer's offices. Does that count?",
+              "cue": "college"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "qid": 3,
+      "query": "getting medical treatment",
+      "method": "sbert",
+      "polarity_method": "roberta",
+      "mode": "hard",
+      "criteria": {
+        "polarity": null,
+        "setting": null,
+        "min_score": null
+      },
+      "checked_citations": 13,
+      "text": "Of 10 conversations, the classifier labeled 1 positive, 4 negative, 0 neutral and 5 mixed. Topics mentioned include health and treatment (10) and buying and selling (3). No recurring reason was identified in distinct dialogues.",
+      "ids": [
+        "dev_34",
+        "dev_401",
+        "dev_224",
+        "dev_93",
+        "test_302",
+        "test_385",
+        "dev_124",
+        "test_81",
+        "test_438",
+        "dev_21"
+      ],
+      "counts": {
+        "positive": 1,
+        "negative": 4,
+        "neutral": 0,
+        "mixed": 5
+      },
+      "topics": [
+        {
+          "name": "health and treatment",
+          "count": 10,
+          "evidence": [
+            {
+              "id": "dev_34",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Hello, my name is John Keat, and I was hoping I could come in today to see the doctor.",
+              "cue": "doctor"
+            },
+            {
+              "id": "dev_401",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Excuse me. I need to refill this prescription.",
+              "cue": "prescription"
+            },
+            {
+              "id": "dev_224",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Please wait till your name is called. OK. Your bill includes the doctor's fee and the cost for a 3 - day supply of medicine. It comes to one hundred yuan.",
+              "cue": "doctor"
+            },
+            {
+              "id": "dev_93",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hi, there. I think I'm coming down with something. I need some medicine to get me through the next few days.",
+              "cue": "medicine"
+            },
+            {
+              "id": "test_302",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Yes. Is there anything you can give me to get rid of it, Doctor?",
+              "cue": "Doctor"
+            },
+            {
+              "id": "test_385",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I can't believe I still have this pain in my back. This medicine the doctor gave me was supposed to make me feel better by now.",
+              "cue": "pain"
+            },
+            {
+              "id": "dev_124",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Dental clinic. This is Mr. Adams.",
+              "cue": "clinic"
+            },
+            {
+              "id": "test_81",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Excuse me, could you tell me how to get to the school clinic? I've lost my way.",
+              "cue": "clinic"
+            },
+            {
+              "id": "test_438",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Things are going well for me, doctor.",
+              "cue": "doctor"
+            },
+            {
+              "id": "dev_21",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "I'm much better. The stomachache is gone, and the doctor is about to give me another endoscope examination to see whether the ulcer has healed.",
+              "cue": "doctor"
+            }
+          ]
+        },
+        {
+          "name": "buying and selling",
+          "count": 3,
+          "evidence": [
+            {
+              "id": "dev_401",
+              "turn": 10,
+              "speaker": "#Person2#",
+              "text": "Miss, I understand your problem.But it is against the law for us to sell certain medicines without a prescription.It ' s the law. I can't do anything about it.We never sell medicine unless we have a proper prescription. Never.",
+              "cue": "sell"
+            },
+            {
+              "id": "dev_224",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "Good. Here is the receipt. The dispensary is over there. . . By the way, will this be covered by your insurance from work?",
+              "cue": "receipt"
+            },
+            {
+              "id": "test_302",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "OK. Thank you. Where should I buy them?",
+              "cue": "buy"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "qid": 4,
+      "query": "sports and hobbies",
+      "method": "sbert",
+      "polarity_method": "roberta",
+      "mode": "hard",
+      "criteria": {
+        "polarity": "positive",
+        "setting": "leisure",
+        "min_score": null
+      },
+      "checked_citations": 9,
+      "text": "Of 10 conversations, the classifier labeled 10 positive, 0 negative, 0 neutral and 0 mixed. Topics mentioned include sports and exercise (7) and buying and selling (2). No recurring reason was identified in distinct dialogues.",
+      "ids": [
+        "test_435",
+        "dev_13",
+        "dev_8",
+        "dev_471",
+        "test_394",
+        "dev_394",
+        "dev_30",
+        "dev_316",
+        "dev_308",
+        "dev_306"
+      ],
+      "counts": {
+        "positive": 10,
+        "negative": 0,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "sports and exercise",
+          "count": 7,
+          "evidence": [
+            {
+              "id": "test_435",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Well, your papers mention your impressive grade point average. And your test scores meet our admission standards. But we'd like to know if you'd be interested in college sports.",
+              "cue": "sports"
+            },
+            {
+              "id": "dev_13",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "What sports do you think women excel at most?",
+              "cue": "sports"
+            },
+            {
+              "id": "dev_471",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "For the first drive, put the golf ball on the tee, and push the tee into the ground.",
+              "cue": "golf"
+            },
+            {
+              "id": "test_394",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "I watch TV on Saturday morning and went shopping in the afternoon. I played tennis on Sunday.",
+              "cue": "tennis"
+            },
+            {
+              "id": "dev_316",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "Well, my parents have rented a condominium in Florida. I'm going to take long walks along the beach every day and do lots of swimming.",
+              "cue": "swimming"
+            },
+            {
+              "id": "dev_308",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "There will be a live show of football tonight.",
+              "cue": "football"
+            },
+            {
+              "id": "dev_306",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "Well, I really wanted to see the football game.",
+              "cue": "football"
+            }
+          ]
+        },
+        {
+          "name": "buying and selling",
+          "count": 2,
+          "evidence": [
+            {
+              "id": "test_394",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "I watch TV on Saturday morning and went shopping in the afternoon. I played tennis on Sunday.",
+              "cue": "shopping"
+            },
+            {
+              "id": "dev_308",
+              "turn": 8,
+              "speaker": "#Person2#",
+              "text": "What are we waiting for? It's already 7 pm now. Let's buy some drinks and desserts now.",
+              "cue": "buy"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "qid": 5,
+      "query": "transportation and accommodation",
+      "method": "sbert",
+      "polarity_method": "roberta",
+      "mode": "hard",
+      "criteria": {
+        "polarity": "neutral",
+        "setting": "travel",
+        "min_score": null
+      },
+      "checked_citations": 11,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 0 negative, 10 neutral and 0 mixed. Topics mentioned include transport (7) and lodging (4).",
+      "ids": [
+        "dev_239",
+        "dev_144",
+        "test_145",
+        "dev_48",
+        "test_178",
+        "test_97",
+        "dev_404",
+        "dev_119",
+        "test_436",
+        "test_228"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 10,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "transport",
+          "count": 7,
+          "evidence": [
+            {
+              "id": "dev_239",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Yes, unlikely my flight will be 2 hours due to the fog. Would you please keep my reservation?",
+              "cue": "flight"
+            },
+            {
+              "id": "dev_144",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Excuse me. Do you think I can get there in time to catch the 11:30 train?",
+              "cue": "train"
+            },
+            {
+              "id": "dev_48",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Yes, I'd like to book 3 seats to Calgary, Canada on a flight, leaving sometime before next Sunday.",
+              "cue": "flight"
+            },
+            {
+              "id": "dev_404",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Taxi! Taxi!",
+              "cue": "Taxi"
+            },
+            {
+              "id": "dev_119",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Yes. When is the next train to New York City?",
+              "cue": "train"
+            },
+            {
+              "id": "test_436",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Taxi! Taxi!",
+              "cue": "Taxi"
+            },
+            {
+              "id": "test_228",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Yes, I'd like to make a flight reservation for the twenty third of this month.",
+              "cue": "flight"
+            }
+          ]
+        },
+        {
+          "name": "lodging",
+          "count": 4,
+          "evidence": [
+            {
+              "id": "dev_239",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello. Capital Hotel. May I help you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "test_145",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "York Hotel, can I help you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "test_178",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "Well, is there any other hotel nearby?",
+              "cue": "hotel"
+            },
+            {
+              "id": "test_97",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "Have you used any hotel services this morning?",
+              "cue": "hotel"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "qid": 6,
+      "query": "buying clothes or other products",
+      "method": "sbert",
+      "polarity_method": "roberta",
+      "mode": "hard",
+      "criteria": {
+        "polarity": "mixed",
+        "setting": "shopping",
+        "min_score": null
+      },
+      "checked_citations": 14,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 0 negative, 0 neutral and 10 mixed. Topics mentioned include buying and selling (7) and clothing (7). No recurring reason was identified in distinct dialogues.",
+      "ids": [
+        "dev_157",
+        "test_181",
+        "dev_379",
+        "test_268",
+        "test_342",
+        "dev_419",
+        "dev_292",
+        "dev_185",
+        "dev_251",
+        "dev_380"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 0,
+        "mixed": 10
+      },
+      "topics": [
+        {
+          "name": "buying and selling",
+          "count": 7,
+          "evidence": [
+            {
+              "id": "dev_157",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Loving to look beautiful is women's nature. In fact, I am thinking about going to my favorite clothing shop today.",
+              "cue": "shop"
+            },
+            {
+              "id": "test_181",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Mary, do you often do your shopping online?",
+              "cue": "shopping"
+            },
+            {
+              "id": "test_268",
+              "turn": 13,
+              "speaker": "#Person1#",
+              "text": "Because in this duty-free shop, your total expenditure cannot be over $ 300 and you also have one more present to buy for your wife.",
+              "cue": "shop"
+            },
+            {
+              "id": "dev_419",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "Some friends of mine took me to the mall to go shopping. It was so big. I think I could get lost if I went there alone.",
+              "cue": "shopping"
+            },
+            {
+              "id": "dev_185",
+              "turn": 17,
+              "speaker": "#Person1#",
+              "text": "Well, let's just say the tie went on sale. How about $5.00. What do you say?",
+              "cue": "on sale"
+            },
+            {
+              "id": "dev_251",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "There are many art craft items in this shop. I suggest you take your time, and you might find something you like.",
+              "cue": "shop"
+            },
+            {
+              "id": "dev_380",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Yes, I want to buy some shoes to replace the ones I am wearing.",
+              "cue": "buy"
+            }
+          ]
+        },
+        {
+          "name": "clothing",
+          "count": 7,
+          "evidence": [
+            {
+              "id": "dev_157",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Come on, you think about what to wear almost every day. There are thousands of clothes in your wardrobe.",
+              "cue": "clothes"
+            },
+            {
+              "id": "test_181",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Last week, I tried to buy some clothes online, but I didn't know how to pay for them.",
+              "cue": "clothes"
+            },
+            {
+              "id": "dev_379",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Yes. How much are these T-shirts?",
+              "cue": "shirts"
+            },
+            {
+              "id": "test_268",
+              "turn": 10,
+              "speaker": "#Person2#",
+              "text": "That's really cheap for shoes like those. OK, I'll take 5 pairs.",
+              "cue": "shoes"
+            },
+            {
+              "id": "test_342",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Yes, I am looking for a skirt. What's in fashion now?",
+              "cue": "skirt"
+            },
+            {
+              "id": "dev_292",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "Absolutely not. This shirt looked pretty nice on the shelf. But on my fat body, it looks terrible.",
+              "cue": "shirt"
+            },
+            {
+              "id": "dev_380",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Yes, I want to buy some shoes to replace the ones I am wearing.",
+              "cue": "shoes"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    }
+  ]
+}

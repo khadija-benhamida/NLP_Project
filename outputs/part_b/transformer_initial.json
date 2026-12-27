@@ -1,0 +1,753 @@
+{
+  "weights_sha256": "9efebad6b828ab4a1d1a33d55bd2b9623d1904f157b16921c0f31a41806939c8",
+  "model": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+  "revision": "3216a57f2a0d9c45a2e6c20157c20c49fb4bf9c7",
+  "safetensors_revision": "d616e2bdfcdb0ca89d9b6efc4909e1db063af290",
+  "split": "filtered_train",
+  "fingerprint": "f7f7ec281ca8d08f859483b0e3b64fd55bd27039da5a0f27dcce4f33504603f9",
+  "size": 12426,
+  "seed": 42,
+  "batch_size": 128,
+  "longest_tokens": 88,
+  "unique_clauses": 141904,
+  "counts": {
+    "mixed": 7366,
+    "negative": 1284,
+    "positive": 3200,
+    "neutral": 576
+  },
+  "vader_counts": {
+    "positive": 5834,
+    "neutral": 4773,
+    "mixed": 1125,
+    "negative": 694
+  },
+  "vader_rows_transformer_columns": {
+    "positive": {
+      "mixed": 3699,
+      "negative": 64,
+      "positive": 2060,
+      "neutral": 11
+    },
+    "neutral": {
+      "mixed": 2093,
+      "neutral": 564,
+      "positive": 1125,
+      "negative": 991
+    },
+    "mixed": {
+      "mixed": 1092,
+      "positive": 12,
+      "negative": 21
+    },
+    "negative": {
+      "mixed": 482,
+      "negative": 208,
+      "positive": 3,
+      "neutral": 1
+    }
+  },
+  "examples": [
+    {
+      "id": "train_368",
+      "polarity": "negative",
+      "evidence": [
+        {
+          "turn": 1,
+          "speaker": "#Person1#",
+          "clause": "I simply couldn't help giving him the fish-eye when I knew all that.",
+          "target_source": "clause",
+          "target_hint": "I simply couldn't help giving him the fish-eye when I knew all that.",
+          "probabilities": {
+            "negative": 0.5901139974594116,
+            "neutral": 0.36358925700187683,
+            "positive": 0.04629673808813095
+          },
+          "sign": "negative",
+          "origin": "model"
+        },
+        {
+          "turn": 3,
+          "speaker": "#Person1#",
+          "clause": "he disappointed us very much this time.",
+          "target_source": "previous_turn",
+          "target_hint": "But Ben is not a bad man. I know him from A to Z.",
+          "probabilities": {
+            "negative": 0.8961631059646606,
+            "neutral": 0.09446848928928375,
+            "positive": 0.009368387050926685
+          },
+          "sign": "negative",
+          "origin": "model"
+        }
+      ],
+      "vader": "mixed",
+      "candidates": [
+        {
+          "text": "I simply couldn't help giving him the fish-eye when I knew all that.",
+          "probabilities": {
+            "negative": 0.5901139974594116,
+            "neutral": 0.36358925700187683,
+            "positive": 0.04629673808813095
+          },
+          "decision": "negative"
+        },
+        {
+          "text": "Ben is not a bad man.",
+          "probabilities": {
+            "negative": 0.1400158554315567,
+            "neutral": 0.4893611967563629,
+            "positive": 0.3706229627132416
+          },
+          "decision": "neutral"
+        },
+        {
+          "text": "I know him from A to Z.",
+          "probabilities": {
+            "negative": 0.007170866709202528,
+            "neutral": 0.7724148631095886,
+            "positive": 0.22041422128677368
+          },
+          "decision": "neutral"
+        },
+        {
+          "text": "he disappointed us very much this time.",
+          "probabilities": {
+            "negative": 0.8961631059646606,
+            "neutral": 0.09446848928928375,
+            "positive": 0.009368387050926685
+          },
+          "decision": "negative"
+        },
+        {
+          "text": "I can understand that.",
+          "probabilities": {
+            "negative": 0.10231384634971619,
+            "neutral": 0.6989390254020691,
+            "positive": 0.19874714314937592
+          },
+          "decision": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "train_1287",
+      "polarity": "mixed",
+      "evidence": [
+        {
+          "turn": 2,
+          "speaker": "#Person2#",
+          "clause": "I love it there.",
+          "target_source": "previous_turn",
+          "target_hint": "We were advised to have a holiday by the lake. What's your opinion?",
+          "probabilities": {
+            "negative": 0.005010004620999098,
+            "neutral": 0.013412341475486755,
+            "positive": 0.9815776944160461
+          },
+          "sign": "positive",
+          "origin": "model"
+        },
+        {
+          "turn": 3,
+          "speaker": "#Person1#",
+          "clause": "it is too far away.",
+          "target_source": "previous_turn",
+          "target_hint": "I suggest we go to the seashore. I love it there.",
+          "probabilities": {
+            "negative": 0.7052767872810364,
+            "neutral": 0.2754647731781006,
+            "positive": 0.019258461892604828
+          },
+          "sign": "negative",
+          "origin": "model"
+        },
+        {
+          "turn": 4,
+          "speaker": "#Person2#",
+          "clause": "That's a good idea.",
+          "target_source": "previous_turn",
+          "target_hint": "But it is too far away. How about going to the mountains?",
+          "probabilities": {
+            "negative": 0.012715158984065056,
+            "neutral": 0.059490036219358444,
+            "positive": 0.927794873714447
+          },
+          "sign": "positive",
+          "origin": "model"
+        }
+      ],
+      "vader": "positive",
+      "candidates": [
+        {
+          "text": "We were advised to have a holiday by the lake.",
+          "probabilities": {
+            "negative": 0.01289745420217514,
+            "neutral": 0.9167889356613159,
+            "positive": 0.07031358033418655
+          },
+          "decision": "neutral"
+        },
+        {
+          "text": "What's your opinion?",
+          "probabilities": {
+            "negative": 0.05391354858875275,
+            "neutral": 0.8915397524833679,
+            "positive": 0.05454665794968605
+          },
+          "decision": "neutral"
+        },
+        {
+          "text": "I suggest we go to the seashore.",
+          "probabilities": {
+            "negative": 0.041227299720048904,
+            "neutral": 0.7852820754051208,
+            "positive": 0.17349064350128174
+          },
+          "decision": "neutral"
+        },
+        {
+          "text": "I love it there.",
+          "probabilities": {
+            "negative": 0.005010004620999098,
+            "neutral": 0.013412341475486755,
+            "positive": 0.9815776944160461
+          },
+          "decision": "positive"
+        },
+        {
+          "text": "it is too far away.",
+          "probabilities": {
+            "negative": 0.7052767872810364,
+            "neutral": 0.2754647731781006,
+            "positive": 0.019258461892604828
+          },
+          "decision": "negative"
+        },
+        {
+          "text": "How about going to the mountains?",
+          "probabilities": {
+            "negative": 0.023546528071165085,
+            "neutral": 0.9096556901931763,
+            "positive": 0.06679775565862656
+          },
+          "decision": "neutral"
+        },
+        {
+          "text": "That's a good idea.",
+          "probabilities": {
+            "negative": 0.012715158984065056,
+            "neutral": 0.059490036219358444,
+            "positive": 0.927794873714447
+          },
+          "decision": "positive"
+        }
+      ]
+    },
+    {
+      "id": "train_3128",
+      "polarity": "negative",
+      "evidence": [
+        {
+          "turn": 1,
+          "speaker": "#Person1#",
+          "clause": "Allan, I am really disappointed by your lack of effort on this project.",
+          "target_source": "clause",
+          "target_hint": "Allan, I am really disappointed by your lack of effort on this project.",
+          "probabilities": {
+            "negative": 0.9433581829071045,
+            "neutral": 0.05131462961435318,
+            "positive": 0.005327178630977869
+          },
+          "sign": "negative",
+          "origin": "model"
+        },
+        {
+          "turn": 3,
+          "speaker": "#Person1#",
+          "clause": "No, I'm sorry.",
+          "target_source": "clause",
+          "target_hint": "No, I'm sorry.",
+          "probabilities": {
+            "negative": 0.7050254940986633,
+            "neutral": 0.2700182795524597,
+            "positive": 0.024956177920103073
+          },
+          "sign": "negative",
+          "origin": "model"
+        },
+        {
+          "turn": 3,
+          "speaker": "#Person1#",
+          "clause": "I disagree.",
+          "target_source": "clause",
+          "target_hint": "I disagree.",
+          "probabilities": {
+            "negative": 0.5436740517616272,
+            "neutral": 0.42700228095054626,
+            "positive": 0.029323667287826538
+          },
+          "sign": "negative",
+          "origin": "model"
+        },
+        {
+          "turn": 4,
+          "speaker": "#Person2#",
+          "clause": "I'm sorry you feel that way.",
+          "target_source": "previous_turn",
+          "target_hint": "No, I'm sorry. I disagree. I don't think you'Ve been working at full speed at all.",
+          "probabilities": {
+            "negative": 0.8836968541145325,
+            "neutral": 0.10715869069099426,
+            "positive": 0.009144513867795467
+          },
+          "sign": "negative",
+          "origin": "model"
+        }
+      ],
+      "vader": "negative",
+      "candidates": [
+        {
+          "text": "Allan, I am really disappointed by your lack of effort on this project.",
+          "probabilities": {
+            "negative": 0.9433581829071045,
+            "neutral": 0.05131462961435318,
+            "positive": 0.005327178630977869
+          },
+          "decision": "negative"
+        },
+        {
+          "text": "Look, Sally.",
+          "probabilities": {
+            "negative": 0.03694440424442291,
+            "neutral": 0.602186381816864,
+            "positive": 0.36086922883987427
+          },
+          "decision": "neutral"
+        },
+        {
+          "text": "I'Ve put just as much work into this as anybody else.",
+          "probabilities": {
+            "negative": 0.09187635034322739,
+            "neutral": 0.40992340445518494,
+            "positive": 0.4982002377510071
+          },
+          "decision": "neutral"
+        },
+        {
+          "text": "No, I'm sorry.",
+          "probabilities": {
+            "negative": 0.7050254940986633,
+            "neutral": 0.2700182795524597,
+            "positive": 0.024956177920103073
+          },
+          "decision": "negative"
+        },
+        {
+          "text": "I disagree.",
+          "probabilities": {
+            "negative": 0.5436740517616272,
+            "neutral": 0.42700228095054626,
+            "positive": 0.029323667287826538
+          },
+          "decision": "negative"
+        },
+        {
+          "text": "I don't think you'Ve been working at full speed at all.",
+          "probabilities": {
+            "negative": 0.49270257353782654,
+            "neutral": 0.4671573042869568,
+            "positive": 0.04014011472463608
+          },
+          "decision": "neutral"
+        },
+        {
+          "text": "Well.",
+          "probabilities": {
+            "negative": 0.08900833129882812,
+            "neutral": 0.594285786151886,
+            "positive": 0.3167058825492859
+          },
+          "decision": "neutral"
+        },
+        {
+          "text": "I'm sorry you feel that way.",
+          "probabilities": {
+            "negative": 0.8836968541145325,
+            "neutral": 0.10715869069099426,
+            "positive": 0.009144513867795467
+          },
+          "decision": "negative"
+        }
+      ]
+    },
+    {
+      "id": "train_4327",
+      "polarity": "positive",
+      "evidence": [
+        {
+          "turn": 2,
+          "speaker": "#Person2#",
+          "clause": "Oh, that sounds great!",
+          "target_source": "previous_turn",
+          "target_hint": "Would you like to have dinner with me tonight?",
+          "probabilities": {
+            "negative": 0.004804056603461504,
+            "neutral": 0.013042232021689415,
+            "positive": 0.9821536540985107
+          },
+          "sign": "positive",
+          "origin": "model"
+        },
+        {
+          "turn": 4,
+          "speaker": "#Person2#",
+          "clause": "Yes, that would be perfect.",
+          "target_source": "previous_turn",
+          "target_hint": "I'll pick you up at. . . say, 7, 30?",
+          "probabilities": {
+            "negative": 0.005763741210103035,
+            "neutral": 0.019100841134786606,
+            "positive": 0.9751353859901428
+          },
+          "sign": "positive",
+          "origin": "model"
+        }
+      ],
+      "vader": "positive",
+      "candidates": [
+        {
+          "text": "Oh, that sounds great!",
+          "probabilities": {
+            "negative": 0.004804056603461504,
+            "neutral": 0.013042232021689415,
+            "positive": 0.9821536540985107
+          },
+          "decision": "positive"
+        },
+        {
+          "text": "I'll pick you up at.",
+          "probabilities": {
+            "negative": 0.018505429849028587,
+            "neutral": 0.868988573551178,
+            "positive": 0.11250599473714828
+          },
+          "decision": "neutral"
+        },
+        {
+          "text": "say, 7, 30?",
+          "probabilities": {
+            "negative": 0.027685992419719696,
+            "neutral": 0.9219375252723694,
+            "positive": 0.05037650465965271
+          },
+          "decision": "neutral"
+        },
+        {
+          "text": "Yes, that would be perfect.",
+          "probabilities": {
+            "negative": 0.005763741210103035,
+            "neutral": 0.019100841134786606,
+            "positive": 0.9751353859901428
+          },
+          "decision": "positive"
+        },
+        {
+          "text": "See you tonight then.",
+          "probabilities": {
+            "negative": 0.009765300899744034,
+            "neutral": 0.5895740389823914,
+            "positive": 0.4006606936454773
+          },
+          "decision": "neutral"
+        },
+        {
+          "text": "for inviting me.",
+          "probabilities": {
+            "negative": 0.024407444521784782,
+            "neutral": 0.6537041664123535,
+            "positive": 0.32188838720321655
+          },
+          "decision": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "train_5437",
+      "polarity": "negative",
+      "evidence": [
+        {
+          "turn": 2,
+          "speaker": "#Person2#",
+          "clause": "Unfortunately, he has left for the day.",
+          "target_source": "previous_turn",
+          "target_hint": "May I speak to Mr. Thomas?",
+          "probabilities": {
+            "negative": 0.79008549451828,
+            "neutral": 0.20047138631343842,
+            "positive": 0.009443162009119987
+          },
+          "sign": "negative",
+          "origin": "model"
+        }
+      ],
+      "vader": "neutral",
+      "candidates": [
+        {
+          "text": "May I speak to Mr.",
+          "probabilities": {
+            "negative": 0.03774966672062874,
+            "neutral": 0.7855406403541565,
+            "positive": 0.17670969665050507
+          },
+          "decision": "neutral"
+        },
+        {
+          "text": "Thomas?",
+          "probabilities": {
+            "negative": 0.029977355152368546,
+            "neutral": 0.8628276586532593,
+            "positive": 0.10719495266675949
+          },
+          "decision": "neutral"
+        },
+        {
+          "text": "Unfortunately, he has left for the day.",
+          "probabilities": {
+            "negative": 0.79008549451828,
+            "neutral": 0.20047138631343842,
+            "positive": 0.009443162009119987
+          },
+          "decision": "negative"
+        },
+        {
+          "text": "it is urgent.",
+          "probabilities": {
+            "negative": 0.1363707333803177,
+            "neutral": 0.6710023283958435,
+            "positive": 0.192626953125
+          },
+          "decision": "neutral"
+        },
+        {
+          "text": "leave this message into him",
+          "probabilities": {
+            "negative": 0.18210560083389282,
+            "neutral": 0.7797503471374512,
+            "positive": 0.038144029676914215
+          },
+          "decision": "neutral"
+        },
+        {
+          "text": "I'll make sure he gets the message.",
+          "probabilities": {
+            "negative": 0.04256319999694824,
+            "neutral": 0.7445490956306458,
+            "positive": 0.2128877192735672
+          },
+          "decision": "neutral"
+        }
+      ]
+    },
+    {
+      "id": "train_9213",
+      "polarity": "mixed",
+      "evidence": [
+        {
+          "turn": 2,
+          "speaker": "#Person2#",
+          "clause": "I don't like pictures of people who pose for the camera.",
+          "target_source": "clause",
+          "target_hint": "I don't like pictures of people who pose for the camera.",
+          "probabilities": {
+            "negative": 0.8018873929977417,
+            "neutral": 0.1860373169183731,
+            "positive": 0.01207530777901411
+          },
+          "sign": "negative",
+          "origin": "model"
+        },
+        {
+          "turn": 2,
+          "speaker": "#Person2#",
+          "clause": "I like people who are going about their daily business without being aware of the camera.",
+          "target_source": "clause",
+          "target_hint": "I like people who are going about their daily business without being aware of the camera.",
+          "probabilities": {
+            "negative": 0.04220294952392578,
+            "neutral": 0.3839506506919861,
+            "positive": 0.5738463997840881
+          },
+          "sign": "positive",
+          "origin": "model"
+        }
+      ],
+      "vader": "mixed",
+      "candidates": [
+        {
+          "text": "Do you let people know when you are taking pictures of them.",
+          "probabilities": {
+            "negative": 0.04341999813914299,
+            "neutral": 0.9215031266212463,
+            "positive": 0.03507682681083679
+          },
+          "decision": "neutral"
+        },
+        {
+          "text": "I try not to.",
+          "probabilities": {
+            "negative": 0.2726924419403076,
+            "neutral": 0.5808483958244324,
+            "positive": 0.14645911753177643
+          },
+          "decision": "neutral"
+        },
+        {
+          "text": "I don't like pictures of people who pose for the camera.",
+          "probabilities": {
+            "negative": 0.8018873929977417,
+            "neutral": 0.1860373169183731,
+            "positive": 0.01207530777901411
+          },
+          "decision": "negative"
+        },
+        {
+          "text": "I like people who are going about their daily business without being aware of the camera.",
+          "probabilities": {
+            "negative": 0.04220294952392578,
+            "neutral": 0.3839506506919861,
+            "positive": 0.5738463997840881
+          },
+          "decision": "positive"
+        }
+      ]
+    }
+  ],
+  "synthetic_checks": [
+    {
+      "id": "synthetic_0",
+      "polarity": "neutral",
+      "evidence": []
+    },
+    {
+      "id": "synthetic_1",
+      "polarity": "positive",
+      "evidence": [
+        {
+          "turn": 1,
+          "speaker": 0,
+          "clause": "I love this hotel.",
+          "target_source": "clause",
+          "target_hint": "I love this hotel.",
+          "probabilities": {
+            "negative": 0.009470125660300255,
+            "neutral": 0.019012082368135452,
+            "positive": 0.9715177416801453
+          },
+          "sign": "positive",
+          "origin": "model"
+        }
+      ]
+    },
+    {
+      "id": "synthetic_2",
+      "polarity": "negative",
+      "evidence": [
+        {
+          "turn": 1,
+          "speaker": 0,
+          "clause": "I hate this hotel.",
+          "target_source": "clause",
+          "target_hint": "I hate this hotel.",
+          "probabilities": {
+            "negative": 0.934061586856842,
+            "neutral": 0.05662475526332855,
+            "positive": 0.009313668124377728
+          },
+          "sign": "negative",
+          "origin": "model"
+        }
+      ]
+    },
+    {
+      "id": "synthetic_3",
+      "polarity": "mixed",
+      "evidence": [
+        {
+          "turn": 1,
+          "speaker": 0,
+          "clause": "I love the food.",
+          "target_source": "clause",
+          "target_hint": "I love the food.",
+          "probabilities": {
+            "negative": 0.0038287444040179253,
+            "neutral": 0.015512858517467976,
+            "positive": 0.9806584119796753
+          },
+          "sign": "positive",
+          "origin": "model"
+        },
+        {
+          "turn": 2,
+          "speaker": 1,
+          "clause": "I hate the service.",
+          "target_source": "clause",
+          "target_hint": "I hate the service.",
+          "probabilities": {
+            "negative": 0.9338896870613098,
+            "neutral": 0.05657938867807388,
+            "positive": 0.009530948475003242
+          },
+          "sign": "negative",
+          "origin": "model"
+        }
+      ]
+    },
+    {
+      "id": "synthetic_4",
+      "polarity": "negative",
+      "evidence": [
+        {
+          "turn": 1,
+          "speaker": 0,
+          "clause": "I don't like it.",
+          "target_source": "clause",
+          "target_hint": "I don't like it.",
+          "probabilities": {
+            "negative": 0.8670691847801208,
+            "neutral": 0.1220986619591713,
+            "positive": 0.010832216590642929
+          },
+          "sign": "negative",
+          "origin": "model"
+        },
+        {
+          "turn": 2,
+          "speaker": 1,
+          "clause": "I agree.",
+          "target_source": "previous_turn",
+          "target_hint": "I don't like it.",
+          "probabilities": {
+            "negative": 0.05590948462486267,
+            "neutral": 0.6024489998817444,
+            "positive": 0.34164151549339294
+          },
+          "sign": "negative",
+          "origin": "endorsement"
+        }
+      ]
+    }
+  ],
+  "device": "cuda",
+  "model_bytes": 500982668,
+  "parameters": 124647939,
+  "load_seconds": 5.76512990007177,
+  "scoring_seconds": 70.20247379969805,
+  "inference_seconds": 64.77211689995602,
+  "torch": "2.5.1",
+  "transformers": "4.52.4",
+  "peak_process_bytes": 1228881920,
+  "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+  "peak_gpu_bytes": 748900864,
+  "cuda": "12.1"
+}

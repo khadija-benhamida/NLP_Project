@@ -1,0 +1,279 @@
+{
+  "note": "Selected training examples, not a test set. Some wording resembles training prototypes.",
+  "lexical": {
+    "text": "Of 4 conversations, the classifier labeled 2 positive, 0 negative, 0 neutral and 2 mixed. No common topic was identified. No recurring reason was identified in distinct dialogues.",
+    "ids": [
+      "train_11277",
+      "train_10415",
+      "train_3420",
+      "train_1028"
+    ],
+    "counts": {
+      "positive": 2,
+      "negative": 0,
+      "neutral": 0,
+      "mixed": 2
+    },
+    "topics": [],
+    "reasons": {
+      "positive": [],
+      "negative": []
+    }
+  },
+  "clause_only": {
+    "text": "Of 4 conversations, the classifier labeled 2 positive, 0 negative, 0 neutral and 2 mixed. No common topic was identified. No recurring reason was identified in distinct dialogues.",
+    "ids": [
+      "train_11277",
+      "train_10415",
+      "train_3420",
+      "train_1028"
+    ],
+    "counts": {
+      "positive": 2,
+      "negative": 0,
+      "neutral": 0,
+      "mixed": 2
+    },
+    "topics": [],
+    "reasons": {
+      "positive": [],
+      "negative": []
+    }
+  },
+  "semantic": {
+    "text": "Of 4 conversations, the classifier labeled 2 positive, 0 negative, 0 neutral and 2 mixed. No common topic was identified. Recurring positive cues include good value (2). Recurring negative cues include high cost (2).",
+    "ids": [
+      "train_11277",
+      "train_10415",
+      "train_3420",
+      "train_1028"
+    ],
+    "counts": {
+      "positive": 2,
+      "negative": 0,
+      "neutral": 0,
+      "mixed": 2
+    },
+    "topics": [],
+    "reasons": {
+      "positive": [
+        {
+          "name": "good value",
+          "count": 2,
+          "evidence": [
+            {
+              "turn": 9,
+              "clause": "That's not bad.",
+              "sign": "positive",
+              "context": true,
+              "name": "good value",
+              "anchor_id": "train_2504",
+              "anchor_turn": 10,
+              "cosine": 0.648930013179779,
+              "margin": 0.32529589533805847,
+              "runner_up": "other",
+              "id": "train_3420",
+              "speaker": "#Person1#",
+              "text": "$ 308! That's not bad.",
+              "cue": "That's not bad.",
+              "previous": {
+                "turn": 8,
+                "speaker": "#Person2#",
+                "text": "The price will be $ 308 a night."
+              }
+            },
+            {
+              "turn": 8,
+              "clause": "No, it's pretty good.",
+              "sign": "positive",
+              "context": true,
+              "name": "good value",
+              "anchor_id": "train_647",
+              "anchor_turn": 10,
+              "cosine": 0.6002949476242065,
+              "margin": 0.17823061347007751,
+              "runner_up": "other",
+              "id": "train_1028",
+              "speaker": "#Person2#",
+              "text": "No, it's pretty good. Why not give the landlord a call?",
+              "cue": "No, it's pretty good.",
+              "previous": {
+                "turn": 7,
+                "speaker": "#Person1#",
+                "text": "Oh, here's one. It's looks like its in this neighborhood, $ 600 a month. That's not to bad."
+              }
+            }
+          ]
+        }
+      ],
+      "negative": [
+        {
+          "name": "high cost",
+          "count": 2,
+          "evidence": [
+            {
+              "turn": 10,
+              "clause": "That's sheer robbery.",
+              "sign": "negative",
+              "context": true,
+              "name": "high cost",
+              "anchor_id": "train_1785",
+              "anchor_turn": 5,
+              "cosine": 0.8270947337150574,
+              "margin": 0.35697662830352783,
+              "runner_up": "other",
+              "id": "train_11277",
+              "speaker": "#Person2#",
+              "text": "That's sheer robbery. I'm sure you can do better than that.",
+              "cue": "That's sheer robbery.",
+              "previous": {
+                "turn": 9,
+                "speaker": "#Person1#",
+                "text": "$ 100."
+              }
+            },
+            {
+              "turn": 5,
+              "clause": "That's way too much money.",
+              "sign": "negative",
+              "context": true,
+              "name": "high cost",
+              "anchor_id": "train_2470",
+              "anchor_turn": 5,
+              "cosine": 0.9920631647109985,
+              "margin": 0.448846697807312,
+              "runner_up": "other",
+              "id": "train_10415",
+              "speaker": "#Person1#",
+              "text": "That's way too much money.",
+              "cue": "That's way too much money.",
+              "previous": {
+                "turn": 4,
+                "speaker": "#Person2#",
+                "text": "The rent is $ 1050 each month."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "hybrid": {
+    "text": "Of 4 conversations, the classifier labeled 2 positive, 0 negative, 0 neutral and 2 mixed. No common topic was identified. Recurring positive cues include good value (2). Recurring negative cues include high cost (2).",
+    "ids": [
+      "train_11277",
+      "train_10415",
+      "train_3420",
+      "train_1028"
+    ],
+    "counts": {
+      "positive": 2,
+      "negative": 0,
+      "neutral": 0,
+      "mixed": 2
+    },
+    "topics": [],
+    "reasons": {
+      "positive": [
+        {
+          "name": "good value",
+          "count": 2,
+          "evidence": [
+            {
+              "turn": 9,
+              "clause": "That's not bad.",
+              "sign": "positive",
+              "context": true,
+              "name": "good value",
+              "anchor_id": "train_2504",
+              "anchor_turn": 10,
+              "cosine": 0.648930013179779,
+              "margin": 0.32529589533805847,
+              "runner_up": "other",
+              "id": "train_3420",
+              "speaker": "#Person1#",
+              "text": "$ 308! That's not bad.",
+              "cue": "That's not bad.",
+              "previous": {
+                "turn": 8,
+                "speaker": "#Person2#",
+                "text": "The price will be $ 308 a night."
+              }
+            },
+            {
+              "turn": 8,
+              "clause": "No, it's pretty good.",
+              "sign": "positive",
+              "context": true,
+              "name": "good value",
+              "anchor_id": "train_647",
+              "anchor_turn": 10,
+              "cosine": 0.6002949476242065,
+              "margin": 0.17823061347007751,
+              "runner_up": "other",
+              "id": "train_1028",
+              "speaker": "#Person2#",
+              "text": "No, it's pretty good. Why not give the landlord a call?",
+              "cue": "No, it's pretty good.",
+              "previous": {
+                "turn": 7,
+                "speaker": "#Person1#",
+                "text": "Oh, here's one. It's looks like its in this neighborhood, $ 600 a month. That's not to bad."
+              }
+            }
+          ]
+        }
+      ],
+      "negative": [
+        {
+          "name": "high cost",
+          "count": 2,
+          "evidence": [
+            {
+              "turn": 10,
+              "clause": "That's sheer robbery.",
+              "sign": "negative",
+              "context": true,
+              "name": "high cost",
+              "anchor_id": "train_1785",
+              "anchor_turn": 5,
+              "cosine": 0.8270947337150574,
+              "margin": 0.35697662830352783,
+              "runner_up": "other",
+              "id": "train_11277",
+              "speaker": "#Person2#",
+              "text": "That's sheer robbery. I'm sure you can do better than that.",
+              "cue": "That's sheer robbery.",
+              "previous": {
+                "turn": 9,
+                "speaker": "#Person1#",
+                "text": "$ 100."
+              }
+            },
+            {
+              "turn": 5,
+              "clause": "That's way too much money.",
+              "sign": "negative",
+              "context": true,
+              "name": "high cost",
+              "anchor_id": "train_2470",
+              "anchor_turn": 5,
+              "cosine": 0.9920631647109985,
+              "margin": 0.448846697807312,
+              "runner_up": "other",
+              "id": "train_10415",
+              "speaker": "#Person1#",
+              "text": "That's way too much money.",
+              "cue": "That's way too much money.",
+              "previous": {
+                "turn": 4,
+                "speaker": "#Person2#",
+                "text": "The rent is $ 1050 each month."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+[
+ ["ordering a meal at a restaurant",null,null,"Ordering, recommending or serving food in a restaurant or takeaway service."],
+ ["applying for a job",null,null,"A job application, interview or concrete application process."],
+ ["getting medical treatment",null,null,"Seeking or receiving medical advice, examination or treatment."],
+ ["sports and hobbies","positive","leisure","Favorable views of recreational activities or hobbies in a leisure context."],
+ ["transportation and accommodation","neutral","travel","Factual passenger transport, accommodation or travel arrangements without substantive judgments."],
+ ["buying clothes or other products","mixed","shopping","Shopping for goods with both favorable and unfavorable evaluations."]
+]

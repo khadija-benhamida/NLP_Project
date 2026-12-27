@@ -1,0 +1,22 @@
+{
+  "n": 30,
+  "observed": 0.9,
+  "kappa": 0.8600311041990669,
+  "conflicts": [
+    [
+      "test_331",
+      "positive",
+      "neutral"
+    ],
+    [
+      "dev_226",
+      "mixed",
+      "neutral"
+    ],
+    [
+      "dev_3",
+      "mixed",
+      "negative"
+    ]
+  ]
+}

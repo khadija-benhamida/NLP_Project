@@ -1,0 +1,8 @@
+# Part B checks the SHA-256 of these exact files across operating systems.
+scripts/official_queries.json -text whitespace=cr-at-eol
+outputs/part_b/calibration/ai_reference.json -text whitespace=cr-at-eol
+outputs/part_b/official/sample.json -text whitespace=cr-at-eol
+outputs/part_b/official/pool.json -text whitespace=cr-at-eol
+outputs/part_b/official/adjudication.json text eol=lf
+src/dsproj/synthesis.py text eol=lf
+src/dsproj/semantic_reasons.py text eol=lf

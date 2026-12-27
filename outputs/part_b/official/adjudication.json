@@ -1,0 +1,32 @@
+{
+  "test_331": {
+    "A": "positive",
+    "B": "neutral",
+    "label": "positive",
+    "evidence": [
+      [6, "#Person2#", "As it's the safest way."]
+    ],
+    "reason": "Person2 recommends registered mail for the watch and explicitly ranks it highest for safety. The price comparison in turn 2 alone would be factual. The recommendation and the safety judgment together support a favorable opinion."
+  },
+  "dev_226": {
+    "A": "mixed",
+    "B": "neutral",
+    "label": "neutral",
+    "evidence": [
+      [7, "#Person1#", "Your light cardboard box won't do."],
+      [10, "#Person2#", "Is it all right this time?"],
+      [11, "#Person1#", "Yes."]
+    ],
+    "reason": "The clerk explains a packing requirement for fragile vases. Rejecting the first box and confirming that the replacement meets the rule are procedural decisions. Neither turn expresses a complaint or praise."
+  },
+  "dev_3": {
+    "A": "mixed",
+    "B": "negative",
+    "label": "mixed",
+    "evidence": [
+      [4, "#Person2#", "Are you stupid?"],
+      [13, "#Person1#", "Wow. Sounds fantastic!"]
+    ],
+    "reason": "Person2 insults Person1. Person1 later reacts to the alien story with apparent enthusiasm. Disbelief is plausible, but the exclamations support a favorable reading and there is no clear sarcasm cue. Both speakers and both targets count."
+  }
+}

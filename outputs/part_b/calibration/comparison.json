@@ -1,0 +1,2518 @@
+{
+  "origin": "AI second review, training only, no human validation",
+  "thresholds": {
+    "vader": [
+      0.25,
+      0.35
+    ],
+    "transformer": [
+      0.5,
+      0.7
+    ]
+  },
+  "results": {
+    "vader_baseline": {
+      "macro": 0.5798484848484848,
+      "classes": {
+        "positive": {
+          "support": 12,
+          "precision": 0.47619047619047616,
+          "recall": 0.8333333333333334,
+          "f1": 0.6060606060606061
+        },
+        "negative": {
+          "support": 7,
+          "precision": 0.6,
+          "recall": 0.42857142857142855,
+          "f1": 0.5
+        },
+        "neutral": {
+          "support": 12,
+          "precision": 0.6111111111111112,
+          "recall": 0.9166666666666666,
+          "f1": 0.7333333333333333
+        },
+        "mixed": {
+          "support": 19,
+          "precision": 1.0,
+          "recall": 0.3157894736842105,
+          "f1": 0.48
+        }
+      },
+      "weighted": 0.541754032320616,
+      "clear_only": 0.7020687645687645,
+      "leave_one_out_delta_range": [
+        0.0,
+        0.0
+      ],
+      "bands": {
+        "1-5": {
+          "n": 12,
+          "nonmixed": 7,
+          "false_mixed": [],
+          "neutral_to_mixed": 0,
+          "missed_mixed": 3
+        },
+        "6-10": {
+          "n": 20,
+          "nonmixed": 17,
+          "false_mixed": [],
+          "neutral_to_mixed": 0,
+          "missed_mixed": 3
+        },
+        "11+": {
+          "n": 18,
+          "nonmixed": 7,
+          "false_mixed": [],
+          "neutral_to_mixed": 0,
+          "missed_mixed": 7
+        }
+      },
+      "paired": [
+        {
+          "id": "train_1032",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_1844",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_206",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_10706",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7114",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7816",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_7211",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7640",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_5318",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_1489",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_2586",
+          "label": "mixed",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_996",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_10159",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_3368",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_10665",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_2399",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_6229",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_2360",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_9972",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_7662",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_6419",
+          "label": "negative",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_6220",
+          "label": "negative",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_12291",
+          "label": "positive",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_9317",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_9816",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_10212",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_1049",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_9390",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_5944",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7014",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_9537",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_11631",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_9956",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_11626",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_10963",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_11389",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_6442",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_6199",
+          "label": "negative",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_2501",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_10579",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_29",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_1866",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_10742",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_5930",
+          "label": "mixed",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_5771",
+          "label": "positive",
+          "uncertain": "yes",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_3088",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7401",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_10365",
+          "label": "positive",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_11797",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_2546",
+          "label": "mixed",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "neutral"
+        }
+      ]
+    },
+    "vader_strict": {
+      "macro": 0.5650084813984245,
+      "classes": {
+        "positive": {
+          "support": 12,
+          "precision": 0.45454545454545453,
+          "recall": 0.8333333333333334,
+          "f1": 0.5882352941176471
+        },
+        "negative": {
+          "support": 7,
+          "precision": 0.75,
+          "recall": 0.42857142857142855,
+          "f1": 0.5454545454545454
+        },
+        "neutral": {
+          "support": 12,
+          "precision": 0.5789473684210527,
+          "recall": 0.9166666666666666,
+          "f1": 0.7096774193548387
+        },
+        "mixed": {
+          "support": 19,
+          "precision": 1.0,
+          "recall": 0.2631578947368421,
+          "f1": 0.4166666666666667
+        }
+      },
+      "weighted": 0.5251869254239936,
+      "clear_only": 0.697037037037037,
+      "leave_one_out_delta_range": [
+        -0.020760675811826723,
+        0.005449657869012636
+      ],
+      "bands": {
+        "1-5": {
+          "n": 12,
+          "nonmixed": 7,
+          "false_mixed": [],
+          "neutral_to_mixed": 0,
+          "missed_mixed": 3
+        },
+        "6-10": {
+          "n": 20,
+          "nonmixed": 17,
+          "false_mixed": [],
+          "neutral_to_mixed": 0,
+          "missed_mixed": 3
+        },
+        "11+": {
+          "n": 18,
+          "nonmixed": 7,
+          "false_mixed": [],
+          "neutral_to_mixed": 0,
+          "missed_mixed": 8
+        }
+      },
+      "paired": [
+        {
+          "id": "train_1032",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_1844",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_206",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_10706",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7114",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7816",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_7211",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7640",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_5318",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_1489",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_2586",
+          "label": "mixed",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_996",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_10159",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_3368",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_10665",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_2399",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_6229",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_2360",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_9972",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_7662",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_6419",
+          "label": "negative",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_6220",
+          "label": "negative",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_12291",
+          "label": "positive",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_9317",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_9816",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_10212",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_1049",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_9390",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_5944",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7014",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_9537",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_11631",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_9956",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_11626",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_10963",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_11389",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_6442",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_6199",
+          "label": "negative",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_2501",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_10579",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_29",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_1866",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_10742",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_5930",
+          "label": "mixed",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_5771",
+          "label": "positive",
+          "uncertain": "yes",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_3088",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7401",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_10365",
+          "label": "positive",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_11797",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_2546",
+          "label": "mixed",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "neutral"
+        }
+      ]
+    },
+    "vader_conflict": {
+      "macro": 0.5595588235294118,
+      "classes": {
+        "positive": {
+          "support": 12,
+          "precision": 0.45454545454545453,
+          "recall": 0.8333333333333334,
+          "f1": 0.5882352941176471
+        },
+        "negative": {
+          "support": 7,
+          "precision": 0.6,
+          "recall": 0.42857142857142855,
+          "f1": 0.5
+        },
+        "neutral": {
+          "support": 12,
+          "precision": 0.6111111111111112,
+          "recall": 0.9166666666666666,
+          "f1": 0.7333333333333333
+        },
+        "mixed": {
+          "support": 19,
+          "precision": 1.0,
+          "recall": 0.2631578947368421,
+          "f1": 0.4166666666666667
+        }
+      },
+      "weighted": 0.5202757954205034,
+      "clear_only": 0.6780860805860806,
+      "leave_one_out_delta_range": [
+        -0.022242889250561948,
+        0.0
+      ],
+      "bands": {
+        "1-5": {
+          "n": 12,
+          "nonmixed": 7,
+          "false_mixed": [],
+          "neutral_to_mixed": 0,
+          "missed_mixed": 3
+        },
+        "6-10": {
+          "n": 20,
+          "nonmixed": 17,
+          "false_mixed": [],
+          "neutral_to_mixed": 0,
+          "missed_mixed": 3
+        },
+        "11+": {
+          "n": 18,
+          "nonmixed": 7,
+          "false_mixed": [],
+          "neutral_to_mixed": 0,
+          "missed_mixed": 8
+        }
+      },
+      "paired": [
+        {
+          "id": "train_1032",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_1844",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_206",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_10706",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7114",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7816",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_7211",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7640",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_5318",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_1489",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_2586",
+          "label": "mixed",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_996",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_10159",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_3368",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_10665",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_2399",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_6229",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_2360",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_9972",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_7662",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_6419",
+          "label": "negative",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_6220",
+          "label": "negative",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_12291",
+          "label": "positive",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_9317",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_9816",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_10212",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_1049",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_9390",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_5944",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7014",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_9537",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_11631",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_9956",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_11626",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_10963",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_11389",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_6442",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_6199",
+          "label": "negative",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_2501",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_10579",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_29",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_1866",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_10742",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_5930",
+          "label": "mixed",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_5771",
+          "label": "positive",
+          "uncertain": "yes",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_3088",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7401",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_10365",
+          "label": "positive",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_11797",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_2546",
+          "label": "mixed",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "neutral"
+        }
+      ]
+    },
+    "transformer_baseline": {
+      "macro": 0.4136241117373193,
+      "classes": {
+        "positive": {
+          "support": 12,
+          "precision": 0.6,
+          "recall": 0.5,
+          "f1": 0.5454545454545454
+        },
+        "negative": {
+          "support": 7,
+          "precision": 0.25,
+          "recall": 0.14285714285714285,
+          "f1": 0.18181818181818182
+        },
+        "neutral": {
+          "support": 12,
+          "precision": 1.0,
+          "recall": 0.16666666666666666,
+          "f1": 0.2857142857142857
+        },
+        "mixed": {
+          "support": 19,
+          "precision": 0.5,
+          "recall": 0.8947368421052632,
+          "f1": 0.6415094339622641
+        }
+      },
+      "weighted": 0.37057755765024414,
+      "clear_only": 0.4271708683473389,
+      "leave_one_out_delta_range": [
+        0.0,
+        0.0
+      ],
+      "bands": {
+        "1-5": {
+          "n": 12,
+          "nonmixed": 7,
+          "false_mixed": [
+            "train_7816",
+            "train_996",
+            "train_7401"
+          ],
+          "neutral_to_mixed": 2,
+          "missed_mixed": 0
+        },
+        "6-10": {
+          "n": 20,
+          "nonmixed": 17,
+          "false_mixed": [
+            "train_206",
+            "train_10706",
+            "train_5318",
+            "train_2360",
+            "train_1049",
+            "train_9390",
+            "train_9956",
+            "train_10579",
+            "train_29",
+            "train_10742",
+            "train_10365"
+          ],
+          "neutral_to_mixed": 2,
+          "missed_mixed": 2
+        },
+        "11+": {
+          "n": 18,
+          "nonmixed": 7,
+          "false_mixed": [
+            "train_6220",
+            "train_6442",
+            "train_6199"
+          ],
+          "neutral_to_mixed": 1,
+          "missed_mixed": 0
+        }
+      },
+      "paired": [
+        {
+          "id": "train_1032",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_1844",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_206",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_10706",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_7114",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_7816",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_7211",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7640",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_5318",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_1489",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_2586",
+          "label": "mixed",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_996",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_10159",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_3368",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_10665",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_2399",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_6229",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_2360",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_9972",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_7662",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_6419",
+          "label": "negative",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_6220",
+          "label": "negative",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_12291",
+          "label": "positive",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_9317",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_9816",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_10212",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_1049",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_9390",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_5944",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7014",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_9537",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_11631",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_9956",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_11626",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_10963",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_11389",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_6442",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_6199",
+          "label": "negative",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_2501",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_10579",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_29",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_1866",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_10742",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_5930",
+          "label": "mixed",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_5771",
+          "label": "positive",
+          "uncertain": "yes",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_3088",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7401",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_10365",
+          "label": "positive",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_11797",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_2546",
+          "label": "mixed",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "mixed"
+        }
+      ]
+    },
+    "transformer_strict": {
+      "macro": 0.6093620414673047,
+      "classes": {
+        "positive": {
+          "support": 12,
+          "precision": 0.6153846153846154,
+          "recall": 0.6666666666666666,
+          "f1": 0.64
+        },
+        "negative": {
+          "support": 7,
+          "precision": 0.4,
+          "recall": 0.2857142857142857,
+          "f1": 0.3333333333333333
+        },
+        "neutral": {
+          "support": 12,
+          "precision": 1.0,
+          "recall": 0.5833333333333334,
+          "f1": 0.7368421052631579
+        },
+        "mixed": {
+          "support": 19,
+          "precision": 0.64,
+          "recall": 0.8421052631578947,
+          "f1": 0.7272727272727273
+        }
+      },
+      "weighted": 0.5696453954842613,
+      "clear_only": 0.65828173374613,
+      "leave_one_out_delta_range": [
+        0.1547749618802251,
+        0.21775989641139482
+      ],
+      "bands": {
+        "1-5": {
+          "n": 12,
+          "nonmixed": 7,
+          "false_mixed": [],
+          "neutral_to_mixed": 0,
+          "missed_mixed": 0
+        },
+        "6-10": {
+          "n": 20,
+          "nonmixed": 17,
+          "false_mixed": [
+            "train_10706",
+            "train_5318",
+            "train_2360",
+            "train_1049",
+            "train_9956",
+            "train_10742",
+            "train_10365"
+          ],
+          "neutral_to_mixed": 0,
+          "missed_mixed": 2
+        },
+        "11+": {
+          "n": 18,
+          "nonmixed": 7,
+          "false_mixed": [
+            "train_6220",
+            "train_6442"
+          ],
+          "neutral_to_mixed": 1,
+          "missed_mixed": 1
+        }
+      },
+      "paired": [
+        {
+          "id": "train_1032",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_1844",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_206",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_10706",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_7114",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7816",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_7211",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7640",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_5318",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_1489",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_2586",
+          "label": "mixed",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_996",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_10159",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_3368",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_10665",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_2399",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_6229",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_2360",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_9972",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_7662",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_6419",
+          "label": "negative",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_6220",
+          "label": "negative",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_12291",
+          "label": "positive",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_9317",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_9816",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_10212",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_1049",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_9390",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_5944",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7014",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_9537",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_11631",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_9956",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_11626",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_10963",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_11389",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_6442",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_6199",
+          "label": "negative",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_2501",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_10579",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_29",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_1866",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_10742",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_5930",
+          "label": "mixed",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_5771",
+          "label": "positive",
+          "uncertain": "yes",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_3088",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7401",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_10365",
+          "label": "positive",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_11797",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_2546",
+          "label": "mixed",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "mixed"
+        }
+      ]
+    },
+    "transformer_conflict": {
+      "macro": 0.5015984015984016,
+      "classes": {
+        "positive": {
+          "support": 12,
+          "precision": 0.5,
+          "recall": 0.6666666666666666,
+          "f1": 0.5714285714285714
+        },
+        "negative": {
+          "support": 7,
+          "precision": 0.3333333333333333,
+          "recall": 0.2857142857142857,
+          "f1": 0.3076923076923077
+        },
+        "neutral": {
+          "support": 12,
+          "precision": 1.0,
+          "recall": 0.25,
+          "f1": 0.4
+        },
+        "mixed": {
+          "support": 19,
+          "precision": 0.64,
+          "recall": 0.8421052631578947,
+          "f1": 0.7272727272727273
+        }
+      },
+      "weighted": 0.44413622992262103,
+      "clear_only": 0.5386512180629828,
+      "leave_one_out_delta_range": [
+        0.04887612387612389,
+        0.10196030384709631
+      ],
+      "bands": {
+        "1-5": {
+          "n": 12,
+          "nonmixed": 7,
+          "false_mixed": [],
+          "neutral_to_mixed": 0,
+          "missed_mixed": 0
+        },
+        "6-10": {
+          "n": 20,
+          "nonmixed": 17,
+          "false_mixed": [
+            "train_10706",
+            "train_5318",
+            "train_2360",
+            "train_1049",
+            "train_9956",
+            "train_10742",
+            "train_10365"
+          ],
+          "neutral_to_mixed": 0,
+          "missed_mixed": 2
+        },
+        "11+": {
+          "n": 18,
+          "nonmixed": 7,
+          "false_mixed": [
+            "train_6220",
+            "train_6442"
+          ],
+          "neutral_to_mixed": 1,
+          "missed_mixed": 1
+        }
+      },
+      "paired": [
+        {
+          "id": "train_1032",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_1844",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_206",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_10706",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_7114",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7816",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_7211",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7640",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_5318",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_1489",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_2586",
+          "label": "mixed",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_996",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_10159",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_3368",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_10665",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_2399",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_6229",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_2360",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_9972",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_7662",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_6419",
+          "label": "negative",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_6220",
+          "label": "negative",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_12291",
+          "label": "positive",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_9317",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_9816",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_10212",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_1049",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_9390",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_5944",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7014",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_9537",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_11631",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_9956",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_11626",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_10963",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_11389",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_6442",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_6199",
+          "label": "negative",
+          "uncertain": "no",
+          "band": "11+",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_2501",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_10579",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_29",
+          "label": "negative",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_1866",
+          "label": "neutral",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "neutral"
+        },
+        {
+          "id": "train_10742",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_5930",
+          "label": "mixed",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_5771",
+          "label": "positive",
+          "uncertain": "yes",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_3088",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_7401",
+          "label": "positive",
+          "uncertain": "no",
+          "band": "1-5",
+          "prediction": "positive"
+        },
+        {
+          "id": "train_10365",
+          "label": "positive",
+          "uncertain": "yes",
+          "band": "6-10",
+          "prediction": "mixed"
+        },
+        {
+          "id": "train_11797",
+          "label": "mixed",
+          "uncertain": "no",
+          "band": "6-10",
+          "prediction": "negative"
+        },
+        {
+          "id": "train_2546",
+          "label": "mixed",
+          "uncertain": "yes",
+          "band": "11+",
+          "prediction": "mixed"
+        }
+      ]
+    }
+  },
+  "reference_sha256": "a4648d0a5167331cdd04b11a9d6f8d591214f9f0af60ae8783a7cc655ca9eb2e"
+}

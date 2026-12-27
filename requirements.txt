@@ -14,3 +14,7 @@ python-docx
 matplotlib            # data-efficiency plot (scripts/10)
 sumy==0.15.0          # textbook summarizers for comparison (scripts/02 --sumy)
 nltk==3.10.4          # Porter stemmer; sumy also needs: python -m nltk.downloader punkt_tab
+
+# Part B sentiment baseline and annotation workbooks
+vaderSentiment==3.3.2
+openpyxl==3.1.5

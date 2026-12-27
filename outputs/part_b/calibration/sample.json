@@ -1,0 +1,319 @@
+{
+  "seed": 42,
+  "split": "filtered_train",
+  "python": "3.13.4",
+  "fingerprint": "f7f7ec281ca8d08f859483b0e3b64fd55bd27039da5a0f27dcce4f33504603f9",
+  "quotas": {
+    "1-5": 12,
+    "6-10": 20,
+    "11+": 18
+  },
+  "population": {
+    "1-5": 1849,
+    "6-10": 6265,
+    "11+": 4312
+  },
+  "openpyxl": "3.1.5",
+  "sample": [
+    {
+      "id": "train_1032",
+      "band": "6-10",
+      "turns": 6,
+      "excel_row": 9
+    },
+    {
+      "id": "train_1844",
+      "band": "11+",
+      "turns": 11,
+      "excel_row": 22
+    },
+    {
+      "id": "train_206",
+      "band": "6-10",
+      "turns": 6,
+      "excel_row": 30
+    },
+    {
+      "id": "train_10706",
+      "band": "6-10",
+      "turns": 8,
+      "excel_row": 40
+    },
+    {
+      "id": "train_7114",
+      "band": "11+",
+      "turns": 12,
+      "excel_row": 54
+    },
+    {
+      "id": "train_7816",
+      "band": "1-5",
+      "turns": 3,
+      "excel_row": 59
+    },
+    {
+      "id": "train_7211",
+      "band": "6-10",
+      "turns": 8,
+      "excel_row": 69
+    },
+    {
+      "id": "train_7640",
+      "band": "11+",
+      "turns": 12,
+      "excel_row": 83
+    },
+    {
+      "id": "train_5318",
+      "band": "6-10",
+      "turns": 9,
+      "excel_row": 94
+    },
+    {
+      "id": "train_1489",
+      "band": "11+",
+      "turns": 16,
+      "excel_row": 112
+    },
+    {
+      "id": "train_2586",
+      "band": "11+",
+      "turns": 12,
+      "excel_row": 126
+    },
+    {
+      "id": "train_996",
+      "band": "1-5",
+      "turns": 2,
+      "excel_row": 130
+    },
+    {
+      "id": "train_10159",
+      "band": "11+",
+      "turns": 12,
+      "excel_row": 144
+    },
+    {
+      "id": "train_3368",
+      "band": "11+",
+      "turns": 20,
+      "excel_row": 166
+    },
+    {
+      "id": "train_10665",
+      "band": "1-5",
+      "turns": 5,
+      "excel_row": 173
+    },
+    {
+      "id": "train_2399",
+      "band": "6-10",
+      "turns": 8,
+      "excel_row": 183
+    },
+    {
+      "id": "train_6229",
+      "band": "1-5",
+      "turns": 4,
+      "excel_row": 189
+    },
+    {
+      "id": "train_2360",
+      "band": "6-10",
+      "turns": 9,
+      "excel_row": 200
+    },
+    {
+      "id": "train_9972",
+      "band": "11+",
+      "turns": 15,
+      "excel_row": 217
+    },
+    {
+      "id": "train_7662",
+      "band": "11+",
+      "turns": 31,
+      "excel_row": 250
+    },
+    {
+      "id": "train_6419",
+      "band": "1-5",
+      "turns": 4,
+      "excel_row": 256
+    },
+    {
+      "id": "train_6220",
+      "band": "11+",
+      "turns": 14,
+      "excel_row": 272
+    },
+    {
+      "id": "train_12291",
+      "band": "11+",
+      "turns": 11,
+      "excel_row": 285
+    },
+    {
+      "id": "train_9317",
+      "band": "11+",
+      "turns": 12,
+      "excel_row": 299
+    },
+    {
+      "id": "train_9816",
+      "band": "1-5",
+      "turns": 2,
+      "excel_row": 303
+    },
+    {
+      "id": "train_10212",
+      "band": "11+",
+      "turns": 13,
+      "excel_row": 318
+    },
+    {
+      "id": "train_1049",
+      "band": "6-10",
+      "turns": 7,
+      "excel_row": 327
+    },
+    {
+      "id": "train_9390",
+      "band": "6-10",
+      "turns": 10,
+      "excel_row": 339
+    },
+    {
+      "id": "train_5944",
+      "band": "6-10",
+      "turns": 8,
+      "excel_row": 349
+    },
+    {
+      "id": "train_7014",
+      "band": "11+",
+      "turns": 11,
+      "excel_row": 362
+    },
+    {
+      "id": "train_9537",
+      "band": "6-10",
+      "turns": 6,
+      "excel_row": 370
+    },
+    {
+      "id": "train_11631",
+      "band": "6-10",
+      "turns": 6,
+      "excel_row": 378
+    },
+    {
+      "id": "train_9956",
+      "band": "6-10",
+      "turns": 8,
+      "excel_row": 388
+    },
+    {
+      "id": "train_11626",
+      "band": "6-10",
+      "turns": 8,
+      "excel_row": 398
+    },
+    {
+      "id": "train_10963",
+      "band": "1-5",
+      "turns": 4,
+      "excel_row": 404
+    },
+    {
+      "id": "train_11389",
+      "band": "1-5",
+      "turns": 5,
+      "excel_row": 411
+    },
+    {
+      "id": "train_6442",
+      "band": "11+",
+      "turns": 12,
+      "excel_row": 425
+    },
+    {
+      "id": "train_6199",
+      "band": "11+",
+      "turns": 12,
+      "excel_row": 439
+    },
+    {
+      "id": "train_2501",
+      "band": "1-5",
+      "turns": 4,
+      "excel_row": 445
+    },
+    {
+      "id": "train_10579",
+      "band": "6-10",
+      "turns": 6,
+      "excel_row": 453
+    },
+    {
+      "id": "train_29",
+      "band": "6-10",
+      "turns": 9,
+      "excel_row": 464
+    },
+    {
+      "id": "train_1866",
+      "band": "1-5",
+      "turns": 3,
+      "excel_row": 469
+    },
+    {
+      "id": "train_10742",
+      "band": "6-10",
+      "turns": 8,
+      "excel_row": 479
+    },
+    {
+      "id": "train_5930",
+      "band": "11+",
+      "turns": 12,
+      "excel_row": 493
+    },
+    {
+      "id": "train_5771",
+      "band": "1-5",
+      "turns": 4,
+      "excel_row": 499
+    },
+    {
+      "id": "train_3088",
+      "band": "6-10",
+      "turns": 10,
+      "excel_row": 511
+    },
+    {
+      "id": "train_7401",
+      "band": "1-5",
+      "turns": 5,
+      "excel_row": 518
+    },
+    {
+      "id": "train_10365",
+      "band": "6-10",
+      "turns": 7,
+      "excel_row": 527
+    },
+    {
+      "id": "train_11797",
+      "band": "6-10",
+      "turns": 10,
+      "excel_row": 539
+    },
+    {
+      "id": "train_2546",
+      "band": "11+",
+      "turns": 12,
+      "excel_row": 553
+    }
+  ]
+}

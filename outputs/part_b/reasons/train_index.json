@@ -1,0 +1,28 @@
+{
+  "split": "train",
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2@86741b4e3f5cb7765a600d3a3d55a0f6a6cb443d:turns-space:masked-mean:weighted-v1:126",
+  "device": "cuda",
+  "rows": 12426,
+  "events": 42183,
+  "anchors": 149,
+  "bank_hash": "be2c1afa81feeac2d15771adc3518b9e0adca20ad9ba86f8b0c5d6b77e087a32",
+  "turn_hash": "dd442e6aa22f4ac5632c9d90a280d976840843971bedf196944cb02f34c7c4c1",
+  "spec_hash": "e359c75f1f93a0cfa5c590e527b5e4fba95344132bb40b1522a5a0e317907a1a",
+  "source_and_scoring_seconds": 1.8169968998990953,
+  "load_seconds": 10.31349220033735,
+  "assignment_seconds": 10.572029599919915,
+  "stats": {
+    "limit": 128,
+    "content_limit": 126,
+    "max_content_tokens": 306,
+    "over_limit": 5,
+    "chunks": 37441,
+    "covered_tokens": 553090,
+    "dropped_tokens": 0,
+    "cache_hit": false,
+    "unique_strings": 37435,
+    "bytes": 57501252
+  },
+  "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+  "peak_gpu_bytes": 630180864
+}

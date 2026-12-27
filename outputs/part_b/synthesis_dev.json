@@ -1,0 +1,5459 @@
+{
+  "source": "filtered_train",
+  "rules_sha256": "d363638ef52561dad896c0e584774071056f362f7a85138101d5be14d7588a78",
+  "cpu": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+  "python": "3.13.4",
+  "part_a_loading_ms": null,
+  "timing_ms": {
+    "n": 400,
+    "median": 4.4046498369425535,
+    "p95": 7.361399941146374
+  },
+  "runs": [
+    {
+      "query": "hotel reservation",
+      "method": "bm25",
+      "polarity_method": "vader",
+      "mode": "hard",
+      "criteria": {
+        "polarity": null,
+        "setting": null,
+        "min_score": null
+      },
+      "checked_citations": 10,
+      "text": "Of 10 conversations, the classifier labeled 2 positive, 0 negative, 8 neutral and 0 mixed. Topics mentioned include lodging (10). No recurring reason was identified in distinct dialogues.",
+      "ids": [
+        "train_3771",
+        "train_10506",
+        "train_10203",
+        "train_8715",
+        "train_8237",
+        "train_8795",
+        "train_508",
+        "train_9610",
+        "train_2950",
+        "train_9805"
+      ],
+      "counts": {
+        "positive": 2,
+        "negative": 0,
+        "neutral": 8,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "lodging",
+          "count": 10,
+          "evidence": [
+            {
+              "id": "train_3771",
+              "turn": 6,
+              "speaker": "#Person2#",
+              "text": "You mean we can't stay in this hotel tonight?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_10506",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Good morning. Ru Via Hotel, Room Reservation. Can I help you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_10203",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "In the hotel.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_8715",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello, welcome to prise star hotel. How may I do for you?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_8237",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Good afternoon. Is this the Roley Hotel?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_8795",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Good afternoon. Is this the Roley Hotel?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_508",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "So your room number is 201. Are you a member of our hotel?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_9610",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "So your room number is 201. Are you a member of our hotel?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_2950",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Crown Hotel. Reservation Desk. Can I help you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_9805",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Crown Hotel. Reservation Desk. Can I help you?",
+              "cue": "Hotel"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "query": "hotel reservation",
+      "method": "bm25",
+      "polarity_method": "vader",
+      "mode": "hard",
+      "criteria": {
+        "polarity": "negative",
+        "setting": "travel",
+        "min_score": null
+      },
+      "checked_citations": 12,
+      "text": "Of 9 conversations, the classifier labeled 0 positive, 9 negative, 0 neutral and 0 mixed. Topics mentioned include lodging (9) and transport (3). No recurring reason was identified in distinct dialogues.",
+      "ids": [
+        "train_1823",
+        "train_4523",
+        "train_4826",
+        "train_12455",
+        "train_8576",
+        "train_536",
+        "train_666",
+        "train_3163",
+        "train_8095"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 9,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "lodging",
+          "count": 9,
+          "evidence": [
+            {
+              "id": "train_1823",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello, this is Hilton Hotel. How may I help you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_4523",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Excuse me, How do I get to the Grand hotel?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_4826",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I've just got back from the holiday you arranged for me. But I must tell you the hotel was really awful. It was miles from the sea. The food was awful too. The bedroom was dirty.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_12455",
+              "turn": 11,
+              "speaker": "#Person1#",
+              "text": "The car is waiting outside to take us to the hotel. I reserved a suite for you at the Phoenix, one of the biggest in Dublin.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_8576",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "How long will you be staying at Hotel in China?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_536",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "We are planning a trip through the western states and want to take our dog with us. We have trouble finding a hotel that allows dogs, so we'll probably have to leave the dog at our neighbor's house.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_666",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "Then we'd better stay in the hotel today.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_3163",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "No, Edward. My parents are checking in the hotel now. Is it beautiful?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_8095",
+              "turn": 8,
+              "speaker": "#Person2#",
+              "text": "What time do you want to leave the hotel?",
+              "cue": "hotel"
+            }
+          ]
+        },
+        {
+          "name": "transport",
+          "count": 3,
+          "evidence": [
+            {
+              "id": "train_12455",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Well, Mr. Green, do you have any unaccompanied luggage?",
+              "cue": "luggage"
+            },
+            {
+              "id": "train_8576",
+              "turn": 9,
+              "speaker": "#Person1#",
+              "text": "OK. Could you put your hand baggage on the counter, please? Do you have any gifts, or food in here?",
+              "cue": "baggage"
+            },
+            {
+              "id": "train_8095",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Can you get me a taxi?",
+              "cue": "taxi"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "query": "hotel reservation",
+      "method": "bm25",
+      "polarity_method": "vader",
+      "mode": "soft",
+      "criteria": {
+        "polarity": "negative",
+        "setting": "travel",
+        "min_score": null
+      },
+      "checked_citations": 14,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 10 negative, 0 neutral and 0 mixed. Topics mentioned include lodging (10) and transport (4). No recurring reason was identified in distinct dialogues.",
+      "ids": [
+        "train_1823",
+        "train_4523",
+        "train_4826",
+        "train_12455",
+        "train_8576",
+        "train_536",
+        "train_9028",
+        "train_666",
+        "train_3163",
+        "train_8095"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 10,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "lodging",
+          "count": 10,
+          "evidence": [
+            {
+              "id": "train_1823",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello, this is Hilton Hotel. How may I help you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_4523",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Excuse me, How do I get to the Grand hotel?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_4826",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I've just got back from the holiday you arranged for me. But I must tell you the hotel was really awful. It was miles from the sea. The food was awful too. The bedroom was dirty.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_12455",
+              "turn": 11,
+              "speaker": "#Person1#",
+              "text": "The car is waiting outside to take us to the hotel. I reserved a suite for you at the Phoenix, one of the biggest in Dublin.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_8576",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "How long will you be staying at Hotel in China?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_536",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "We are planning a trip through the western states and want to take our dog with us. We have trouble finding a hotel that allows dogs, so we'll probably have to leave the dog at our neighbor's house.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_9028",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "What? That's terrible. We just checked out of the hotel. Now what are we supposed to do?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_666",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "Then we'd better stay in the hotel today.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_3163",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "No, Edward. My parents are checking in the hotel now. Is it beautiful?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_8095",
+              "turn": 8,
+              "speaker": "#Person2#",
+              "text": "What time do you want to leave the hotel?",
+              "cue": "hotel"
+            }
+          ]
+        },
+        {
+          "name": "transport",
+          "count": 4,
+          "evidence": [
+            {
+              "id": "train_12455",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Well, Mr. Green, do you have any unaccompanied luggage?",
+              "cue": "luggage"
+            },
+            {
+              "id": "train_8576",
+              "turn": 9,
+              "speaker": "#Person1#",
+              "text": "OK. Could you put your hand baggage on the counter, please? Do you have any gifts, or food in here?",
+              "cue": "baggage"
+            },
+            {
+              "id": "train_9028",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I just called the airport. Our flight has been delayed for 3 hours.",
+              "cue": "airport"
+            },
+            {
+              "id": "train_8095",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Can you get me a taxi?",
+              "cue": "taxi"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "query": "hotel reservation",
+      "method": "bm25",
+      "polarity_method": "roberta",
+      "mode": "hard",
+      "criteria": {
+        "polarity": "negative",
+        "setting": "travel",
+        "min_score": null
+      },
+      "checked_citations": 11,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 10 negative, 0 neutral and 0 mixed. Topics mentioned include lodging (9) and transport (2). No recurring reason was identified in distinct dialogues.",
+      "ids": [
+        "train_3771",
+        "train_6874",
+        "train_1820",
+        "train_71",
+        "train_1823",
+        "train_5922",
+        "train_4895",
+        "train_12005",
+        "train_4523",
+        "train_9427"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 10,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "lodging",
+          "count": 9,
+          "evidence": [
+            {
+              "id": "train_3771",
+              "turn": 6,
+              "speaker": "#Person2#",
+              "text": "You mean we can't stay in this hotel tonight?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_6874",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Yes. I booked a single room in your hotel for this Friday. But I'm sorry to say that I have to cancel it. My wife is very sick now. I don't think she'll be able to travel by this Friday.",
+              "cue": "single room"
+            },
+            {
+              "id": "train_1820",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello, Globe Hotel. Can I help you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_71",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "I'm sorry, sir. We can't accept reservations for next Friday due to over booking. May I suggest another hotel, sir?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_1823",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello, this is Hilton Hotel. How may I help you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_5922",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "Well, If you can wait until tomorrow, we will put you up in a hotel for today and you can take scheduled flight for tomorrow morning.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_12005",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "7:00 in my staying hotel.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_4523",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Excuse me, How do I get to the Grand hotel?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_9427",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Good morning, madam. I think I'm lost here. The place I want to go to is a hotel called the Hilton.",
+              "cue": "hotel"
+            }
+          ]
+        },
+        {
+          "name": "transport",
+          "count": 2,
+          "evidence": [
+            {
+              "id": "train_5922",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "I'm sorry sir, this flight has been cancelled due to some mechanical problems.",
+              "cue": "flight"
+            },
+            {
+              "id": "train_9427",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Oh, yes. My friend told me the hotel was near the Central Railway Station.",
+              "cue": "Railway"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "query": "hotel reservation",
+      "method": "bm25",
+      "polarity_method": "roberta",
+      "mode": "soft",
+      "criteria": {
+        "polarity": "negative",
+        "setting": "travel",
+        "min_score": null
+      },
+      "checked_citations": 11,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 10 negative, 0 neutral and 0 mixed. Topics mentioned include lodging (9) and transport (2). No recurring reason was identified in distinct dialogues.",
+      "ids": [
+        "train_3771",
+        "train_6874",
+        "train_1820",
+        "train_71",
+        "train_1823",
+        "train_5922",
+        "train_4895",
+        "train_12005",
+        "train_4523",
+        "train_9427"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 10,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "lodging",
+          "count": 9,
+          "evidence": [
+            {
+              "id": "train_3771",
+              "turn": 6,
+              "speaker": "#Person2#",
+              "text": "You mean we can't stay in this hotel tonight?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_6874",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Yes. I booked a single room in your hotel for this Friday. But I'm sorry to say that I have to cancel it. My wife is very sick now. I don't think she'll be able to travel by this Friday.",
+              "cue": "single room"
+            },
+            {
+              "id": "train_1820",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello, Globe Hotel. Can I help you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_71",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "I'm sorry, sir. We can't accept reservations for next Friday due to over booking. May I suggest another hotel, sir?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_1823",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello, this is Hilton Hotel. How may I help you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_5922",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "Well, If you can wait until tomorrow, we will put you up in a hotel for today and you can take scheduled flight for tomorrow morning.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_12005",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "7:00 in my staying hotel.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_4523",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Excuse me, How do I get to the Grand hotel?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_9427",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Good morning, madam. I think I'm lost here. The place I want to go to is a hotel called the Hilton.",
+              "cue": "hotel"
+            }
+          ]
+        },
+        {
+          "name": "transport",
+          "count": 2,
+          "evidence": [
+            {
+              "id": "train_5922",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "I'm sorry sir, this flight has been cancelled due to some mechanical problems.",
+              "cue": "flight"
+            },
+            {
+              "id": "train_9427",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Oh, yes. My friend told me the hotel was near the Central Railway Station.",
+              "cue": "Railway"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "query": "book accommodation",
+      "method": "bm25",
+      "polarity_method": "vader",
+      "mode": "hard",
+      "criteria": {
+        "polarity": null,
+        "setting": null,
+        "min_score": null
+      },
+      "checked_citations": 9,
+      "text": "Of 10 conversations, the classifier labeled 4 positive, 2 negative, 4 neutral and 0 mixed. Topics mentioned include lodging (6) and education (3). No recurring reason was identified in distinct dialogues.",
+      "ids": [
+        "train_4184",
+        "train_4826",
+        "train_1816",
+        "train_47",
+        "train_7908",
+        "train_8776",
+        "train_1964",
+        "train_10616",
+        "train_2219",
+        "train_8884"
+      ],
+      "counts": {
+        "positive": 4,
+        "negative": 2,
+        "neutral": 4,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "lodging",
+          "count": 6,
+          "evidence": [
+            {
+              "id": "train_4184",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "I prefer a package tour, and we don't have to worry about accommodation, meals or that sort of trivial demanding things.",
+              "cue": "accommodation"
+            },
+            {
+              "id": "train_4826",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I've just got back from the holiday you arranged for me. But I must tell you the hotel was really awful. It was miles from the sea. The food was awful too. The bedroom was dirty.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_1816",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "This is Nathaniel Brown, from English Department. I'd like to speak to Miss Collins about my accommodation situation.",
+              "cue": "accommodation"
+            },
+            {
+              "id": "train_47",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "What's the accommodation like in London Ahmed?",
+              "cue": "accommodation"
+            },
+            {
+              "id": "train_7908",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "What's the accommodation like in London, Ahmed?",
+              "cue": "accommodation"
+            },
+            {
+              "id": "train_2219",
+              "turn": 11,
+              "speaker": "#Person1#",
+              "text": "After the business trip, you could apply for reimbursement of all the expenses, such as passage money and accommodation charges and so on.",
+              "cue": "accommodation"
+            }
+          ]
+        },
+        {
+          "name": "education",
+          "count": 3,
+          "evidence": [
+            {
+              "id": "train_1816",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello, this is the International Student Office. This is Leah. How may I help you?",
+              "cue": "Student"
+            },
+            {
+              "id": "train_47",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Well, it's a bit difficult. There are thousands of overseas students here, you know.",
+              "cue": "students"
+            },
+            {
+              "id": "train_7908",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Well, it's a bit difficult. There are thousands of overseas students here, you know.",
+              "cue": "students"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "query": "book accommodation",
+      "method": "bm25",
+      "polarity_method": "vader",
+      "mode": "hard",
+      "criteria": {
+        "polarity": "neutral",
+        "setting": "travel",
+        "min_score": null
+      },
+      "checked_citations": 10,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 0 negative, 10 neutral and 0 mixed. Topics mentioned include transport (7) and lodging (3).",
+      "ids": [
+        "train_10554",
+        "train_334",
+        "train_2770",
+        "train_10749",
+        "train_7530",
+        "train_11839",
+        "train_1949",
+        "train_6217",
+        "train_3194",
+        "train_4127"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 10,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "transport",
+          "count": 7,
+          "evidence": [
+            {
+              "id": "train_10554",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Which flight do you want?",
+              "cue": "flight"
+            },
+            {
+              "id": "train_334",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "I need a flight on July fourth.",
+              "cue": "flight"
+            },
+            {
+              "id": "train_10749",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "She said that when we get off the bus, the Book Building is right by the bus stop.",
+              "cue": "bus"
+            },
+            {
+              "id": "train_7530",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I'd like to book a flight to New York, please.",
+              "cue": "flight"
+            },
+            {
+              "id": "train_6217",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I'd like to book a flight ticket for New York, please.",
+              "cue": "flight"
+            },
+            {
+              "id": "train_3194",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Good morning, I'd like to book a flight from Beijing to Shanghai, please.",
+              "cue": "flight"
+            },
+            {
+              "id": "train_4127",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Thank your for calling World Airline. What can I do for you?",
+              "cue": "Airline"
+            }
+          ]
+        },
+        {
+          "name": "lodging",
+          "count": 3,
+          "evidence": [
+            {
+              "id": "train_2770",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Got it. Er...Would you like to book a room for another day? We have a special deal in March. If you book a room for two days, you can get the third day for free.",
+              "cue": "book a room"
+            },
+            {
+              "id": "train_11839",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hilton hotel, may I help you?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_1949",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "OK. I book a single room for the two days.",
+              "cue": "single room"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "query": "book accommodation",
+      "method": "bm25",
+      "polarity_method": "vader",
+      "mode": "soft",
+      "criteria": {
+        "polarity": "neutral",
+        "setting": "travel",
+        "min_score": null
+      },
+      "checked_citations": 7,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 0 negative, 10 neutral and 0 mixed. Topics mentioned include transport (4) and lodging (3).",
+      "ids": [
+        "train_1816",
+        "train_10554",
+        "train_334",
+        "train_6767",
+        "train_8113",
+        "train_2770",
+        "train_10749",
+        "train_1232",
+        "train_7530",
+        "train_8762"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 10,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "transport",
+          "count": 4,
+          "evidence": [
+            {
+              "id": "train_10554",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Which flight do you want?",
+              "cue": "flight"
+            },
+            {
+              "id": "train_334",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "I need a flight on July fourth.",
+              "cue": "flight"
+            },
+            {
+              "id": "train_10749",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "She said that when we get off the bus, the Book Building is right by the bus stop.",
+              "cue": "bus"
+            },
+            {
+              "id": "train_7530",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I'd like to book a flight to New York, please.",
+              "cue": "flight"
+            }
+          ]
+        },
+        {
+          "name": "lodging",
+          "count": 3,
+          "evidence": [
+            {
+              "id": "train_1816",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "This is Nathaniel Brown, from English Department. I'd like to speak to Miss Collins about my accommodation situation.",
+              "cue": "accommodation"
+            },
+            {
+              "id": "train_2770",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Got it. Er...Would you like to book a room for another day? We have a special deal in March. If you book a room for two days, you can get the third day for free.",
+              "cue": "book a room"
+            },
+            {
+              "id": "train_8762",
+              "turn": 6,
+              "speaker": "#Person2#",
+              "text": "I'd like to talk to her about my accommodation situation.",
+              "cue": "accommodation"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "query": "book accommodation",
+      "method": "bm25",
+      "polarity_method": "roberta",
+      "mode": "hard",
+      "criteria": {
+        "polarity": "neutral",
+        "setting": "travel",
+        "min_score": null
+      },
+      "checked_citations": 12,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 0 negative, 10 neutral and 0 mixed. Topics mentioned include transport (8) and lodging (4).",
+      "ids": [
+        "train_10554",
+        "train_334",
+        "train_7530",
+        "train_11839",
+        "train_1949",
+        "train_6217",
+        "train_3194",
+        "train_4127",
+        "train_5073",
+        "train_8101"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 10,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "transport",
+          "count": 8,
+          "evidence": [
+            {
+              "id": "train_10554",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Which flight do you want?",
+              "cue": "flight"
+            },
+            {
+              "id": "train_334",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "I need a flight on July fourth.",
+              "cue": "flight"
+            },
+            {
+              "id": "train_7530",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I'd like to book a flight to New York, please.",
+              "cue": "flight"
+            },
+            {
+              "id": "train_6217",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I'd like to book a flight ticket for New York, please.",
+              "cue": "flight"
+            },
+            {
+              "id": "train_3194",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Good morning, I'd like to book a flight from Beijing to Shanghai, please.",
+              "cue": "flight"
+            },
+            {
+              "id": "train_4127",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Thank your for calling World Airline. What can I do for you?",
+              "cue": "Airline"
+            },
+            {
+              "id": "train_5073",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Hello. I'd like to book a taxi, please.",
+              "cue": "taxi"
+            },
+            {
+              "id": "train_8101",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Good morning. City Taxi.",
+              "cue": "Taxi"
+            }
+          ]
+        },
+        {
+          "name": "lodging",
+          "count": 4,
+          "evidence": [
+            {
+              "id": "train_11839",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hilton hotel, may I help you?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_1949",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "OK. I book a single room for the two days.",
+              "cue": "single room"
+            },
+            {
+              "id": "train_5073",
+              "turn": 6,
+              "speaker": "#Person2#",
+              "text": "From Qilu Hotel.",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_8101",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "I'm at Garden Hotel in Union Street. There'll be three of us sharing. How much will it be?",
+              "cue": "Hotel"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "query": "book accommodation",
+      "method": "bm25",
+      "polarity_method": "roberta",
+      "mode": "soft",
+      "criteria": {
+        "polarity": "neutral",
+        "setting": "travel",
+        "min_score": null
+      },
+      "checked_citations": 9,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 0 negative, 10 neutral and 0 mixed. Topics mentioned include lodging (5) and transport (4).",
+      "ids": [
+        "train_4184",
+        "train_10554",
+        "train_334",
+        "train_7530",
+        "train_8762",
+        "train_6869",
+        "train_11839",
+        "train_1949",
+        "train_10669",
+        "train_6217"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 10,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "lodging",
+          "count": 5,
+          "evidence": [
+            {
+              "id": "train_4184",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "I prefer a package tour, and we don't have to worry about accommodation, meals or that sort of trivial demanding things.",
+              "cue": "accommodation"
+            },
+            {
+              "id": "train_8762",
+              "turn": 6,
+              "speaker": "#Person2#",
+              "text": "I'd like to talk to her about my accommodation situation.",
+              "cue": "accommodation"
+            },
+            {
+              "id": "train_6869",
+              "turn": 6,
+              "speaker": "#Person2#",
+              "text": "I'd like to talk to her about my accommodation situation.",
+              "cue": "accommodation"
+            },
+            {
+              "id": "train_11839",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hilton hotel, may I help you?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_1949",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "OK. I book a single room for the two days.",
+              "cue": "single room"
+            }
+          ]
+        },
+        {
+          "name": "transport",
+          "count": 4,
+          "evidence": [
+            {
+              "id": "train_10554",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Which flight do you want?",
+              "cue": "flight"
+            },
+            {
+              "id": "train_334",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "I need a flight on July fourth.",
+              "cue": "flight"
+            },
+            {
+              "id": "train_7530",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I'd like to book a flight to New York, please.",
+              "cue": "flight"
+            },
+            {
+              "id": "train_6217",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I'd like to book a flight ticket for New York, please.",
+              "cue": "flight"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "query": "toothache dentist",
+      "method": "bm25",
+      "polarity_method": "vader",
+      "mode": "hard",
+      "criteria": {
+        "polarity": null,
+        "setting": null,
+        "min_score": null
+      },
+      "checked_citations": 15,
+      "text": "Of 10 conversations, the classifier labeled 1 positive, 5 negative, 2 neutral and 2 mixed. Topics mentioned include health and treatment (10). Recurring negative cues include discomfort or pain (5).",
+      "ids": [
+        "train_1557",
+        "train_9008",
+        "train_7010",
+        "train_5609",
+        "train_3395",
+        "train_8667",
+        "train_9036",
+        "train_8409",
+        "train_12241",
+        "train_680"
+      ],
+      "counts": {
+        "positive": 1,
+        "negative": 5,
+        "neutral": 2,
+        "mixed": 2
+      },
+      "topics": [
+        {
+          "name": "health and treatment",
+          "count": 10,
+          "evidence": [
+            {
+              "id": "train_1557",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Good morning, nurse. I want to see the dentist, please.",
+              "cue": "dentist"
+            },
+            {
+              "id": "train_9008",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Oh!!! I have a horrible toothache.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_7010",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Oh!!! I have a horrible toothache.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_5609",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Not so good. I have awful pains in my leg and a toothache.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_3395",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Not so good. My leg's playing me up, awful pains in my leg and my toothache!",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_8667",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I have a terrible toothache.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_9036",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Hi. It ' s Tony calling from the dentist ' s office. Is Lily there?",
+              "cue": "dentist"
+            },
+            {
+              "id": "train_8409",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "My toothache started nearly a month ago. The pain's been keeping me awake. Would you please have a look?",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_12241",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "I have to see the dentist. We have an appointment for this morning from 9 to 11 o'clock. So if there is any phone call, please pick up for me. If there is something urgent, tell them I will be back in two hours.",
+              "cue": "dentist"
+            },
+            {
+              "id": "train_680",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Doctor, I have the worst toothache!",
+              "cue": "Doctor"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": [
+          {
+            "name": "discomfort or pain",
+            "count": 5,
+            "evidence": [
+              {
+                "id": "train_1557",
+                "turn": 6,
+                "speaker": "#Person2#",
+                "text": "Yes, it is. It's very urgent. I feel awful. I have a terrible toothache.",
+                "cue": "terrible toothache"
+              },
+              {
+                "id": "train_5609",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "Not so good. I have awful pains in my leg and a toothache.",
+                "cue": "awful pains"
+              },
+              {
+                "id": "train_3395",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "Not so good. My leg's playing me up, awful pains in my leg and my toothache!",
+                "cue": "awful pains"
+              },
+              {
+                "id": "train_8667",
+                "turn": 1,
+                "speaker": "#Person1#",
+                "text": "I have a terrible toothache.",
+                "cue": "terrible toothache"
+              },
+              {
+                "id": "train_680",
+                "turn": 1,
+                "speaker": "#Person1#",
+                "text": "Doctor, I have the worst toothache!",
+                "cue": "worst toothache"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "toothache dentist",
+      "method": "bm25",
+      "polarity_method": "vader",
+      "mode": "hard",
+      "criteria": {
+        "polarity": "negative",
+        "setting": "healthcare",
+        "min_score": null
+      },
+      "checked_citations": 12,
+      "text": "Of 7 conversations, the classifier labeled 0 positive, 7 negative, 0 neutral and 0 mixed. Topics mentioned include health and treatment (7). Recurring negative cues include discomfort or pain (5).",
+      "ids": [
+        "train_1557",
+        "train_5609",
+        "train_3395",
+        "train_8667",
+        "train_680",
+        "train_5258",
+        "train_6845"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 7,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "health and treatment",
+          "count": 7,
+          "evidence": [
+            {
+              "id": "train_1557",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Good morning, nurse. I want to see the dentist, please.",
+              "cue": "dentist"
+            },
+            {
+              "id": "train_5609",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Not so good. I have awful pains in my leg and a toothache.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_3395",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Not so good. My leg's playing me up, awful pains in my leg and my toothache!",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_8667",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I have a terrible toothache.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_680",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Doctor, I have the worst toothache!",
+              "cue": "Doctor"
+            },
+            {
+              "id": "train_5258",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Well, I don't think it's so bad. But I do think that going to the dentist is stressful.",
+              "cue": "dentist"
+            },
+            {
+              "id": "train_6845",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I heard you took Jenny to a dentist yesterday. What was wrong with her?",
+              "cue": "dentist"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": [
+          {
+            "name": "discomfort or pain",
+            "count": 5,
+            "evidence": [
+              {
+                "id": "train_1557",
+                "turn": 6,
+                "speaker": "#Person2#",
+                "text": "Yes, it is. It's very urgent. I feel awful. I have a terrible toothache.",
+                "cue": "terrible toothache"
+              },
+              {
+                "id": "train_5609",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "Not so good. I have awful pains in my leg and a toothache.",
+                "cue": "awful pains"
+              },
+              {
+                "id": "train_3395",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "Not so good. My leg's playing me up, awful pains in my leg and my toothache!",
+                "cue": "awful pains"
+              },
+              {
+                "id": "train_8667",
+                "turn": 1,
+                "speaker": "#Person1#",
+                "text": "I have a terrible toothache.",
+                "cue": "terrible toothache"
+              },
+              {
+                "id": "train_680",
+                "turn": 1,
+                "speaker": "#Person1#",
+                "text": "Doctor, I have the worst toothache!",
+                "cue": "worst toothache"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "toothache dentist",
+      "method": "bm25",
+      "polarity_method": "vader",
+      "mode": "soft",
+      "criteria": {
+        "polarity": "negative",
+        "setting": "healthcare",
+        "min_score": null
+      },
+      "checked_citations": 12,
+      "text": "Of 7 conversations, the classifier labeled 0 positive, 7 negative, 0 neutral and 0 mixed. Topics mentioned include health and treatment (7). Recurring negative cues include discomfort or pain (5).",
+      "ids": [
+        "train_1557",
+        "train_5609",
+        "train_3395",
+        "train_8667",
+        "train_680",
+        "train_5258",
+        "train_6845"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 7,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "health and treatment",
+          "count": 7,
+          "evidence": [
+            {
+              "id": "train_1557",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Good morning, nurse. I want to see the dentist, please.",
+              "cue": "dentist"
+            },
+            {
+              "id": "train_5609",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Not so good. I have awful pains in my leg and a toothache.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_3395",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Not so good. My leg's playing me up, awful pains in my leg and my toothache!",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_8667",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I have a terrible toothache.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_680",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Doctor, I have the worst toothache!",
+              "cue": "Doctor"
+            },
+            {
+              "id": "train_5258",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Well, I don't think it's so bad. But I do think that going to the dentist is stressful.",
+              "cue": "dentist"
+            },
+            {
+              "id": "train_6845",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I heard you took Jenny to a dentist yesterday. What was wrong with her?",
+              "cue": "dentist"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": [
+          {
+            "name": "discomfort or pain",
+            "count": 5,
+            "evidence": [
+              {
+                "id": "train_1557",
+                "turn": 6,
+                "speaker": "#Person2#",
+                "text": "Yes, it is. It's very urgent. I feel awful. I have a terrible toothache.",
+                "cue": "terrible toothache"
+              },
+              {
+                "id": "train_5609",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "Not so good. I have awful pains in my leg and a toothache.",
+                "cue": "awful pains"
+              },
+              {
+                "id": "train_3395",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "Not so good. My leg's playing me up, awful pains in my leg and my toothache!",
+                "cue": "awful pains"
+              },
+              {
+                "id": "train_8667",
+                "turn": 1,
+                "speaker": "#Person1#",
+                "text": "I have a terrible toothache.",
+                "cue": "terrible toothache"
+              },
+              {
+                "id": "train_680",
+                "turn": 1,
+                "speaker": "#Person1#",
+                "text": "Doctor, I have the worst toothache!",
+                "cue": "worst toothache"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "toothache dentist",
+      "method": "bm25",
+      "polarity_method": "roberta",
+      "mode": "hard",
+      "criteria": {
+        "polarity": "negative",
+        "setting": "healthcare",
+        "min_score": null
+      },
+      "checked_citations": 10,
+      "text": "Of 6 conversations, the classifier labeled 0 positive, 6 negative, 0 neutral and 0 mixed. Topics mentioned include health and treatment (6). Recurring negative cues include discomfort or pain (4).",
+      "ids": [
+        "train_5609",
+        "train_3395",
+        "train_8667",
+        "train_8409",
+        "train_680",
+        "train_6845"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 6,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "health and treatment",
+          "count": 6,
+          "evidence": [
+            {
+              "id": "train_5609",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Not so good. I have awful pains in my leg and a toothache.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_3395",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Not so good. My leg's playing me up, awful pains in my leg and my toothache!",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_8667",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I have a terrible toothache.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_8409",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "My toothache started nearly a month ago. The pain's been keeping me awake. Would you please have a look?",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_680",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Doctor, I have the worst toothache!",
+              "cue": "Doctor"
+            },
+            {
+              "id": "train_6845",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I heard you took Jenny to a dentist yesterday. What was wrong with her?",
+              "cue": "dentist"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": [
+          {
+            "name": "discomfort or pain",
+            "count": 4,
+            "evidence": [
+              {
+                "id": "train_5609",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "Not so good. I have awful pains in my leg and a toothache.",
+                "cue": "awful pains"
+              },
+              {
+                "id": "train_3395",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "Not so good. My leg's playing me up, awful pains in my leg and my toothache!",
+                "cue": "awful pains"
+              },
+              {
+                "id": "train_8667",
+                "turn": 1,
+                "speaker": "#Person1#",
+                "text": "I have a terrible toothache.",
+                "cue": "terrible toothache"
+              },
+              {
+                "id": "train_680",
+                "turn": 1,
+                "speaker": "#Person1#",
+                "text": "Doctor, I have the worst toothache!",
+                "cue": "worst toothache"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "toothache dentist",
+      "method": "bm25",
+      "polarity_method": "roberta",
+      "mode": "soft",
+      "criteria": {
+        "polarity": "negative",
+        "setting": "healthcare",
+        "min_score": null
+      },
+      "checked_citations": 10,
+      "text": "Of 6 conversations, the classifier labeled 0 positive, 6 negative, 0 neutral and 0 mixed. Topics mentioned include health and treatment (6). Recurring negative cues include discomfort or pain (4).",
+      "ids": [
+        "train_5609",
+        "train_3395",
+        "train_8667",
+        "train_8409",
+        "train_680",
+        "train_6845"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 6,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "health and treatment",
+          "count": 6,
+          "evidence": [
+            {
+              "id": "train_5609",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Not so good. I have awful pains in my leg and a toothache.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_3395",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Not so good. My leg's playing me up, awful pains in my leg and my toothache!",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_8667",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I have a terrible toothache.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_8409",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "My toothache started nearly a month ago. The pain's been keeping me awake. Would you please have a look?",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_680",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Doctor, I have the worst toothache!",
+              "cue": "Doctor"
+            },
+            {
+              "id": "train_6845",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I heard you took Jenny to a dentist yesterday. What was wrong with her?",
+              "cue": "dentist"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": [
+          {
+            "name": "discomfort or pain",
+            "count": 4,
+            "evidence": [
+              {
+                "id": "train_5609",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "Not so good. I have awful pains in my leg and a toothache.",
+                "cue": "awful pains"
+              },
+              {
+                "id": "train_3395",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "Not so good. My leg's playing me up, awful pains in my leg and my toothache!",
+                "cue": "awful pains"
+              },
+              {
+                "id": "train_8667",
+                "turn": 1,
+                "speaker": "#Person1#",
+                "text": "I have a terrible toothache.",
+                "cue": "terrible toothache"
+              },
+              {
+                "id": "train_680",
+                "turn": 1,
+                "speaker": "#Person1#",
+                "text": "Doctor, I have the worst toothache!",
+                "cue": "worst toothache"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "outdoor activities",
+      "method": "bm25",
+      "polarity_method": "vader",
+      "mode": "hard",
+      "criteria": {
+        "polarity": null,
+        "setting": null,
+        "min_score": null
+      },
+      "checked_citations": 7,
+      "text": "Of 10 conversations, the classifier labeled 7 positive, 0 negative, 1 neutral and 2 mixed. Topics mentioned include sports and exercise (4) and outdoor activities (3). No recurring reason was identified in distinct dialogues.",
+      "ids": [
+        "train_1242",
+        "train_9444",
+        "train_10175",
+        "train_6228",
+        "train_49",
+        "train_12271",
+        "train_4936",
+        "train_9191",
+        "train_6595",
+        "train_10764"
+      ],
+      "counts": {
+        "positive": 7,
+        "negative": 0,
+        "neutral": 1,
+        "mixed": 2
+      },
+      "topics": [
+        {
+          "name": "sports and exercise",
+          "count": 4,
+          "evidence": [
+            {
+              "id": "train_1242",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "I like summer the most. But at the same time I hate it. I like summer because it's warm. I don't mind the heat and I like the longer days so I can do more activities like swimming, bicycling and many other outdoor activities. I usually take a short vacation during the summer so I always look forward to that. However, the part about summer I hate the most is during the rainy season. When it gets hot along with the rain and the wind, it gets terrible.",
+              "cue": "swimming"
+            },
+            {
+              "id": "train_9444",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "I was thinking about taking tennis lessons. I always have an hour to spare in the afternoon. What do you think about that?",
+              "cue": "tennis"
+            },
+            {
+              "id": "train_49",
+              "turn": 6,
+              "speaker": "#Person2#",
+              "text": "Yes. I was a member of the basketball Society. I like playing basketball.",
+              "cue": "basketball"
+            },
+            {
+              "id": "train_12271",
+              "turn": 8,
+              "speaker": "#Person2#",
+              "text": "I sometimes played table tennis and sometimes played basketball.",
+              "cue": "tennis"
+            }
+          ]
+        },
+        {
+          "name": "outdoor activities",
+          "count": 3,
+          "evidence": [
+            {
+              "id": "train_4936",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "I enjoy camping.",
+              "cue": "camping"
+            },
+            {
+              "id": "train_9191",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "I enjoy camping.",
+              "cue": "camping"
+            },
+            {
+              "id": "train_6595",
+              "turn": 9,
+              "speaker": "#Person1#",
+              "text": "Of course! The hotel has a stable with beautiful stallions for a very romantic horseback ride along the country trail. You can also go fishing to the nearby lake or visit the local vineyard.",
+              "cue": "fishing"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "query": "outdoor activities",
+      "method": "bm25",
+      "polarity_method": "vader",
+      "mode": "hard",
+      "criteria": {
+        "polarity": "positive",
+        "setting": "leisure",
+        "min_score": null
+      },
+      "checked_citations": 12,
+      "text": "Of 10 conversations, the classifier labeled 10 positive, 0 negative, 0 neutral and 0 mixed. Topics mentioned include outdoor activities (5) and meals and dining (4). Recurring positive cues include enjoyment or excitement (3).",
+      "ids": [
+        "train_4936",
+        "train_9191",
+        "train_6595",
+        "train_8496",
+        "train_11783",
+        "train_11442",
+        "train_3334",
+        "train_622",
+        "train_6913",
+        "train_9245"
+      ],
+      "counts": {
+        "positive": 10,
+        "negative": 0,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "outdoor activities",
+          "count": 5,
+          "evidence": [
+            {
+              "id": "train_4936",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "I enjoy camping.",
+              "cue": "camping"
+            },
+            {
+              "id": "train_9191",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "I enjoy camping.",
+              "cue": "camping"
+            },
+            {
+              "id": "train_6595",
+              "turn": 9,
+              "speaker": "#Person1#",
+              "text": "Of course! The hotel has a stable with beautiful stallions for a very romantic horseback ride along the country trail. You can also go fishing to the nearby lake or visit the local vineyard.",
+              "cue": "fishing"
+            },
+            {
+              "id": "train_8496",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hey, Mike, you're back. How was your summer camping?",
+              "cue": "camping"
+            },
+            {
+              "id": "train_9245",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I really want to go to the beach this weekend.",
+              "cue": "beach"
+            }
+          ]
+        },
+        {
+          "name": "meals and dining",
+          "count": 4,
+          "evidence": [
+            {
+              "id": "train_6595",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "That is the best part. Your hotel is actually an old country villa that has been restored and refurbished to accommodate a maximum of that is guests. You will enjoy an intimate and private time in this very spacious and warm N Included in the price is three meals a day, excluding beverages. You can choose to eat at the fabulous restaurant that offers a stunning view of the lush, green gardens. If you prefer, your own private butler can arrange your meal to be served in your room or outside on our terrace.",
+              "cue": "restaurant"
+            },
+            {
+              "id": "train_8496",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "First, everyone had to get up at 5:30 AM. Next, we had to make our beds before our camp adviser came to inspect the place. Then we had breakfast around 6:30 AM. After that, we had some free time, so I'd go down to the nearby stream to fish for a couple of hours. But yesterday, the only thing I caught was an old shoe and a tree branch. Then I slipped and fell in the stream and lost my fishing pole. In the afternoon, there were different activities we could choose from like swimming, horseback riding, and hiking.",
+              "cue": "breakfast"
+            },
+            {
+              "id": "train_3334",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "I'd like to, but I have to meet my parents in an hour for dinner. How about tomorrow?",
+              "cue": "dinner"
+            },
+            {
+              "id": "train_622",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "I'd like to, but I have to meet my parents in an hour for dinner. How about tomorrow?",
+              "cue": "dinner"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [
+          {
+            "name": "enjoyment or excitement",
+            "count": 3,
+            "evidence": [
+              {
+                "id": "train_4936",
+                "turn": 4,
+                "speaker": "#Person2#",
+                "text": "I love the fresh air, the scenery the exercise, and the time to think.",
+                "cue": "I love"
+              },
+              {
+                "id": "train_9191",
+                "turn": 4,
+                "speaker": "#Person2#",
+                "text": "I love the fresh air, the scenery the exercise, and the time to think.",
+                "cue": "I love"
+              },
+              {
+                "id": "train_9245",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "That sounds like fun. What's the weather going to be like?",
+                "cue": "sounds like fun"
+              }
+            ]
+          }
+        ],
+        "negative": []
+      }
+    },
+    {
+      "query": "outdoor activities",
+      "method": "bm25",
+      "polarity_method": "vader",
+      "mode": "soft",
+      "criteria": {
+        "polarity": "positive",
+        "setting": "leisure",
+        "min_score": null
+      },
+      "checked_citations": 10,
+      "text": "Of 10 conversations, the classifier labeled 10 positive, 0 negative, 0 neutral and 0 mixed. Topics mentioned include sports and exercise (6) and outdoor activities (4). No recurring reason was identified in distinct dialogues.",
+      "ids": [
+        "train_9444",
+        "train_4936",
+        "train_9191",
+        "train_6595",
+        "train_49",
+        "train_12271",
+        "train_8496",
+        "train_11783",
+        "train_10764",
+        "train_11442"
+      ],
+      "counts": {
+        "positive": 10,
+        "negative": 0,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "sports and exercise",
+          "count": 6,
+          "evidence": [
+            {
+              "id": "train_9444",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "I was thinking about taking tennis lessons. I always have an hour to spare in the afternoon. What do you think about that?",
+              "cue": "tennis"
+            },
+            {
+              "id": "train_49",
+              "turn": 6,
+              "speaker": "#Person2#",
+              "text": "Yes. I was a member of the basketball Society. I like playing basketball.",
+              "cue": "basketball"
+            },
+            {
+              "id": "train_12271",
+              "turn": 8,
+              "speaker": "#Person2#",
+              "text": "I sometimes played table tennis and sometimes played basketball.",
+              "cue": "tennis"
+            },
+            {
+              "id": "train_8496",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "First, everyone had to get up at 5:30 AM. Next, we had to make our beds before our camp adviser came to inspect the place. Then we had breakfast around 6:30 AM. After that, we had some free time, so I'd go down to the nearby stream to fish for a couple of hours. But yesterday, the only thing I caught was an old shoe and a tree branch. Then I slipped and fell in the stream and lost my fishing pole. In the afternoon, there were different activities we could choose from like swimming, horseback riding, and hiking.",
+              "cue": "swimming"
+            },
+            {
+              "id": "train_11783",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "So what else can we do with them? It's too cold for swimming.",
+              "cue": "swimming"
+            },
+            {
+              "id": "train_11442",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "What's your favourite sport, Susan?",
+              "cue": "sport"
+            }
+          ]
+        },
+        {
+          "name": "outdoor activities",
+          "count": 4,
+          "evidence": [
+            {
+              "id": "train_4936",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "I enjoy camping.",
+              "cue": "camping"
+            },
+            {
+              "id": "train_9191",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "I enjoy camping.",
+              "cue": "camping"
+            },
+            {
+              "id": "train_6595",
+              "turn": 9,
+              "speaker": "#Person1#",
+              "text": "Of course! The hotel has a stable with beautiful stallions for a very romantic horseback ride along the country trail. You can also go fishing to the nearby lake or visit the local vineyard.",
+              "cue": "fishing"
+            },
+            {
+              "id": "train_8496",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hey, Mike, you're back. How was your summer camping?",
+              "cue": "camping"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "query": "outdoor activities",
+      "method": "bm25",
+      "polarity_method": "roberta",
+      "mode": "hard",
+      "criteria": {
+        "polarity": "positive",
+        "setting": "leisure",
+        "min_score": null
+      },
+      "checked_citations": 15,
+      "text": "Of 10 conversations, the classifier labeled 10 positive, 0 negative, 0 neutral and 0 mixed. Topics mentioned include buying and selling (5) and music and entertainment (5). Recurring positive cues include enjoyment or excitement (5).",
+      "ids": [
+        "train_4936",
+        "train_9191",
+        "train_6595",
+        "train_6913",
+        "train_9820",
+        "train_9998",
+        "train_9190",
+        "train_11597",
+        "train_6125",
+        "train_7223"
+      ],
+      "counts": {
+        "positive": 10,
+        "negative": 0,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "buying and selling",
+          "count": 5,
+          "evidence": [
+            {
+              "id": "train_6595",
+              "turn": 10,
+              "speaker": "#Person2#",
+              "text": "I'm sold! I want to book this trip. I don't care what it costs! Money is no object!",
+              "cue": "sold"
+            },
+            {
+              "id": "train_6913",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "Of course. In spring and autumn, we will hold some sports actives. And in movie seasons, we bulk purchase film tickets.",
+              "cue": "purchase"
+            },
+            {
+              "id": "train_9820",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "It's quite an interesting place to live. The best thing to do in my city is go shopping. There are several indoor and outdoor markets, department stores and shopping malls.",
+              "cue": "shopping"
+            },
+            {
+              "id": "train_9998",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "It's quite an interesting place to live. The best thing to do in my city is go shopping. There are several indoor and outdoor markets, department stores and shopping malls.",
+              "cue": "shopping"
+            },
+            {
+              "id": "train_7223",
+              "turn": 10,
+              "speaker": "#Person2#",
+              "text": "I think we need to buy some baits and borrow some fish poles first.",
+              "cue": "buy"
+            }
+          ]
+        },
+        {
+          "name": "music and entertainment",
+          "count": 5,
+          "evidence": [
+            {
+              "id": "train_6913",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "Of course. In spring and autumn, we will hold some sports actives. And in movie seasons, we bulk purchase film tickets.",
+              "cue": "movie"
+            },
+            {
+              "id": "train_9820",
+              "turn": 8,
+              "speaker": "#Person2#",
+              "text": "There are several good clubs near the city centre. Many people in my city prefer something more'cultural ', so we several theatres and venues for classical music concerts and operas.",
+              "cue": "music"
+            },
+            {
+              "id": "train_9998",
+              "turn": 8,
+              "speaker": "#Person2#",
+              "text": "There are several good clubs near the city centre. Many people in my city prefer something more'cultural', so we several theatres and venues for classical music concerts and operas.",
+              "cue": "music"
+            },
+            {
+              "id": "train_9190",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hey, May. How about getting together for a movie tonight?",
+              "cue": "movie"
+            },
+            {
+              "id": "train_6125",
+              "turn": 8,
+              "speaker": "#Person2#",
+              "text": "OK, I'll come, too. How about meeting me in front of the cinema at eight, and we'll catch the bus there.",
+              "cue": "cinema"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [
+          {
+            "name": "enjoyment or excitement",
+            "count": 5,
+            "evidence": [
+              {
+                "id": "train_4936",
+                "turn": 4,
+                "speaker": "#Person2#",
+                "text": "I love the fresh air, the scenery the exercise, and the time to think.",
+                "cue": "I love"
+              },
+              {
+                "id": "train_9191",
+                "turn": 4,
+                "speaker": "#Person2#",
+                "text": "I love the fresh air, the scenery the exercise, and the time to think.",
+                "cue": "I love"
+              },
+              {
+                "id": "train_9820",
+                "turn": 9,
+                "speaker": "#Person1#",
+                "text": "It sounds like a really exciting city to live in.",
+                "cue": "really exciting"
+              },
+              {
+                "id": "train_9998",
+                "turn": 9,
+                "speaker": "#Person1#",
+                "text": "It sounds like a really exciting city to live in.",
+                "cue": "really exciting"
+              },
+              {
+                "id": "train_7223",
+                "turn": 3,
+                "speaker": "#Person1#",
+                "text": "why not? I love animals and I love nature.",
+                "cue": "I love"
+              }
+            ]
+          }
+        ],
+        "negative": []
+      }
+    },
+    {
+      "query": "outdoor activities",
+      "method": "bm25",
+      "polarity_method": "roberta",
+      "mode": "soft",
+      "criteria": {
+        "polarity": "positive",
+        "setting": "leisure",
+        "min_score": null
+      },
+      "checked_citations": 14,
+      "text": "Of 10 conversations, the classifier labeled 10 positive, 0 negative, 0 neutral and 0 mixed. Topics mentioned include buying and selling (5) and sports and exercise (5). Recurring positive cues include enjoyment or excitement (4).",
+      "ids": [
+        "train_9444",
+        "train_4936",
+        "train_9191",
+        "train_6595",
+        "train_12271",
+        "train_10764",
+        "train_6913",
+        "train_9820",
+        "train_9998",
+        "train_1674"
+      ],
+      "counts": {
+        "positive": 10,
+        "negative": 0,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "buying and selling",
+          "count": 5,
+          "evidence": [
+            {
+              "id": "train_6595",
+              "turn": 10,
+              "speaker": "#Person2#",
+              "text": "I'm sold! I want to book this trip. I don't care what it costs! Money is no object!",
+              "cue": "sold"
+            },
+            {
+              "id": "train_6913",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "Of course. In spring and autumn, we will hold some sports actives. And in movie seasons, we bulk purchase film tickets.",
+              "cue": "purchase"
+            },
+            {
+              "id": "train_9820",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "It's quite an interesting place to live. The best thing to do in my city is go shopping. There are several indoor and outdoor markets, department stores and shopping malls.",
+              "cue": "shopping"
+            },
+            {
+              "id": "train_9998",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "It's quite an interesting place to live. The best thing to do in my city is go shopping. There are several indoor and outdoor markets, department stores and shopping malls.",
+              "cue": "shopping"
+            },
+            {
+              "id": "train_1674",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "Beck says that the wheat is ready for harvest, and he's thinking of buying some fields next year.",
+              "cue": "buying"
+            }
+          ]
+        },
+        {
+          "name": "sports and exercise",
+          "count": 5,
+          "evidence": [
+            {
+              "id": "train_9444",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "I was thinking about taking tennis lessons. I always have an hour to spare in the afternoon. What do you think about that?",
+              "cue": "tennis"
+            },
+            {
+              "id": "train_12271",
+              "turn": 8,
+              "speaker": "#Person2#",
+              "text": "I sometimes played table tennis and sometimes played basketball.",
+              "cue": "tennis"
+            },
+            {
+              "id": "train_6913",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "Of course. In spring and autumn, we will hold some sports actives. And in movie seasons, we bulk purchase film tickets.",
+              "cue": "sports"
+            },
+            {
+              "id": "train_9820",
+              "turn": 6,
+              "speaker": "#Person2#",
+              "text": "There are restaurants with food from all over the world. We have a small china-town near the city centre. There are many Indian, Thai, and Italian restaurants all over the city centre. There are many sports events in my city. We have several sports venues for football, rugby, and cricket-even ice-skating and ice hockey.",
+              "cue": "sports"
+            },
+            {
+              "id": "train_9998",
+              "turn": 6,
+              "speaker": "#Person2#",
+              "text": "There are restaurants with food from all over the world. We have a small china-town near the city centre. There are many Indian, Thai, and Italian restaurants all over the city centre. There are many sports events in my city. We have several sports venues for football, rugby, and cricket-even ice-skating and ice hockey.",
+              "cue": "sports"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [
+          {
+            "name": "enjoyment or excitement",
+            "count": 4,
+            "evidence": [
+              {
+                "id": "train_4936",
+                "turn": 4,
+                "speaker": "#Person2#",
+                "text": "I love the fresh air, the scenery the exercise, and the time to think.",
+                "cue": "I love"
+              },
+              {
+                "id": "train_9191",
+                "turn": 4,
+                "speaker": "#Person2#",
+                "text": "I love the fresh air, the scenery the exercise, and the time to think.",
+                "cue": "I love"
+              },
+              {
+                "id": "train_9820",
+                "turn": 9,
+                "speaker": "#Person1#",
+                "text": "It sounds like a really exciting city to live in.",
+                "cue": "really exciting"
+              },
+              {
+                "id": "train_9998",
+                "turn": 9,
+                "speaker": "#Person1#",
+                "text": "It sounds like a really exciting city to live in.",
+                "cue": "really exciting"
+              }
+            ]
+          }
+        ],
+        "negative": []
+      }
+    },
+    {
+      "query": "hotel reservation",
+      "method": "sbert",
+      "polarity_method": "vader",
+      "mode": "hard",
+      "criteria": {
+        "polarity": null,
+        "setting": null,
+        "min_score": null
+      },
+      "checked_citations": 12,
+      "text": "Of 10 conversations, the classifier labeled 3 positive, 0 negative, 7 neutral and 0 mixed. Topics mentioned include lodging (10) and banking (2). No recurring reason was identified in distinct dialogues.",
+      "ids": [
+        "train_6495",
+        "train_3771",
+        "train_6595",
+        "train_4142",
+        "train_8715",
+        "train_6378",
+        "train_9610",
+        "train_508",
+        "train_5755",
+        "train_7787"
+      ],
+      "counts": {
+        "positive": 3,
+        "negative": 0,
+        "neutral": 7,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "lodging",
+          "count": 10,
+          "evidence": [
+            {
+              "id": "train_6495",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Elegance Hotel, is there anything I can do for you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_3771",
+              "turn": 6,
+              "speaker": "#Person2#",
+              "text": "You mean we can't stay in this hotel tonight?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_6595",
+              "turn": 6,
+              "speaker": "#Person2#",
+              "text": "Sounds good! What is the hotel that we will be staying at like?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_4142",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "I'm afraid our hotel is fully booked on that night. Is it possible for you to change your reservation date?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_8715",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello, welcome to prise star hotel. How may I do for you?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_6378",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I would like to make a hotel reservation.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_9610",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "So your room number is 201. Are you a member of our hotel?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_508",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "So your room number is 201. Are you a member of our hotel?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_5755",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "I ' m looking for a hotel near the convention center.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_7787",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hi, sir. Could you tell me where the Hilton Hotel is?",
+              "cue": "Hotel"
+            }
+          ]
+        },
+        {
+          "name": "banking",
+          "count": 2,
+          "evidence": [
+            {
+              "id": "train_8715",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "Ah, yes, here it is, you have a standard double room, non smoking on the 3rd floor, I just need to see some identification and the credit card you booked the room with if you don't mind.",
+              "cue": "credit card"
+            },
+            {
+              "id": "train_7787",
+              "turn": 8,
+              "speaker": "#Person2#",
+              "text": "Oh, is there a bank near there, Standard Charted possibly?",
+              "cue": "bank"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "query": "hotel reservation",
+      "method": "sbert",
+      "polarity_method": "vader",
+      "mode": "hard",
+      "criteria": {
+        "polarity": "negative",
+        "setting": "travel",
+        "min_score": null
+      },
+      "checked_citations": 12,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 10 negative, 0 neutral and 0 mixed. Topics mentioned include lodging (6) and transport (6). No recurring reason was identified in distinct dialogues.",
+      "ids": [
+        "train_1823",
+        "train_4826",
+        "train_4484",
+        "train_838",
+        "train_4523",
+        "train_12012",
+        "train_4471",
+        "train_12455",
+        "train_3163",
+        "train_8576"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 10,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "lodging",
+          "count": 6,
+          "evidence": [
+            {
+              "id": "train_1823",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello, this is Hilton Hotel. How may I help you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_4826",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I've just got back from the holiday you arranged for me. But I must tell you the hotel was really awful. It was miles from the sea. The food was awful too. The bedroom was dirty.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_4523",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Excuse me, How do I get to the Grand hotel?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_12455",
+              "turn": 11,
+              "speaker": "#Person1#",
+              "text": "The car is waiting outside to take us to the hotel. I reserved a suite for you at the Phoenix, one of the biggest in Dublin.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_3163",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "No, Edward. My parents are checking in the hotel now. Is it beautiful?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_8576",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "How long will you be staying at Hotel in China?",
+              "cue": "Hotel"
+            }
+          ]
+        },
+        {
+          "name": "transport",
+          "count": 6,
+          "evidence": [
+            {
+              "id": "train_4484",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "I called the airlines to reconfirm the reservations today.",
+              "cue": "airlines"
+            },
+            {
+              "id": "train_838",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Don't you have any luggage to check in?",
+              "cue": "luggage"
+            },
+            {
+              "id": "train_12012",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Flight BE 407 to Rome is delayed. Will passengers please wait in the lounge?",
+              "cue": "Flight"
+            },
+            {
+              "id": "train_4471",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Flight BE407 to Rome is delayed. Will passengers please wait in the lounge.",
+              "cue": "Flight"
+            },
+            {
+              "id": "train_12455",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Well, Mr. Green, do you have any unaccompanied luggage?",
+              "cue": "luggage"
+            },
+            {
+              "id": "train_8576",
+              "turn": 9,
+              "speaker": "#Person1#",
+              "text": "OK. Could you put your hand baggage on the counter, please? Do you have any gifts, or food in here?",
+              "cue": "baggage"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "query": "hotel reservation",
+      "method": "sbert",
+      "polarity_method": "vader",
+      "mode": "soft",
+      "criteria": {
+        "polarity": "negative",
+        "setting": "travel",
+        "min_score": null
+      },
+      "checked_citations": 11,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 10 negative, 0 neutral and 0 mixed. Topics mentioned include lodging (6) and transport (5). No recurring reason was identified in distinct dialogues.",
+      "ids": [
+        "train_1823",
+        "train_4826",
+        "train_4484",
+        "train_838",
+        "train_4523",
+        "train_4148",
+        "train_12012",
+        "train_4471",
+        "train_12455",
+        "train_3163"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 10,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "lodging",
+          "count": 6,
+          "evidence": [
+            {
+              "id": "train_1823",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello, this is Hilton Hotel. How may I help you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_4826",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I've just got back from the holiday you arranged for me. But I must tell you the hotel was really awful. It was miles from the sea. The food was awful too. The bedroom was dirty.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_4523",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Excuse me, How do I get to the Grand hotel?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_4148",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Is there a swimming pool in this hotel?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_12455",
+              "turn": 11,
+              "speaker": "#Person1#",
+              "text": "The car is waiting outside to take us to the hotel. I reserved a suite for you at the Phoenix, one of the biggest in Dublin.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_3163",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "No, Edward. My parents are checking in the hotel now. Is it beautiful?",
+              "cue": "hotel"
+            }
+          ]
+        },
+        {
+          "name": "transport",
+          "count": 5,
+          "evidence": [
+            {
+              "id": "train_4484",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "I called the airlines to reconfirm the reservations today.",
+              "cue": "airlines"
+            },
+            {
+              "id": "train_838",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Don't you have any luggage to check in?",
+              "cue": "luggage"
+            },
+            {
+              "id": "train_12012",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Flight BE 407 to Rome is delayed. Will passengers please wait in the lounge?",
+              "cue": "Flight"
+            },
+            {
+              "id": "train_4471",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Flight BE407 to Rome is delayed. Will passengers please wait in the lounge.",
+              "cue": "Flight"
+            },
+            {
+              "id": "train_12455",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Well, Mr. Green, do you have any unaccompanied luggage?",
+              "cue": "luggage"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "query": "hotel reservation",
+      "method": "sbert",
+      "polarity_method": "roberta",
+      "mode": "hard",
+      "criteria": {
+        "polarity": "negative",
+        "setting": "travel",
+        "min_score": null
+      },
+      "checked_citations": 13,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 10 negative, 0 neutral and 0 mixed. Topics mentioned include lodging (9) and transport (2). Recurring negative cues include poor condition (2).",
+      "ids": [
+        "train_3771",
+        "train_1823",
+        "train_1820",
+        "train_9427",
+        "train_4826",
+        "train_7125",
+        "train_6874",
+        "train_2770",
+        "train_4895",
+        "train_71"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 10,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "lodging",
+          "count": 9,
+          "evidence": [
+            {
+              "id": "train_3771",
+              "turn": 6,
+              "speaker": "#Person2#",
+              "text": "You mean we can't stay in this hotel tonight?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_1823",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello, this is Hilton Hotel. How may I help you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_1820",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello, Globe Hotel. Can I help you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_9427",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Good morning, madam. I think I'm lost here. The place I want to go to is a hotel called the Hilton.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_4826",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I've just got back from the holiday you arranged for me. But I must tell you the hotel was really awful. It was miles from the sea. The food was awful too. The bedroom was dirty.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_7125",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I'm looking for a budget hotel in Orlando. Have you ever stayed at the Comfort Hotel?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_6874",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Yes. I booked a single room in your hotel for this Friday. But I'm sorry to say that I have to cancel it. My wife is very sick now. I don't think she'll be able to travel by this Friday.",
+              "cue": "single room"
+            },
+            {
+              "id": "train_2770",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Got it. Er...Would you like to book a room for another day? We have a special deal in March. If you book a room for two days, you can get the third day for free.",
+              "cue": "book a room"
+            },
+            {
+              "id": "train_71",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "I'm sorry, sir. We can't accept reservations for next Friday due to over booking. May I suggest another hotel, sir?",
+              "cue": "hotel"
+            }
+          ]
+        },
+        {
+          "name": "transport",
+          "count": 2,
+          "evidence": [
+            {
+              "id": "train_9427",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Oh, yes. My friend told me the hotel was near the Central Railway Station.",
+              "cue": "Railway"
+            },
+            {
+              "id": "train_7125",
+              "turn": 6,
+              "speaker": "#Person2#",
+              "text": "Just one night, when my flight was canceled due to bad weather. It's bearable if you just need a place to crash, but you definitely don't want to book a vacation there. Unless you enjoy sharing your room with cockroaches.",
+              "cue": "flight"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": [
+          {
+            "name": "poor condition",
+            "count": 2,
+            "evidence": [
+              {
+                "id": "train_4826",
+                "turn": 1,
+                "speaker": "#Person1#",
+                "text": "I've just got back from the holiday you arranged for me. But I must tell you the hotel was really awful. It was miles from the sea. The food was awful too. The bedroom was dirty.",
+                "cue": "dirty"
+              },
+              {
+                "id": "train_7125",
+                "turn": 4,
+                "speaker": "#Person2#",
+                "text": "Granted, it's cheap, but the place is filthy, the beds are uncomfortable, there's no A / C, the breakfast is pretty skimpy. . . and the staff couldn't care less about the guests.",
+                "cue": "filthy"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "hotel reservation",
+      "method": "sbert",
+      "polarity_method": "roberta",
+      "mode": "soft",
+      "criteria": {
+        "polarity": "negative",
+        "setting": "travel",
+        "min_score": null
+      },
+      "checked_citations": 13,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 10 negative, 0 neutral and 0 mixed. Topics mentioned include lodging (9) and transport (2). Recurring negative cues include poor condition (2).",
+      "ids": [
+        "train_3771",
+        "train_1823",
+        "train_1820",
+        "train_9427",
+        "train_4826",
+        "train_7125",
+        "train_6874",
+        "train_2770",
+        "train_4895",
+        "train_71"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 10,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "lodging",
+          "count": 9,
+          "evidence": [
+            {
+              "id": "train_3771",
+              "turn": 6,
+              "speaker": "#Person2#",
+              "text": "You mean we can't stay in this hotel tonight?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_1823",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello, this is Hilton Hotel. How may I help you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_1820",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello, Globe Hotel. Can I help you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_9427",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Good morning, madam. I think I'm lost here. The place I want to go to is a hotel called the Hilton.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_4826",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I've just got back from the holiday you arranged for me. But I must tell you the hotel was really awful. It was miles from the sea. The food was awful too. The bedroom was dirty.",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_7125",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I'm looking for a budget hotel in Orlando. Have you ever stayed at the Comfort Hotel?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_6874",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Yes. I booked a single room in your hotel for this Friday. But I'm sorry to say that I have to cancel it. My wife is very sick now. I don't think she'll be able to travel by this Friday.",
+              "cue": "single room"
+            },
+            {
+              "id": "train_2770",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Got it. Er...Would you like to book a room for another day? We have a special deal in March. If you book a room for two days, you can get the third day for free.",
+              "cue": "book a room"
+            },
+            {
+              "id": "train_71",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "I'm sorry, sir. We can't accept reservations for next Friday due to over booking. May I suggest another hotel, sir?",
+              "cue": "hotel"
+            }
+          ]
+        },
+        {
+          "name": "transport",
+          "count": 2,
+          "evidence": [
+            {
+              "id": "train_9427",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Oh, yes. My friend told me the hotel was near the Central Railway Station.",
+              "cue": "Railway"
+            },
+            {
+              "id": "train_7125",
+              "turn": 6,
+              "speaker": "#Person2#",
+              "text": "Just one night, when my flight was canceled due to bad weather. It's bearable if you just need a place to crash, but you definitely don't want to book a vacation there. Unless you enjoy sharing your room with cockroaches.",
+              "cue": "flight"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": [
+          {
+            "name": "poor condition",
+            "count": 2,
+            "evidence": [
+              {
+                "id": "train_4826",
+                "turn": 1,
+                "speaker": "#Person1#",
+                "text": "I've just got back from the holiday you arranged for me. But I must tell you the hotel was really awful. It was miles from the sea. The food was awful too. The bedroom was dirty.",
+                "cue": "dirty"
+              },
+              {
+                "id": "train_7125",
+                "turn": 4,
+                "speaker": "#Person2#",
+                "text": "Granted, it's cheap, but the place is filthy, the beds are uncomfortable, there's no A / C, the breakfast is pretty skimpy. . . and the staff couldn't care less about the guests.",
+                "cue": "filthy"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "book accommodation",
+      "method": "sbert",
+      "polarity_method": "vader",
+      "mode": "hard",
+      "criteria": {
+        "polarity": null,
+        "setting": null,
+        "min_score": null
+      },
+      "checked_citations": 5,
+      "text": "Of 10 conversations, the classifier labeled 1 positive, 0 negative, 9 neutral and 0 mixed. Topics mentioned include education (5). No recurring reason was identified in distinct dialogues.",
+      "ids": [
+        "train_8516",
+        "train_9359",
+        "train_7999",
+        "train_10919",
+        "train_3361",
+        "train_209",
+        "train_2407",
+        "train_5041",
+        "train_1519",
+        "train_8993"
+      ],
+      "counts": {
+        "positive": 1,
+        "negative": 0,
+        "neutral": 9,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "education",
+          "count": 5,
+          "evidence": [
+            {
+              "id": "train_8516",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Let me see. Oh yes. Your professor has placed this book on reserve. That means you cannot find it on the shelves in its usual place. You need to go to a special room called the reserve room. It's down the hall and to the right.",
+              "cue": "professor"
+            },
+            {
+              "id": "train_7999",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "I sure was. Professor Robert really seems to know his subject.",
+              "cue": "Professor"
+            },
+            {
+              "id": "train_3361",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "The rules have changed. Some students were taking out all the books for one topic and not returning them. That would give them a disadvantage over the other students in their class.",
+              "cue": "students"
+            },
+            {
+              "id": "train_209",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "Yes, I'd like to know how to use the library. You know, I'm a new student here.",
+              "cue": "student"
+            },
+            {
+              "id": "train_2407",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "Yes, I'd like to know how to use the library. You know, I'm a new student here.",
+              "cue": "student"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "query": "book accommodation",
+      "method": "sbert",
+      "polarity_method": "vader",
+      "mode": "hard",
+      "criteria": {
+        "polarity": "neutral",
+        "setting": "travel",
+        "min_score": null
+      },
+      "checked_citations": 12,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 0 negative, 10 neutral and 0 mixed. Topics mentioned include lodging (8) and meals and dining (4).",
+      "ids": [
+        "train_10301",
+        "train_913",
+        "train_9993",
+        "train_726",
+        "train_1893",
+        "train_434",
+        "train_118",
+        "train_1440",
+        "train_645",
+        "train_10057"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 10,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "lodging",
+          "count": 8,
+          "evidence": [
+            {
+              "id": "train_913",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello, it's Emma McDonald here, from AB electronics. I'd like to book a room for the twenty-fifth, please.",
+              "cue": "book a room"
+            },
+            {
+              "id": "train_9993",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello. Sunnyside Hotel. May I help you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_726",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Royal Hotel, can I help you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_1893",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Good morning! The Inland hotel. How may I help you?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_118",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Can I reserve a hotel room?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_1440",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Good afternoon, San Felice Hotel. May I help you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_645",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Good afternoon, San Felice Hotel. May I help you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_10057",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "No, is there a single room left?",
+              "cue": "single room"
+            }
+          ]
+        },
+        {
+          "name": "meals and dining",
+          "count": 4,
+          "evidence": [
+            {
+              "id": "train_913",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "The rooms for 3 are $150 per night, including breakfast.",
+              "cue": "breakfast"
+            },
+            {
+              "id": "train_1893",
+              "turn": 6,
+              "speaker": "#Person2#",
+              "text": "Jones. According to your website, the nightly rate is $ 50, including breakfast.",
+              "cue": "breakfast"
+            },
+            {
+              "id": "train_1440",
+              "turn": 11,
+              "speaker": "#Person1#",
+              "text": "Would you like breakfast?",
+              "cue": "breakfast"
+            },
+            {
+              "id": "train_645",
+              "turn": 11,
+              "speaker": "#Person1#",
+              "text": "Would you like breakfast?",
+              "cue": "breakfast"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "query": "book accommodation",
+      "method": "sbert",
+      "polarity_method": "vader",
+      "mode": "soft",
+      "criteria": {
+        "polarity": "neutral",
+        "setting": "travel",
+        "min_score": null
+      },
+      "checked_citations": 3,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 0 negative, 10 neutral and 0 mixed. Topics mentioned include lodging (3).",
+      "ids": [
+        "train_10301",
+        "train_1519",
+        "train_1283",
+        "train_223",
+        "train_913",
+        "train_9993",
+        "train_2800",
+        "train_726",
+        "train_4859",
+        "train_5677"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 10,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "lodging",
+          "count": 3,
+          "evidence": [
+            {
+              "id": "train_913",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello, it's Emma McDonald here, from AB electronics. I'd like to book a room for the twenty-fifth, please.",
+              "cue": "book a room"
+            },
+            {
+              "id": "train_9993",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello. Sunnyside Hotel. May I help you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_726",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Royal Hotel, can I help you?",
+              "cue": "Hotel"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "query": "book accommodation",
+      "method": "sbert",
+      "polarity_method": "roberta",
+      "mode": "hard",
+      "criteria": {
+        "polarity": "neutral",
+        "setting": "travel",
+        "min_score": null
+      },
+      "checked_citations": 11,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 0 negative, 10 neutral and 0 mixed. Topics mentioned include lodging (9) and meals and dining (2).",
+      "ids": [
+        "train_10057",
+        "train_8715",
+        "train_1949",
+        "train_3825",
+        "train_10434",
+        "train_508",
+        "train_9610",
+        "train_2910",
+        "train_6495",
+        "train_11987"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 10,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "lodging",
+          "count": 9,
+          "evidence": [
+            {
+              "id": "train_10057",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "No, is there a single room left?",
+              "cue": "single room"
+            },
+            {
+              "id": "train_8715",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello, welcome to prise star hotel. How may I do for you?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_1949",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "OK. I book a single room for the two days.",
+              "cue": "single room"
+            },
+            {
+              "id": "train_3825",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I wonder whether it would be possible to change this double room to two single rooms.",
+              "cue": "double room"
+            },
+            {
+              "id": "train_10434",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello Victoria Hotel, can I help you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_508",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "So your room number is 201. Are you a member of our hotel?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_9610",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "So your room number is 201. Are you a member of our hotel?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_6495",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Elegance Hotel, is there anything I can do for you?",
+              "cue": "Hotel"
+            },
+            {
+              "id": "train_11987",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello, the International Hotel. May I help you?",
+              "cue": "Hotel"
+            }
+          ]
+        },
+        {
+          "name": "meals and dining",
+          "count": 2,
+          "evidence": [
+            {
+              "id": "train_6495",
+              "turn": 8,
+              "speaker": "#Person2#",
+              "text": "Does that include breakfast? Can I make calls on outside line?",
+              "cue": "breakfast"
+            },
+            {
+              "id": "train_11987",
+              "turn": 8,
+              "speaker": "#Person2#",
+              "text": "It will be for business dinner. Reserve it under the name of Nova, the manager of Fashion Clothes Company.",
+              "cue": "dinner"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "query": "book accommodation",
+      "method": "sbert",
+      "polarity_method": "roberta",
+      "mode": "soft",
+      "criteria": {
+        "polarity": "neutral",
+        "setting": "travel",
+        "min_score": null
+      },
+      "checked_citations": 7,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 0 negative, 10 neutral and 0 mixed. Topics mentioned include lodging (5) and education (2).",
+      "ids": [
+        "train_1283",
+        "train_223",
+        "train_2800",
+        "train_5677",
+        "train_10057",
+        "train_8715",
+        "train_1949",
+        "train_3825",
+        "train_10434",
+        "train_1973"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 0,
+        "neutral": 10,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "lodging",
+          "count": 5,
+          "evidence": [
+            {
+              "id": "train_10057",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "No, is there a single room left?",
+              "cue": "single room"
+            },
+            {
+              "id": "train_8715",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello, welcome to prise star hotel. How may I do for you?",
+              "cue": "hotel"
+            },
+            {
+              "id": "train_1949",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "OK. I book a single room for the two days.",
+              "cue": "single room"
+            },
+            {
+              "id": "train_3825",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I wonder whether it would be possible to change this double room to two single rooms.",
+              "cue": "double room"
+            },
+            {
+              "id": "train_10434",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hello Victoria Hotel, can I help you?",
+              "cue": "Hotel"
+            }
+          ]
+        },
+        {
+          "name": "education",
+          "count": 2,
+          "evidence": [
+            {
+              "id": "train_5677",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "Yes. I'd like to know how to use the library. You know, I'm a new student here.",
+              "cue": "student"
+            },
+            {
+              "id": "train_1973",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Do you take in students? I've been told you might have a vacant room.",
+              "cue": "students"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": []
+      }
+    },
+    {
+      "query": "toothache dentist",
+      "method": "sbert",
+      "polarity_method": "vader",
+      "mode": "hard",
+      "criteria": {
+        "polarity": null,
+        "setting": null,
+        "min_score": null
+      },
+      "checked_citations": 16,
+      "text": "Of 10 conversations, the classifier labeled 1 positive, 4 negative, 1 neutral and 4 mixed. Topics mentioned include health and treatment (10). Recurring negative cues include discomfort or pain (6).",
+      "ids": [
+        "train_8667",
+        "train_7010",
+        "train_8409",
+        "train_680",
+        "train_4492",
+        "train_7801",
+        "train_1557",
+        "train_7703",
+        "train_2509",
+        "train_12297"
+      ],
+      "counts": {
+        "positive": 1,
+        "negative": 4,
+        "neutral": 1,
+        "mixed": 4
+      },
+      "topics": [
+        {
+          "name": "health and treatment",
+          "count": 10,
+          "evidence": [
+            {
+              "id": "train_8667",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I have a terrible toothache.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_7010",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Oh!!! I have a horrible toothache.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_8409",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "My toothache started nearly a month ago. The pain's been keeping me awake. Would you please have a look?",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_680",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Doctor, I have the worst toothache!",
+              "cue": "Doctor"
+            },
+            {
+              "id": "train_4492",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "Uhhh ... Ouhhhh [Man screaming in pain ...]",
+              "cue": "pain"
+            },
+            {
+              "id": "train_7801",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "I can't sleep or eat. I have a really bad pain in my tooth!",
+              "cue": "pain"
+            },
+            {
+              "id": "train_1557",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Good morning, nurse. I want to see the dentist, please.",
+              "cue": "dentist"
+            },
+            {
+              "id": "train_7703",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Thanks, doc. I'Ve got a really bad toothache! I can't eat anything, and look, my face is all swollen. I think it might be my wisdom tooth.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_2509",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Thanks, doc. I'Ve got a really bad toothache! I can't eat anything, and look, my face is all swollen. I think it might be my wisdom tooth.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_12297",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Good morning, doctor. I've been suffering very much from a toothache lately.",
+              "cue": "doctor"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": [
+          {
+            "name": "discomfort or pain",
+            "count": 6,
+            "evidence": [
+              {
+                "id": "train_8667",
+                "turn": 1,
+                "speaker": "#Person1#",
+                "text": "I have a terrible toothache.",
+                "cue": "terrible toothache"
+              },
+              {
+                "id": "train_680",
+                "turn": 1,
+                "speaker": "#Person1#",
+                "text": "Doctor, I have the worst toothache!",
+                "cue": "worst toothache"
+              },
+              {
+                "id": "train_7801",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "I can't sleep or eat. I have a really bad pain in my tooth!",
+                "cue": "bad pain"
+              },
+              {
+                "id": "train_1557",
+                "turn": 6,
+                "speaker": "#Person2#",
+                "text": "Yes, it is. It's very urgent. I feel awful. I have a terrible toothache.",
+                "cue": "terrible toothache"
+              },
+              {
+                "id": "train_7703",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "Thanks, doc. I'Ve got a really bad toothache! I can't eat anything, and look, my face is all swollen. I think it might be my wisdom tooth.",
+                "cue": "bad toothache"
+              },
+              {
+                "id": "train_2509",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "Thanks, doc. I'Ve got a really bad toothache! I can't eat anything, and look, my face is all swollen. I think it might be my wisdom tooth.",
+                "cue": "bad toothache"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "toothache dentist",
+      "method": "sbert",
+      "polarity_method": "vader",
+      "mode": "hard",
+      "criteria": {
+        "polarity": "negative",
+        "setting": "healthcare",
+        "min_score": null
+      },
+      "checked_citations": 18,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 10 negative, 0 neutral and 0 mixed. Topics mentioned include health and treatment (10) and employment (2). Recurring negative cues include discomfort or pain (6).",
+      "ids": [
+        "train_8667",
+        "train_680",
+        "train_1557",
+        "train_5838",
+        "train_5609",
+        "train_6845",
+        "train_6959",
+        "train_5258",
+        "train_3395",
+        "train_5424"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 10,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "health and treatment",
+          "count": 10,
+          "evidence": [
+            {
+              "id": "train_8667",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I have a terrible toothache.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_680",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Doctor, I have the worst toothache!",
+              "cue": "Doctor"
+            },
+            {
+              "id": "train_1557",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Good morning, nurse. I want to see the dentist, please.",
+              "cue": "dentist"
+            },
+            {
+              "id": "train_5838",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "This is Mrs. Jackson. May I speak to the doctor?",
+              "cue": "doctor"
+            },
+            {
+              "id": "train_5609",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Not so good. I have awful pains in my leg and a toothache.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_6845",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I heard you took Jenny to a dentist yesterday. What was wrong with her?",
+              "cue": "dentist"
+            },
+            {
+              "id": "train_6959",
+              "turn": 9,
+              "speaker": "#Person1#",
+              "text": "What useful treatment can you offer?",
+              "cue": "treatment"
+            },
+            {
+              "id": "train_5258",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Well, I don't think it's so bad. But I do think that going to the dentist is stressful.",
+              "cue": "dentist"
+            },
+            {
+              "id": "train_3395",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Not so good. My leg's playing me up, awful pains in my leg and my toothache!",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_5424",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "I think you need to get a brain surgery. Honestly speaking, you look charming.",
+              "cue": "surgery"
+            }
+          ]
+        },
+        {
+          "name": "employment",
+          "count": 2,
+          "evidence": [
+            {
+              "id": "train_5258",
+              "turn": 8,
+              "speaker": "#Person2#",
+              "text": "Like an interview. Look at this picture here: here's someone in an interview. Do you think interviews are stressful?",
+              "cue": "interview"
+            },
+            {
+              "id": "train_5424",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "Anyway I think I need a nose job and some breast implants as well.",
+              "cue": "job"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": [
+          {
+            "name": "discomfort or pain",
+            "count": 6,
+            "evidence": [
+              {
+                "id": "train_8667",
+                "turn": 1,
+                "speaker": "#Person1#",
+                "text": "I have a terrible toothache.",
+                "cue": "terrible toothache"
+              },
+              {
+                "id": "train_680",
+                "turn": 1,
+                "speaker": "#Person1#",
+                "text": "Doctor, I have the worst toothache!",
+                "cue": "worst toothache"
+              },
+              {
+                "id": "train_1557",
+                "turn": 6,
+                "speaker": "#Person2#",
+                "text": "Yes, it is. It's very urgent. I feel awful. I have a terrible toothache.",
+                "cue": "terrible toothache"
+              },
+              {
+                "id": "train_5838",
+                "turn": 6,
+                "speaker": "#Person2#",
+                "text": "Well, it hurts so much, doctor, especially when I eat.",
+                "cue": "hurts so much"
+              },
+              {
+                "id": "train_5609",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "Not so good. I have awful pains in my leg and a toothache.",
+                "cue": "awful pains"
+              },
+              {
+                "id": "train_3395",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "Not so good. My leg's playing me up, awful pains in my leg and my toothache!",
+                "cue": "awful pains"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "toothache dentist",
+      "method": "sbert",
+      "polarity_method": "vader",
+      "mode": "soft",
+      "criteria": {
+        "polarity": "negative",
+        "setting": "healthcare",
+        "min_score": null
+      },
+      "checked_citations": 18,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 10 negative, 0 neutral and 0 mixed. Topics mentioned include health and treatment (10) and employment (2). Recurring negative cues include discomfort or pain (6).",
+      "ids": [
+        "train_8667",
+        "train_680",
+        "train_1557",
+        "train_5838",
+        "train_5609",
+        "train_6845",
+        "train_6959",
+        "train_5258",
+        "train_3395",
+        "train_5424"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 10,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "health and treatment",
+          "count": 10,
+          "evidence": [
+            {
+              "id": "train_8667",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I have a terrible toothache.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_680",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Doctor, I have the worst toothache!",
+              "cue": "Doctor"
+            },
+            {
+              "id": "train_1557",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Good morning, nurse. I want to see the dentist, please.",
+              "cue": "dentist"
+            },
+            {
+              "id": "train_5838",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "This is Mrs. Jackson. May I speak to the doctor?",
+              "cue": "doctor"
+            },
+            {
+              "id": "train_5609",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Not so good. I have awful pains in my leg and a toothache.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_6845",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I heard you took Jenny to a dentist yesterday. What was wrong with her?",
+              "cue": "dentist"
+            },
+            {
+              "id": "train_6959",
+              "turn": 9,
+              "speaker": "#Person1#",
+              "text": "What useful treatment can you offer?",
+              "cue": "treatment"
+            },
+            {
+              "id": "train_5258",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Well, I don't think it's so bad. But I do think that going to the dentist is stressful.",
+              "cue": "dentist"
+            },
+            {
+              "id": "train_3395",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Not so good. My leg's playing me up, awful pains in my leg and my toothache!",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_5424",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "I think you need to get a brain surgery. Honestly speaking, you look charming.",
+              "cue": "surgery"
+            }
+          ]
+        },
+        {
+          "name": "employment",
+          "count": 2,
+          "evidence": [
+            {
+              "id": "train_5258",
+              "turn": 8,
+              "speaker": "#Person2#",
+              "text": "Like an interview. Look at this picture here: here's someone in an interview. Do you think interviews are stressful?",
+              "cue": "interview"
+            },
+            {
+              "id": "train_5424",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "Anyway I think I need a nose job and some breast implants as well.",
+              "cue": "job"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": [
+          {
+            "name": "discomfort or pain",
+            "count": 6,
+            "evidence": [
+              {
+                "id": "train_8667",
+                "turn": 1,
+                "speaker": "#Person1#",
+                "text": "I have a terrible toothache.",
+                "cue": "terrible toothache"
+              },
+              {
+                "id": "train_680",
+                "turn": 1,
+                "speaker": "#Person1#",
+                "text": "Doctor, I have the worst toothache!",
+                "cue": "worst toothache"
+              },
+              {
+                "id": "train_1557",
+                "turn": 6,
+                "speaker": "#Person2#",
+                "text": "Yes, it is. It's very urgent. I feel awful. I have a terrible toothache.",
+                "cue": "terrible toothache"
+              },
+              {
+                "id": "train_5838",
+                "turn": 6,
+                "speaker": "#Person2#",
+                "text": "Well, it hurts so much, doctor, especially when I eat.",
+                "cue": "hurts so much"
+              },
+              {
+                "id": "train_5609",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "Not so good. I have awful pains in my leg and a toothache.",
+                "cue": "awful pains"
+              },
+              {
+                "id": "train_3395",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "Not so good. My leg's playing me up, awful pains in my leg and my toothache!",
+                "cue": "awful pains"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "toothache dentist",
+      "method": "sbert",
+      "polarity_method": "roberta",
+      "mode": "hard",
+      "criteria": {
+        "polarity": "negative",
+        "setting": "healthcare",
+        "min_score": null
+      },
+      "checked_citations": 17,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 10 negative, 0 neutral and 0 mixed. Topics mentioned include health and treatment (10) and meals and dining (2). Recurring negative cues include discomfort or pain (5).",
+      "ids": [
+        "train_8667",
+        "train_8409",
+        "train_680",
+        "train_1220",
+        "train_1336",
+        "train_5609",
+        "train_6845",
+        "train_2039",
+        "train_6959",
+        "train_3395"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 10,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "health and treatment",
+          "count": 10,
+          "evidence": [
+            {
+              "id": "train_8667",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I have a terrible toothache.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_8409",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "My toothache started nearly a month ago. The pain's been keeping me awake. Would you please have a look?",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_680",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Doctor, I have the worst toothache!",
+              "cue": "Doctor"
+            },
+            {
+              "id": "train_1220",
+              "turn": 8,
+              "speaker": "#Person2#",
+              "text": "Thanks, doctor.",
+              "cue": "doctor"
+            },
+            {
+              "id": "train_1336",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "I have a pain in my tooth.",
+              "cue": "pain"
+            },
+            {
+              "id": "train_5609",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Not so good. I have awful pains in my leg and a toothache.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_6845",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I heard you took Jenny to a dentist yesterday. What was wrong with her?",
+              "cue": "dentist"
+            },
+            {
+              "id": "train_2039",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Honey, I think I need to go see the doctor.",
+              "cue": "doctor"
+            },
+            {
+              "id": "train_6959",
+              "turn": 9,
+              "speaker": "#Person1#",
+              "text": "What useful treatment can you offer?",
+              "cue": "treatment"
+            },
+            {
+              "id": "train_3395",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Not so good. My leg's playing me up, awful pains in my leg and my toothache!",
+              "cue": "toothache"
+            }
+          ]
+        },
+        {
+          "name": "meals and dining",
+          "count": 2,
+          "evidence": [
+            {
+              "id": "train_1336",
+              "turn": 9,
+              "speaker": "#Person1#",
+              "text": "Yes, as soon as I finished lunch.",
+              "cue": "lunch"
+            },
+            {
+              "id": "train_6845",
+              "turn": 10,
+              "speaker": "#Person2#",
+              "text": "I'll give Jenny less candy,too. Oh,my husband will come back from work soon. I must go back and prepare dinner now,",
+              "cue": "dinner"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": [
+          {
+            "name": "discomfort or pain",
+            "count": 5,
+            "evidence": [
+              {
+                "id": "train_8667",
+                "turn": 1,
+                "speaker": "#Person1#",
+                "text": "I have a terrible toothache.",
+                "cue": "terrible toothache"
+              },
+              {
+                "id": "train_680",
+                "turn": 1,
+                "speaker": "#Person1#",
+                "text": "Doctor, I have the worst toothache!",
+                "cue": "worst toothache"
+              },
+              {
+                "id": "train_1336",
+                "turn": 11,
+                "speaker": "#Person1#",
+                "text": "Can you give me some medicine? It's very painful.",
+                "cue": "very painful"
+              },
+              {
+                "id": "train_5609",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "Not so good. I have awful pains in my leg and a toothache.",
+                "cue": "awful pains"
+              },
+              {
+                "id": "train_3395",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "Not so good. My leg's playing me up, awful pains in my leg and my toothache!",
+                "cue": "awful pains"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "toothache dentist",
+      "method": "sbert",
+      "polarity_method": "roberta",
+      "mode": "soft",
+      "criteria": {
+        "polarity": "negative",
+        "setting": "healthcare",
+        "min_score": null
+      },
+      "checked_citations": 17,
+      "text": "Of 10 conversations, the classifier labeled 0 positive, 10 negative, 0 neutral and 0 mixed. Topics mentioned include health and treatment (10) and meals and dining (2). Recurring negative cues include discomfort or pain (5).",
+      "ids": [
+        "train_8667",
+        "train_8409",
+        "train_680",
+        "train_1220",
+        "train_1336",
+        "train_5609",
+        "train_6845",
+        "train_2039",
+        "train_6959",
+        "train_3395"
+      ],
+      "counts": {
+        "positive": 0,
+        "negative": 10,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "health and treatment",
+          "count": 10,
+          "evidence": [
+            {
+              "id": "train_8667",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I have a terrible toothache.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_8409",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "My toothache started nearly a month ago. The pain's been keeping me awake. Would you please have a look?",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_680",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Doctor, I have the worst toothache!",
+              "cue": "Doctor"
+            },
+            {
+              "id": "train_1220",
+              "turn": 8,
+              "speaker": "#Person2#",
+              "text": "Thanks, doctor.",
+              "cue": "doctor"
+            },
+            {
+              "id": "train_1336",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "I have a pain in my tooth.",
+              "cue": "pain"
+            },
+            {
+              "id": "train_5609",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Not so good. I have awful pains in my leg and a toothache.",
+              "cue": "toothache"
+            },
+            {
+              "id": "train_6845",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I heard you took Jenny to a dentist yesterday. What was wrong with her?",
+              "cue": "dentist"
+            },
+            {
+              "id": "train_2039",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Honey, I think I need to go see the doctor.",
+              "cue": "doctor"
+            },
+            {
+              "id": "train_6959",
+              "turn": 9,
+              "speaker": "#Person1#",
+              "text": "What useful treatment can you offer?",
+              "cue": "treatment"
+            },
+            {
+              "id": "train_3395",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "Not so good. My leg's playing me up, awful pains in my leg and my toothache!",
+              "cue": "toothache"
+            }
+          ]
+        },
+        {
+          "name": "meals and dining",
+          "count": 2,
+          "evidence": [
+            {
+              "id": "train_1336",
+              "turn": 9,
+              "speaker": "#Person1#",
+              "text": "Yes, as soon as I finished lunch.",
+              "cue": "lunch"
+            },
+            {
+              "id": "train_6845",
+              "turn": 10,
+              "speaker": "#Person2#",
+              "text": "I'll give Jenny less candy,too. Oh,my husband will come back from work soon. I must go back and prepare dinner now,",
+              "cue": "dinner"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [],
+        "negative": [
+          {
+            "name": "discomfort or pain",
+            "count": 5,
+            "evidence": [
+              {
+                "id": "train_8667",
+                "turn": 1,
+                "speaker": "#Person1#",
+                "text": "I have a terrible toothache.",
+                "cue": "terrible toothache"
+              },
+              {
+                "id": "train_680",
+                "turn": 1,
+                "speaker": "#Person1#",
+                "text": "Doctor, I have the worst toothache!",
+                "cue": "worst toothache"
+              },
+              {
+                "id": "train_1336",
+                "turn": 11,
+                "speaker": "#Person1#",
+                "text": "Can you give me some medicine? It's very painful.",
+                "cue": "very painful"
+              },
+              {
+                "id": "train_5609",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "Not so good. I have awful pains in my leg and a toothache.",
+                "cue": "awful pains"
+              },
+              {
+                "id": "train_3395",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "Not so good. My leg's playing me up, awful pains in my leg and my toothache!",
+                "cue": "awful pains"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "query": "outdoor activities",
+      "method": "sbert",
+      "polarity_method": "vader",
+      "mode": "hard",
+      "criteria": {
+        "polarity": null,
+        "setting": null,
+        "min_score": null
+      },
+      "checked_citations": 12,
+      "text": "Of 10 conversations, the classifier labeled 9 positive, 0 negative, 0 neutral and 1 mixed. Topics mentioned include sports and exercise (6) and outdoor activities (4). Recurring positive cues include enjoyment of sports and exercise (2).",
+      "ids": [
+        "train_10317",
+        "train_1111",
+        "train_3476",
+        "train_6652",
+        "train_11783",
+        "train_1124",
+        "train_5815",
+        "train_4783",
+        "train_2786",
+        "train_4843"
+      ],
+      "counts": {
+        "positive": 9,
+        "negative": 0,
+        "neutral": 0,
+        "mixed": 1
+      },
+      "topics": [
+        {
+          "name": "sports and exercise",
+          "count": 6,
+          "evidence": [
+            {
+              "id": "train_3476",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "I might do that too. I hope the weather is nice. I could go and play some golf.",
+              "cue": "golf"
+            },
+            {
+              "id": "train_6652",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "In summer I like playing tennis instead of swimming and boating, and my favorite sport in the winter is skating.",
+              "cue": "tennis"
+            },
+            {
+              "id": "train_11783",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "So what else can we do with them? It's too cold for swimming.",
+              "cue": "swimming"
+            },
+            {
+              "id": "train_1124",
+              "turn": 9,
+              "speaker": "#Person1#",
+              "text": "What kinds of sports do you like?",
+              "cue": "sports"
+            },
+            {
+              "id": "train_5815",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "What's your favorite sport?",
+              "cue": "sport"
+            },
+            {
+              "id": "train_4843",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Good, I love swimming and cycling.",
+              "cue": "swimming"
+            }
+          ]
+        },
+        {
+          "name": "outdoor activities",
+          "count": 4,
+          "evidence": [
+            {
+              "id": "train_1124",
+              "turn": 10,
+              "speaker": "#Person2#",
+              "text": "I like almost all sports, and I enjoy both playing and watching. I especially like tennis and mountain climbing. I was in the climbing club all through school.",
+              "cue": "climbing"
+            },
+            {
+              "id": "train_4783",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Have you thought about camping? I think you'll really like it. You can rent the equipment you need. It's much cheaper than buying it or staying at a hotel.",
+              "cue": "camping"
+            },
+            {
+              "id": "train_2786",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Where should we set a bar picnic? By the lake? It looks so blue and clear, just like the Sky.",
+              "cue": "picnic"
+            },
+            {
+              "id": "train_4843",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "Mostly in the city swimming pool. Sometimes I go to the beach with friends.",
+              "cue": "beach"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [
+          {
+            "name": "enjoyment of sports and exercise",
+            "count": 2,
+            "evidence": [
+              {
+                "id": "train_1124",
+                "turn": 10,
+                "speaker": "#Person2#",
+                "text": "I like almost all sports, and I enjoy both playing and watching. I especially like tennis and mountain climbing. I was in the climbing club all through school.",
+                "cue": "I enjoy"
+              },
+              {
+                "id": "train_4843",
+                "turn": 5,
+                "speaker": "#Person1#",
+                "text": "Good, I love swimming and cycling.",
+                "cue": "I love"
+              }
+            ]
+          }
+        ],
+        "negative": []
+      }
+    },
+    {
+      "query": "outdoor activities",
+      "method": "sbert",
+      "polarity_method": "vader",
+      "mode": "hard",
+      "criteria": {
+        "polarity": "positive",
+        "setting": "leisure",
+        "min_score": null
+      },
+      "checked_citations": 16,
+      "text": "Of 10 conversations, the classifier labeled 10 positive, 0 negative, 0 neutral and 0 mixed. Topics mentioned include sports and exercise (9) and outdoor activities (5). Recurring positive cues include enjoyment of sports and exercise (2).",
+      "ids": [
+        "train_3476",
+        "train_6652",
+        "train_11783",
+        "train_1124",
+        "train_5815",
+        "train_2786",
+        "train_4843",
+        "train_8496",
+        "train_3493",
+        "train_12060"
+      ],
+      "counts": {
+        "positive": 10,
+        "negative": 0,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "sports and exercise",
+          "count": 9,
+          "evidence": [
+            {
+              "id": "train_3476",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "I might do that too. I hope the weather is nice. I could go and play some golf.",
+              "cue": "golf"
+            },
+            {
+              "id": "train_6652",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "In summer I like playing tennis instead of swimming and boating, and my favorite sport in the winter is skating.",
+              "cue": "tennis"
+            },
+            {
+              "id": "train_11783",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "So what else can we do with them? It's too cold for swimming.",
+              "cue": "swimming"
+            },
+            {
+              "id": "train_1124",
+              "turn": 9,
+              "speaker": "#Person1#",
+              "text": "What kinds of sports do you like?",
+              "cue": "sports"
+            },
+            {
+              "id": "train_5815",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "What's your favorite sport?",
+              "cue": "sport"
+            },
+            {
+              "id": "train_4843",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Good, I love swimming and cycling.",
+              "cue": "swimming"
+            },
+            {
+              "id": "train_8496",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "First, everyone had to get up at 5:30 AM. Next, we had to make our beds before our camp adviser came to inspect the place. Then we had breakfast around 6:30 AM. After that, we had some free time, so I'd go down to the nearby stream to fish for a couple of hours. But yesterday, the only thing I caught was an old shoe and a tree branch. Then I slipped and fell in the stream and lost my fishing pole. In the afternoon, there were different activities we could choose from like swimming, horseback riding, and hiking.",
+              "cue": "swimming"
+            },
+            {
+              "id": "train_3493",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I like sports, all kinds of sports.",
+              "cue": "sports"
+            },
+            {
+              "id": "train_12060",
+              "turn": 10,
+              "speaker": "#Person2#",
+              "text": "I almost always go jogging for about a half hour, you know, to improve my endurance.",
+              "cue": "jogging"
+            }
+          ]
+        },
+        {
+          "name": "outdoor activities",
+          "count": 5,
+          "evidence": [
+            {
+              "id": "train_1124",
+              "turn": 10,
+              "speaker": "#Person2#",
+              "text": "I like almost all sports, and I enjoy both playing and watching. I especially like tennis and mountain climbing. I was in the climbing club all through school.",
+              "cue": "climbing"
+            },
+            {
+              "id": "train_2786",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Where should we set a bar picnic? By the lake? It looks so blue and clear, just like the Sky.",
+              "cue": "picnic"
+            },
+            {
+              "id": "train_4843",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "Mostly in the city swimming pool. Sometimes I go to the beach with friends.",
+              "cue": "beach"
+            },
+            {
+              "id": "train_8496",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hey, Mike, you're back. How was your summer camping?",
+              "cue": "camping"
+            },
+            {
+              "id": "train_12060",
+              "turn": 18,
+              "speaker": "#Person2#",
+              "text": "Finally, I often go hiking on Saturdays with my dog.",
+              "cue": "hiking"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [
+          {
+            "name": "enjoyment of sports and exercise",
+            "count": 2,
+            "evidence": [
+              {
+                "id": "train_1124",
+                "turn": 10,
+                "speaker": "#Person2#",
+                "text": "I like almost all sports, and I enjoy both playing and watching. I especially like tennis and mountain climbing. I was in the climbing club all through school.",
+                "cue": "I enjoy"
+              },
+              {
+                "id": "train_4843",
+                "turn": 5,
+                "speaker": "#Person1#",
+                "text": "Good, I love swimming and cycling.",
+                "cue": "I love"
+              }
+            ]
+          }
+        ],
+        "negative": []
+      }
+    },
+    {
+      "query": "outdoor activities",
+      "method": "sbert",
+      "polarity_method": "vader",
+      "mode": "soft",
+      "criteria": {
+        "polarity": "positive",
+        "setting": "leisure",
+        "min_score": null
+      },
+      "checked_citations": 14,
+      "text": "Of 10 conversations, the classifier labeled 10 positive, 0 negative, 0 neutral and 0 mixed. Topics mentioned include sports and exercise (8) and outdoor activities (4). Recurring positive cues include enjoyment of sports and exercise (2).",
+      "ids": [
+        "train_10317",
+        "train_3476",
+        "train_6652",
+        "train_11783",
+        "train_1124",
+        "train_5815",
+        "train_2786",
+        "train_4843",
+        "train_8496",
+        "train_3493"
+      ],
+      "counts": {
+        "positive": 10,
+        "negative": 0,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "sports and exercise",
+          "count": 8,
+          "evidence": [
+            {
+              "id": "train_3476",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "I might do that too. I hope the weather is nice. I could go and play some golf.",
+              "cue": "golf"
+            },
+            {
+              "id": "train_6652",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "In summer I like playing tennis instead of swimming and boating, and my favorite sport in the winter is skating.",
+              "cue": "tennis"
+            },
+            {
+              "id": "train_11783",
+              "turn": 3,
+              "speaker": "#Person1#",
+              "text": "So what else can we do with them? It's too cold for swimming.",
+              "cue": "swimming"
+            },
+            {
+              "id": "train_1124",
+              "turn": 9,
+              "speaker": "#Person1#",
+              "text": "What kinds of sports do you like?",
+              "cue": "sports"
+            },
+            {
+              "id": "train_5815",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "What's your favorite sport?",
+              "cue": "sport"
+            },
+            {
+              "id": "train_4843",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Good, I love swimming and cycling.",
+              "cue": "swimming"
+            },
+            {
+              "id": "train_8496",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "First, everyone had to get up at 5:30 AM. Next, we had to make our beds before our camp adviser came to inspect the place. Then we had breakfast around 6:30 AM. After that, we had some free time, so I'd go down to the nearby stream to fish for a couple of hours. But yesterday, the only thing I caught was an old shoe and a tree branch. Then I slipped and fell in the stream and lost my fishing pole. In the afternoon, there were different activities we could choose from like swimming, horseback riding, and hiking.",
+              "cue": "swimming"
+            },
+            {
+              "id": "train_3493",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "I like sports, all kinds of sports.",
+              "cue": "sports"
+            }
+          ]
+        },
+        {
+          "name": "outdoor activities",
+          "count": 4,
+          "evidence": [
+            {
+              "id": "train_1124",
+              "turn": 10,
+              "speaker": "#Person2#",
+              "text": "I like almost all sports, and I enjoy both playing and watching. I especially like tennis and mountain climbing. I was in the climbing club all through school.",
+              "cue": "climbing"
+            },
+            {
+              "id": "train_2786",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Where should we set a bar picnic? By the lake? It looks so blue and clear, just like the Sky.",
+              "cue": "picnic"
+            },
+            {
+              "id": "train_4843",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "Mostly in the city swimming pool. Sometimes I go to the beach with friends.",
+              "cue": "beach"
+            },
+            {
+              "id": "train_8496",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Hey, Mike, you're back. How was your summer camping?",
+              "cue": "camping"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [
+          {
+            "name": "enjoyment of sports and exercise",
+            "count": 2,
+            "evidence": [
+              {
+                "id": "train_1124",
+                "turn": 10,
+                "speaker": "#Person2#",
+                "text": "I like almost all sports, and I enjoy both playing and watching. I especially like tennis and mountain climbing. I was in the climbing club all through school.",
+                "cue": "I enjoy"
+              },
+              {
+                "id": "train_4843",
+                "turn": 5,
+                "speaker": "#Person1#",
+                "text": "Good, I love swimming and cycling.",
+                "cue": "I love"
+              }
+            ]
+          }
+        ],
+        "negative": []
+      }
+    },
+    {
+      "query": "outdoor activities",
+      "method": "sbert",
+      "polarity_method": "roberta",
+      "mode": "hard",
+      "criteria": {
+        "polarity": "positive",
+        "setting": "leisure",
+        "min_score": null
+      },
+      "checked_citations": 19,
+      "text": "Of 10 conversations, the classifier labeled 10 positive, 0 negative, 0 neutral and 0 mixed. Topics mentioned include outdoor activities (7) and sports and exercise (5). Recurring positive cues include enjoyment or excitement (4) and enjoyment of sports and exercise (3).",
+      "ids": [
+        "train_6652",
+        "train_1124",
+        "train_2786",
+        "train_4843",
+        "train_7223",
+        "train_8757",
+        "train_4936",
+        "train_9191",
+        "train_10302",
+        "train_5897"
+      ],
+      "counts": {
+        "positive": 10,
+        "negative": 0,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "outdoor activities",
+          "count": 7,
+          "evidence": [
+            {
+              "id": "train_1124",
+              "turn": 10,
+              "speaker": "#Person2#",
+              "text": "I like almost all sports, and I enjoy both playing and watching. I especially like tennis and mountain climbing. I was in the climbing club all through school.",
+              "cue": "climbing"
+            },
+            {
+              "id": "train_2786",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Where should we set a bar picnic? By the lake? It looks so blue and clear, just like the Sky.",
+              "cue": "picnic"
+            },
+            {
+              "id": "train_4843",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "Mostly in the city swimming pool. Sometimes I go to the beach with friends.",
+              "cue": "beach"
+            },
+            {
+              "id": "train_7223",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "That is true. Some people go camping, some people pick fresh fruit, some people go boating and some people go grass skiing.",
+              "cue": "camping"
+            },
+            {
+              "id": "train_8757",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "Mostly in the city's swimming pool. But on occasion, I go to the beach with friends. Well, what do you do at leisure?",
+              "cue": "beach"
+            },
+            {
+              "id": "train_4936",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "I enjoy camping.",
+              "cue": "camping"
+            },
+            {
+              "id": "train_9191",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "I enjoy camping.",
+              "cue": "camping"
+            }
+          ]
+        },
+        {
+          "name": "sports and exercise",
+          "count": 5,
+          "evidence": [
+            {
+              "id": "train_6652",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "In summer I like playing tennis instead of swimming and boating, and my favorite sport in the winter is skating.",
+              "cue": "tennis"
+            },
+            {
+              "id": "train_1124",
+              "turn": 9,
+              "speaker": "#Person1#",
+              "text": "What kinds of sports do you like?",
+              "cue": "sports"
+            },
+            {
+              "id": "train_4843",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Good, I love swimming and cycling.",
+              "cue": "swimming"
+            },
+            {
+              "id": "train_8757",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "I love swimming and cycling. On Sunday morning I have swimming practice for an hour. In the afternoon, I just ride my bike around the city or along the country roads for almost two hours.",
+              "cue": "swimming"
+            },
+            {
+              "id": "train_5897",
+              "turn": 4,
+              "speaker": "#Person2#",
+              "text": "We had a lot of fun. We rode horses, played volleyball and football, and had evening parties, watched the sunrise, climbed the hills and so on. Look, here are some photos taken there. You can see how we were.",
+              "cue": "volleyball"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [
+          {
+            "name": "enjoyment or excitement",
+            "count": 4,
+            "evidence": [
+              {
+                "id": "train_7223",
+                "turn": 3,
+                "speaker": "#Person1#",
+                "text": "why not? I love animals and I love nature.",
+                "cue": "I love"
+              },
+              {
+                "id": "train_4936",
+                "turn": 4,
+                "speaker": "#Person2#",
+                "text": "I love the fresh air, the scenery the exercise, and the time to think.",
+                "cue": "I love"
+              },
+              {
+                "id": "train_9191",
+                "turn": 4,
+                "speaker": "#Person2#",
+                "text": "I love the fresh air, the scenery the exercise, and the time to think.",
+                "cue": "I love"
+              },
+              {
+                "id": "train_5897",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "Yes, we had a wonderful time there.",
+                "cue": "we had a wonderful time"
+              }
+            ]
+          },
+          {
+            "name": "enjoyment of sports and exercise",
+            "count": 3,
+            "evidence": [
+              {
+                "id": "train_1124",
+                "turn": 10,
+                "speaker": "#Person2#",
+                "text": "I like almost all sports, and I enjoy both playing and watching. I especially like tennis and mountain climbing. I was in the climbing club all through school.",
+                "cue": "I enjoy"
+              },
+              {
+                "id": "train_4843",
+                "turn": 5,
+                "speaker": "#Person1#",
+                "text": "Good, I love swimming and cycling.",
+                "cue": "I love"
+              },
+              {
+                "id": "train_8757",
+                "turn": 5,
+                "speaker": "#Person1#",
+                "text": "I love swimming and cycling. On Sunday morning I have swimming practice for an hour. In the afternoon, I just ride my bike around the city or along the country roads for almost two hours.",
+                "cue": "I love"
+              }
+            ]
+          }
+        ],
+        "negative": []
+      }
+    },
+    {
+      "query": "outdoor activities",
+      "method": "sbert",
+      "polarity_method": "roberta",
+      "mode": "soft",
+      "criteria": {
+        "polarity": "positive",
+        "setting": "leisure",
+        "min_score": null
+      },
+      "checked_citations": 18,
+      "text": "Of 10 conversations, the classifier labeled 10 positive, 0 negative, 0 neutral and 0 mixed. Topics mentioned include outdoor activities (7) and sports and exercise (4). Recurring positive cues include enjoyment or excitement (4) and enjoyment of sports and exercise (3).",
+      "ids": [
+        "train_10317",
+        "train_6652",
+        "train_1124",
+        "train_2786",
+        "train_4843",
+        "train_7223",
+        "train_8757",
+        "train_4936",
+        "train_9191",
+        "train_10302"
+      ],
+      "counts": {
+        "positive": 10,
+        "negative": 0,
+        "neutral": 0,
+        "mixed": 0
+      },
+      "topics": [
+        {
+          "name": "outdoor activities",
+          "count": 7,
+          "evidence": [
+            {
+              "id": "train_1124",
+              "turn": 10,
+              "speaker": "#Person2#",
+              "text": "I like almost all sports, and I enjoy both playing and watching. I especially like tennis and mountain climbing. I was in the climbing club all through school.",
+              "cue": "climbing"
+            },
+            {
+              "id": "train_2786",
+              "turn": 1,
+              "speaker": "#Person1#",
+              "text": "Where should we set a bar picnic? By the lake? It looks so blue and clear, just like the Sky.",
+              "cue": "picnic"
+            },
+            {
+              "id": "train_4843",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "Mostly in the city swimming pool. Sometimes I go to the beach with friends.",
+              "cue": "beach"
+            },
+            {
+              "id": "train_7223",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "That is true. Some people go camping, some people pick fresh fruit, some people go boating and some people go grass skiing.",
+              "cue": "camping"
+            },
+            {
+              "id": "train_8757",
+              "turn": 7,
+              "speaker": "#Person1#",
+              "text": "Mostly in the city's swimming pool. But on occasion, I go to the beach with friends. Well, what do you do at leisure?",
+              "cue": "beach"
+            },
+            {
+              "id": "train_4936",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "I enjoy camping.",
+              "cue": "camping"
+            },
+            {
+              "id": "train_9191",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "I enjoy camping.",
+              "cue": "camping"
+            }
+          ]
+        },
+        {
+          "name": "sports and exercise",
+          "count": 4,
+          "evidence": [
+            {
+              "id": "train_6652",
+              "turn": 2,
+              "speaker": "#Person2#",
+              "text": "In summer I like playing tennis instead of swimming and boating, and my favorite sport in the winter is skating.",
+              "cue": "tennis"
+            },
+            {
+              "id": "train_1124",
+              "turn": 9,
+              "speaker": "#Person1#",
+              "text": "What kinds of sports do you like?",
+              "cue": "sports"
+            },
+            {
+              "id": "train_4843",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "Good, I love swimming and cycling.",
+              "cue": "swimming"
+            },
+            {
+              "id": "train_8757",
+              "turn": 5,
+              "speaker": "#Person1#",
+              "text": "I love swimming and cycling. On Sunday morning I have swimming practice for an hour. In the afternoon, I just ride my bike around the city or along the country roads for almost two hours.",
+              "cue": "swimming"
+            }
+          ]
+        }
+      ],
+      "reasons": {
+        "positive": [
+          {
+            "name": "enjoyment or excitement",
+            "count": 4,
+            "evidence": [
+              {
+                "id": "train_10317",
+                "turn": 2,
+                "speaker": "#Person2#",
+                "text": "Sounds like a good idea. I love to play on the jungle gym.",
+                "cue": "I love"
+              },
+              {
+                "id": "train_7223",
+                "turn": 3,
+                "speaker": "#Person1#",
+                "text": "why not? I love animals and I love nature.",
+                "cue": "I love"
+              },
+              {
+                "id": "train_4936",
+                "turn": 4,
+                "speaker": "#Person2#",
+                "text": "I love the fresh air, the scenery the exercise, and the time to think.",
+                "cue": "I love"
+              },
+              {
+                "id": "train_9191",
+                "turn": 4,
+                "speaker": "#Person2#",
+                "text": "I love the fresh air, the scenery the exercise, and the time to think.",
+                "cue": "I love"
+              }
+            ]
+          },
+          {
+            "name": "enjoyment of sports and exercise",
+            "count": 3,
+            "evidence": [
+              {
+                "id": "train_1124",
+                "turn": 10,
+                "speaker": "#Person2#",
+                "text": "I like almost all sports, and I enjoy both playing and watching. I especially like tennis and mountain climbing. I was in the climbing club all through school.",
+                "cue": "I enjoy"
+              },
+              {
+                "id": "train_4843",
+                "turn": 5,
+                "speaker": "#Person1#",
+                "text": "Good, I love swimming and cycling.",
+                "cue": "I love"
+              },
+              {
+                "id": "train_8757",
+                "turn": 5,
+                "speaker": "#Person1#",
+                "text": "I love swimming and cycling. On Sunday morning I have swimming practice for an hour. In the afternoon, I just ride my bike around the city or along the country roads for almost two hours.",
+                "cue": "I love"
+              }
+            ]
+          }
+        ],
+        "negative": []
+      }
+    }
+  ]
+}

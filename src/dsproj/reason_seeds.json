@@ -1,0 +1,42 @@
+{
+  "positive": {
+    "good value": [[40,6,"bargain"], [94,5,"deal"], [149,3,"deal"], [178,11,"cheap"], [210,11,"prices"], [647,10,"cheap"]],
+    "appealing style or appearance": [[17,1,"beautiful"], [31,7,"beautiful"], [40,2,"great"], [179,10,"nice"], [451,10,"cute"], [528,4,"style"], [529,2,"colour"], [104,4,"beautiful"]],
+    "good fit or comfort": [[342,2,"fit me"], [160,5,"comfortable"], [195,5,"comfortable"], [2245,4,"comfortable"]],
+    "enjoyment of sports or outdoor activities": [[108,4,"hiking"], [224,2,"badminton"], [241,5,"sports"], [1165,4,"I like playing basketball"], [1372,2,"love football"], [1564,3,"swimming"], [2158,4,"sports"]],
+    "enjoyment of music, dance or film": [[14,2,"music"], [64,6,"dance"], [105,2,"music"], [175,7,"movies"], [352,3,"movies"], [426,2,"music"]],
+    "enjoyable experiences": [[37,2,"great time"], [89,1,"enjoyed"], [134,4,"enjoyed"]],
+    "food or taste": [[39,7,"delicious"], [530,1,"delicious"], [597,6,"delicious"], [783,6,"tastier"], [934,2,"tastes"], [1048,11,"food was good"], [1437,14,"food"]],
+    "helpful people or good service": [[7,14,"helpful"], [318,14,"service"], [675,6,"friendly"], [1402,2,"service"], [3649,6,"helpful"]],
+    "product quality": [[195,3,"quality"], [210,16,"quality"], [296,12,"quality"]],
+    "work or career prospects": [[27,3,"promotion"], [127,6,"experience"], [154,2,"opportunity"], [166,5,"job"], [632,2,"enjoyed"], [1614,13,"interesting job"]],
+    "candidate qualifications": [[418,6,"candidate"], [916,8,"qualifications"], [1359,5,"candidate"], [1594,3,"resume"]],
+    "other": [[13,8,"idea"], [2,7,"kind"], [324,9,"Wow"], [93,2,"lovely"], [547,11,"take it"], [766,5,"good"], [1588,8,"good"], [267,11,"impressive"]]
+  },
+  "negative": {
+    "high cost": [[263,8,"expensive"], [411,6,"afford"], [490,6,"expensive"], [521,4,"expensive"], [570,11,"expensive"], [667,4,"expensive"], [1162,3,"costs"], [393,6,"higher"], [972,4,"money"]],
+    "poor fit or size": [[529,4,"small"], [687,2,"fit"], [1711,4,"fit"], [2222,6,"big"], [2409,1,"tight"], [3425,7,"big"]],
+    "discomfort or pain": [[24,9,"hurt"], [1107,2,"pain"], [1197,4,"uncomfortable"], [2186,2,"hurts"], [2245,8,"uncomfortable"], [2257,1,"hurts"], [3084,16,"painful"], [424,3,"headache"]],
+    "feeling ill": [[133,2,"cold"], [203,3,"well"], [437,5,"sick"], [460,2,"cough"], [928,3,"well"]],
+    "poor condition": [[69,2,"broken"], [547,11,"dirty"], [948,4,"dirty"], [2036,1,"dirty"]],
+    "poor service": [[398,8,"service"], [413,7,"service"], [413,8,"service"], [1048,11,"lousy"]],
+    "unsatisfactory food": [[39,8,"taste"], [413,6,"food"], [1546,1,"taste"], [1561,1,"taste"]],
+    "delays": [[167,2,"delay"], [242,4,"late"], [276,18,"late"], [328,3,"late"]],
+    "noise": [[208,6,"loud"], [475,4,"noisy"], [1601,5,"noisy"]],
+    "boredom": [[34,10,"boring"], [198,4,"boring"], [400,2,"boring"]],
+    "work or study pressure": [[222,2,"busy"], [474,2,"pressure"], [1153,7,"stressful"], [533,9,"studying"]],
+    "other": [[58,3,"terrible"], [133,2,"good"], [2470,8,"high enough"], [896,8,"low"], [1946,10,"little"], [392,5,"like"], [179,6,"white"], [37,10,"tired"]]
+  },
+  "context": {
+    "positive": {
+      "good value": [[1874,13,"reasonable"], [2504,10,"pretty good"], [647,10,"amazing"]],
+      "appealing style or appearance": [[40,2,"great"], [31,7,"beautiful"], [31,11,"brilliant"]],
+      "enjoyable experiences": [[37,5,"wonderful"], [37,2,"great time"]],
+      "other": [[711,11,"good"], [104,4,"thoughtful"]]
+    },
+    "negative": {
+      "high cost": [[1785,5,"robbery"], [2470,5,"way too much"], [7295,7,"too much"], [3753,5,"serious"], [667,4,"expensive"]],
+      "other": [[896,8,"too low"], [1946,10,"little"], [3672,10,"right"], [3846,10,"serious"], [3940,3,"too bad"]]
+    }
+  }
+}

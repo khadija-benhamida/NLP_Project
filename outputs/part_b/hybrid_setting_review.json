@@ -1,0 +1,407 @@
+{
+  "origin": "AI qualitative training review, seed 42. + supported, - mismatch, ? ambiguous",
+  "groups": {
+    "accepted": {
+      "counts": {
+        "?": 2,
+        "+": 11,
+        "-": 3
+      },
+      "reviews": [
+        {
+          "id": "train_7836",
+          "setting": "education",
+          "source": "semantic",
+          "candidate": "education",
+          "runner_up": "restaurant",
+          "cosine": 0.6774708032608032,
+          "margin": 0.3451513946056366,
+          "exemplar": "train_8516",
+          "verdict": "?",
+          "note": "Library reservation, academic purpose unspecified"
+        },
+        {
+          "id": "train_1051",
+          "setting": "shopping",
+          "source": "semantic",
+          "candidate": "shopping",
+          "runner_up": "restaurant",
+          "cosine": 0.6330147981643677,
+          "margin": 0.2178930938243866,
+          "exemplar": "train_6216",
+          "verdict": "+",
+          "note": "Choosing a birthday dress in a store"
+        },
+        {
+          "id": "train_287",
+          "setting": "leisure",
+          "source": "semantic",
+          "candidate": "leisure",
+          "runner_up": "restaurant",
+          "cosine": 0.6998404860496521,
+          "margin": 0.23384582996368408,
+          "exemplar": "train_1124",
+          "verdict": "?",
+          "note": "Exercise is only part of a broader diet and activity survey"
+        },
+        {
+          "id": "train_9271",
+          "setting": "restaurant",
+          "source": "semantic",
+          "candidate": "restaurant",
+          "runner_up": "healthcare",
+          "cosine": 0.6819027662277222,
+          "margin": 0.23533174395561218,
+          "exemplar": "train_30",
+          "verdict": "+",
+          "note": "Serving drinks with a meal"
+        },
+        {
+          "id": "train_3323",
+          "setting": "shopping",
+          "source": "semantic",
+          "candidate": "shopping",
+          "runner_up": "restaurant",
+          "cosine": 0.6372247338294983,
+          "margin": 0.2536717355251312,
+          "exemplar": "train_3455",
+          "verdict": "+",
+          "note": "Seller offers shirts to a reluctant buyer"
+        },
+        {
+          "id": "train_2910",
+          "setting": "travel",
+          "source": "semantic",
+          "candidate": "travel",
+          "runner_up": "restaurant",
+          "cosine": 0.7146292924880981,
+          "margin": 0.2795644700527191,
+          "exemplar": "train_6495",
+          "verdict": "+",
+          "note": "Guest requests a room for tonight and accepts the rate"
+        },
+        {
+          "id": "train_2668",
+          "setting": "banking",
+          "source": "semantic",
+          "candidate": "banking",
+          "runner_up": "travel",
+          "cosine": 0.6567412614822388,
+          "margin": 0.27228790521621704,
+          "exemplar": "train_538",
+          "verdict": "+",
+          "note": "Customer asks about loan interest rates"
+        },
+        {
+          "id": "train_1504",
+          "setting": "education",
+          "source": "semantic",
+          "candidate": "education",
+          "runner_up": "healthcare",
+          "cosine": 0.6895843148231506,
+          "margin": 0.16502046585083008,
+          "exemplar": "train_5318",
+          "verdict": "-",
+          "note": "Oversleeping and a lift to work, no educational interaction"
+        },
+        {
+          "id": "train_9171",
+          "setting": "travel",
+          "source": "semantic",
+          "candidate": "travel",
+          "runner_up": "restaurant",
+          "cosine": 0.6048745512962341,
+          "margin": 0.18008464574813843,
+          "exemplar": "train_6495",
+          "verdict": "+",
+          "note": "Hotel room booking"
+        },
+        {
+          "id": "train_968",
+          "setting": "workplace",
+          "source": "semantic",
+          "candidate": "workplace",
+          "runner_up": "education",
+          "cosine": 0.6661216616630554,
+          "margin": 0.16207313537597656,
+          "exemplar": "train_3778",
+          "verdict": "-",
+          "note": "Inquiry about a house sale, office only a meeting location"
+        },
+        {
+          "id": "train_8302",
+          "setting": "shopping",
+          "source": "semantic",
+          "candidate": "shopping",
+          "runner_up": "healthcare",
+          "cosine": 0.778853178024292,
+          "margin": 0.3793116807937622,
+          "exemplar": "train_2335",
+          "verdict": "+",
+          "note": "Returning a defective sweater"
+        },
+        {
+          "id": "train_11379",
+          "setting": "shopping",
+          "source": "semantic",
+          "candidate": "shopping",
+          "runner_up": "restaurant",
+          "cosine": 0.7864844799041748,
+          "margin": 0.4791344106197357,
+          "exemplar": "train_489",
+          "verdict": "+",
+          "note": "Customer chooses perfume"
+        },
+        {
+          "id": "train_6566",
+          "setting": "restaurant",
+          "source": "semantic",
+          "candidate": "restaurant",
+          "runner_up": "shopping",
+          "cosine": 0.6190030574798584,
+          "margin": 0.23235806822776794,
+          "exemplar": "train_9317",
+          "verdict": "-",
+          "note": "Household grocery list, no restaurant service"
+        },
+        {
+          "id": "train_880",
+          "setting": "leisure",
+          "source": "semantic",
+          "candidate": "leisure",
+          "runner_up": "restaurant",
+          "cosine": 0.6717401742935181,
+          "margin": 0.1663087010383606,
+          "exemplar": "train_3088",
+          "verdict": "+",
+          "note": "Weekend hunting invitation"
+        },
+        {
+          "id": "train_7264",
+          "setting": "workplace",
+          "source": "semantic",
+          "candidate": "workplace",
+          "runner_up": "education",
+          "cosine": 0.6280263066291809,
+          "margin": 0.18990802764892578,
+          "exemplar": "train_3778",
+          "verdict": "+",
+          "note": "Interview for a sales position"
+        },
+        {
+          "id": "train_5134",
+          "setting": "travel",
+          "source": "semantic",
+          "candidate": "travel",
+          "runner_up": "leisure",
+          "cosine": 0.635779857635498,
+          "margin": 0.2830849587917328,
+          "exemplar": "train_992",
+          "verdict": "+",
+          "note": "Flight tickets to Canada"
+        }
+      ]
+    },
+    "relaxed_only": {
+      "counts": {
+        "+": 7,
+        "-": 5,
+        "?": 4
+      },
+      "reviews": [
+        {
+          "id": "train_426",
+          "setting": "other",
+          "source": "weak",
+          "candidate": "leisure",
+          "runner_up": "restaurant",
+          "cosine": 0.5869740843772888,
+          "margin": 0.1717345416545868,
+          "exemplar": "train_1124",
+          "verdict": "+",
+          "note": "Evening hobbies"
+        },
+        {
+          "id": "train_402",
+          "setting": "other",
+          "source": "weak",
+          "candidate": "leisure",
+          "runner_up": "education",
+          "cosine": 0.5524329543113708,
+          "margin": 0.16669604182243347,
+          "exemplar": "train_5930",
+          "verdict": "+",
+          "note": "Choir participation"
+        },
+        {
+          "id": "train_1352",
+          "setting": "other",
+          "source": "weak",
+          "candidate": "restaurant",
+          "runner_up": "travel",
+          "cosine": 0.5526256561279297,
+          "margin": 0.1120569109916687,
+          "exemplar": "train_30",
+          "verdict": "+",
+          "note": "Restaurant leftovers and tea request"
+        },
+        {
+          "id": "train_2913",
+          "setting": "other",
+          "source": "weak",
+          "candidate": "education",
+          "runner_up": "healthcare",
+          "cosine": 0.5525738596916199,
+          "margin": 0.20873305201530457,
+          "exemplar": "train_5318",
+          "verdict": "+",
+          "note": "Late arrival to class"
+        },
+        {
+          "id": "train_3050",
+          "setting": "other",
+          "source": "weak",
+          "candidate": "travel",
+          "runner_up": "personal",
+          "cosine": 0.5698779821395874,
+          "margin": 0.13579300045967102,
+          "exemplar": "train_6495",
+          "verdict": "-",
+          "note": "Looking for an apartment, not booking transport"
+        },
+        {
+          "id": "train_6553",
+          "setting": "other",
+          "source": "weak",
+          "candidate": "healthcare",
+          "runner_up": "education",
+          "cosine": 0.5671499371528625,
+          "margin": 0.09151303768157959,
+          "exemplar": "train_460",
+          "verdict": "?",
+          "note": "Medical observation after a fire but also family concern"
+        },
+        {
+          "id": "train_8416",
+          "setting": "other",
+          "source": "weak",
+          "candidate": "restaurant",
+          "runner_up": "healthcare",
+          "cosine": 0.575782060623169,
+          "margin": 0.1897278130054474,
+          "exemplar": "train_30",
+          "verdict": "-",
+          "note": "Grilling for guests, no commercial service"
+        },
+        {
+          "id": "train_392",
+          "setting": "other",
+          "source": "weak",
+          "candidate": "restaurant",
+          "runner_up": "personal",
+          "cosine": 0.5608838200569153,
+          "margin": 0.14809617400169373,
+          "exemplar": "train_9317",
+          "verdict": "-",
+          "note": "Parent and child negotiating dessert"
+        },
+        {
+          "id": "train_7265",
+          "setting": "other",
+          "source": "weak",
+          "candidate": "travel",
+          "runner_up": "personal",
+          "cosine": 0.560643196105957,
+          "margin": 0.14417025446891785,
+          "exemplar": "train_85",
+          "verdict": "?",
+          "note": "Parking near home, no clear travel transaction"
+        },
+        {
+          "id": "train_2674",
+          "setting": "other",
+          "source": "weak",
+          "candidate": "leisure",
+          "runner_up": "restaurant",
+          "cosine": 0.5668966770172119,
+          "margin": 0.11062431335449219,
+          "exemplar": "train_747",
+          "verdict": "?",
+          "note": "Countryside outing competes with a missed study session"
+        },
+        {
+          "id": "train_9915",
+          "setting": "other",
+          "source": "weak",
+          "candidate": "workplace",
+          "runner_up": "education",
+          "cosine": 0.5884109735488892,
+          "margin": 0.08665156364440918,
+          "exemplar": "train_3778",
+          "verdict": "+",
+          "note": "Temporary office assignment"
+        },
+        {
+          "id": "train_9065",
+          "setting": "other",
+          "source": "weak",
+          "candidate": "restaurant",
+          "runner_up": "leisure",
+          "cosine": 0.5997798442840576,
+          "margin": 0.17597928643226624,
+          "exemplar": "train_9317",
+          "verdict": "-",
+          "note": "Cooking at home"
+        },
+        {
+          "id": "train_9747",
+          "setting": "other",
+          "source": "weak",
+          "candidate": "healthcare",
+          "runner_up": "education",
+          "cosine": 0.5510396361351013,
+          "margin": 0.1441851258277893,
+          "exemplar": "train_1557",
+          "verdict": "+",
+          "note": "Dental treatment and insurance"
+        },
+        {
+          "id": "train_7145",
+          "setting": "other",
+          "source": "weak",
+          "candidate": "restaurant",
+          "runner_up": "shopping",
+          "cosine": 0.5868769288063049,
+          "margin": 0.13225549459457397,
+          "exemplar": "train_30",
+          "verdict": "-",
+          "note": "Choosing drinks for a private party"
+        },
+        {
+          "id": "train_5580",
+          "setting": "other",
+          "source": "weak",
+          "candidate": "workplace",
+          "runner_up": "education",
+          "cosine": 0.5771568417549133,
+          "margin": 0.12913987040519714,
+          "exemplar": "train_3778",
+          "verdict": "?",
+          "note": "Social recognition through a professional connection"
+        },
+        {
+          "id": "train_2958",
+          "setting": "other",
+          "source": "weak",
+          "candidate": "education",
+          "runner_up": "restaurant",
+          "cosine": 0.5866959095001221,
+          "margin": 0.10040664672851562,
+          "exemplar": "train_5318",
+          "verdict": "+",
+          "note": "Resolving a class schedule conflict"
+        }
+      ]
+    }
+  }
+}

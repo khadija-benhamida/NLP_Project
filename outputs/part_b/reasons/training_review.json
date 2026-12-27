@@ -1,0 +1,423 @@
+{
+  "review_type": "AI-assisted development review only",
+  "grid": [
+    {
+      "cosine": 0.5,
+      "margin": 0.04,
+      "with_reason": 23,
+      "distinct_citations": 40,
+      "supported": 30,
+      "support_rate": 0.75
+    },
+    {
+      "cosine": 0.5,
+      "margin": 0.08,
+      "with_reason": 23,
+      "distinct_citations": 32,
+      "supported": 24,
+      "support_rate": 0.75
+    },
+    {
+      "cosine": 0.55,
+      "margin": 0.04,
+      "with_reason": 22,
+      "distinct_citations": 34,
+      "supported": 28,
+      "support_rate": 0.8235294117647058
+    },
+    {
+      "cosine": 0.55,
+      "margin": 0.08,
+      "with_reason": 21,
+      "distinct_citations": 27,
+      "supported": 23,
+      "support_rate": 0.8518518518518519
+    },
+    {
+      "cosine": 0.6,
+      "margin": 0.04,
+      "with_reason": 20,
+      "distinct_citations": 27,
+      "supported": 24,
+      "support_rate": 0.8888888888888888
+    },
+    {
+      "cosine": 0.6,
+      "margin": 0.08,
+      "with_reason": 19,
+      "distinct_citations": 23,
+      "supported": 22,
+      "support_rate": 0.9565217391304348
+    },
+    {
+      "cosine": 0.65,
+      "margin": 0.04,
+      "with_reason": 17,
+      "distinct_citations": 19,
+      "supported": 18,
+      "support_rate": 0.9473684210526315
+    },
+    {
+      "cosine": 0.65,
+      "margin": 0.08,
+      "with_reason": 17,
+      "distinct_citations": 19,
+      "supported": 18,
+      "support_rate": 0.9473684210526315
+    },
+    {
+      "cosine": 0.7,
+      "margin": 0.04,
+      "with_reason": 14,
+      "distinct_citations": 14,
+      "supported": 14,
+      "support_rate": 1.0
+    },
+    {
+      "cosine": 0.7,
+      "margin": 0.08,
+      "with_reason": 14,
+      "distinct_citations": 14,
+      "supported": 14,
+      "support_rate": 1.0
+    }
+  ],
+  "review": [
+    {
+      "id": "train_9028",
+      "turn": 1,
+      "aspect": "delays",
+      "text": "I just called the airport. Our flight has been delayed for 3 hours.",
+      "supported": false,
+      "issue": "A factual delay announcement alone conveys no explicit opinion."
+    },
+    {
+      "id": "train_666",
+      "turn": 2,
+      "aspect": "delays",
+      "text": "Yes. And that medicine hasn't helped. Not a good start to our vacation, I'm afraid.",
+      "supported": false,
+      "issue": "Illness spoiled the start of a trip."
+    },
+    {
+      "id": "train_1557",
+      "turn": 6,
+      "aspect": "discomfort or pain",
+      "text": "Yes, it is. It's very urgent. I feel awful. I have a terrible toothache.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_9008",
+      "turn": 7,
+      "aspect": "discomfort or pain",
+      "text": "It always hurts. I hate going.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_7010",
+      "turn": 5,
+      "aspect": "discomfort or pain",
+      "text": "It always hurts. I hate going.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_5609",
+      "turn": 6,
+      "aspect": "discomfort or pain",
+      "text": "Like my ankle, it hurts.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_3395",
+      "turn": 5,
+      "aspect": "discomfort or pain",
+      "text": "You poor thing. There's nothing worse than back trouble. But I don't do much in the garden now because I've hurt my arm. It's really painful.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_8667",
+      "turn": 1,
+      "aspect": "discomfort or pain",
+      "text": "I have a terrible toothache.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_1242",
+      "turn": 2,
+      "aspect": "enjoyment of sports or outdoor activities",
+      "text": "I like summer the most. But at the same time I hate it. I like summer because it's warm. I don't mind the heat and I like the longer days so I can do more activities like swimming, bicycling and many other outdoor activities. I usually take a short vacation during the summer so I always look forward to that. However, the part about summer I hate the most is during the rainy season. When it gets hot along with the rain and the wind, it gets terrible.",
+      "supported": false,
+      "issue": "The preference concerns summer."
+    },
+    {
+      "id": "train_9444",
+      "turn": 7,
+      "aspect": "enjoyment of sports or outdoor activities",
+      "text": "Playing tennis twice a week will be a good start. Count me in.",
+      "supported": false,
+      "issue": "Planned exercise. Enjoyment is not explicit."
+    },
+    {
+      "id": "train_49",
+      "turn": 6,
+      "aspect": "enjoyment of sports or outdoor activities",
+      "text": "Yes. I was a member of the basketball Society. I like playing basketball.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_4936",
+      "turn": 2,
+      "aspect": "enjoyment of sports or outdoor activities",
+      "text": "I enjoy camping.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_9191",
+      "turn": 2,
+      "aspect": "enjoyment of sports or outdoor activities",
+      "text": "I enjoy camping.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_6595",
+      "turn": 4,
+      "aspect": "enjoyment of sports or outdoor activities",
+      "text": "I think something in the countryside would be nice.",
+      "supported": false,
+      "issue": "Destination preference. No activity specified."
+    },
+    {
+      "id": "train_1242",
+      "turn": 2,
+      "aspect": "enjoyable experiences",
+      "text": "I like summer the most. But at the same time I hate it. I like summer because it's warm. I don't mind the heat and I like the longer days so I can do more activities like swimming, bicycling and many other outdoor activities. I usually take a short vacation during the summer so I always look forward to that. However, the part about summer I hate the most is during the rainy season. When it gets hot along with the rain and the wind, it gets terrible.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_6228",
+      "turn": 2,
+      "aspect": "enjoyable experiences",
+      "text": "Well, before I first went there 2 years ago, I thought I'd probably only stay for a year. But after 6 months or so. I really started to enjoy the job, so I'd been there ever since. To be honest, I was lacking in self confidence and when I first arrived I was a bit worried about making mistakes. I was frightened I might put the children in danger because of my inexperience.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_11442",
+      "turn": 7,
+      "aspect": "enjoyment of sports or outdoor activities",
+      "text": "Very rarely. My favourite game is cricket. I used to be quite a good cricket player when I was at school and I've kept it up ever since.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_7223",
+      "turn": 3,
+      "aspect": "enjoyment of sports or outdoor activities",
+      "text": "why not? I love animals and I love nature.",
+      "supported": false,
+      "issue": "Nature and animals alone do not establish an activity."
+    },
+    {
+      "id": "train_4826",
+      "turn": 1,
+      "aspect": "poor condition",
+      "text": "I've just got back from the holiday you arranged for me. But I must tell you the hotel was really awful. It was miles from the sea. The food was awful too. The bedroom was dirty.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_7125",
+      "turn": 4,
+      "aspect": "poor condition",
+      "text": "Granted, it's cheap, but the place is filthy, the beds are uncomfortable, there's no A / C, the breakfast is pretty skimpy. . . and the staff couldn't care less about the guests.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_7801",
+      "turn": 2,
+      "aspect": "discomfort or pain",
+      "text": "I can't sleep or eat. I have a really bad pain in my tooth!",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_5838",
+      "turn": 6,
+      "aspect": "discomfort or pain",
+      "text": "Well, it hurts so much, doctor, especially when I eat.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_5424",
+      "turn": 6,
+      "aspect": "discomfort or pain",
+      "text": "You are fine the way you are. Besides, plastic surgery hurts.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_1336",
+      "turn": 11,
+      "aspect": "discomfort or pain",
+      "text": "Can you give me some medicine? It's very painful.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_2039",
+      "turn": 2,
+      "aspect": "discomfort or pain",
+      "text": "Ah! You're bleeding all over! What happened?",
+      "supported": false,
+      "issue": "Bleeding observed. The injured speaker denies significant pain."
+    },
+    {
+      "id": "train_10317",
+      "turn": 3,
+      "aspect": "enjoyment of sports or outdoor activities",
+      "text": "Me too. I love to play on the swing as well. Swing is my favorite.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_6652",
+      "turn": 2,
+      "aspect": "enjoyment of sports or outdoor activities",
+      "text": "In summer I like playing tennis instead of swimming and boating, and my favorite sport in the winter is skating.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_1124",
+      "turn": 10,
+      "aspect": "enjoyment of sports or outdoor activities",
+      "text": "I like almost all sports, and I enjoy both playing and watching. I especially like tennis and mountain climbing. I was in the climbing club all through school.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_5815",
+      "turn": 2,
+      "aspect": "enjoyment of sports or outdoor activities",
+      "text": "It's hard to say. Perhaps swimming is my favorite. I like swimming because it helps improve my lung capacity. In the scorching summer days, there's nothing like a cool swim. Currently, I go to the pool twice every week.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_4843",
+      "turn": 5,
+      "aspect": "enjoyment of sports or outdoor activities",
+      "text": "Good, I love swimming and cycling.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_10317",
+      "turn": 1,
+      "aspect": "appealing style or appearance",
+      "text": "It's a beautiful day! Let's play on those rides in the park.",
+      "supported": false,
+      "issue": "Weather, not style."
+    },
+    {
+      "id": "train_4783",
+      "turn": 5,
+      "aspect": "appealing style or appearance",
+      "text": "Have you thought about camping? I think you'll really like it. You can rent the equipment you need. It's much cheaper than buying it or staying at a hotel.",
+      "supported": false,
+      "issue": "Predicted enjoyment of camping."
+    },
+    {
+      "id": "train_2786",
+      "turn": 1,
+      "aspect": "appealing style or appearance",
+      "text": "Where should we set a bar picnic? By the lake? It looks so blue and clear, just like the Sky.",
+      "supported": false,
+      "issue": "Blue and clear describe the lake without clear approval."
+    },
+    {
+      "id": "train_3493",
+      "turn": 1,
+      "aspect": "enjoyment of sports or outdoor activities",
+      "text": "I like sports, all kinds of sports.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_12060",
+      "turn": 20,
+      "aspect": "enjoyment of sports or outdoor activities",
+      "text": "Well, and I like hiking because it helps me burn off stress and reduce anxiety that builds up during the week.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_8757",
+      "turn": 5,
+      "aspect": "enjoyment of sports or outdoor activities",
+      "text": "I love swimming and cycling. On Sunday morning I have swimming practice for an hour. In the afternoon, I just ride my bike around the city or along the country roads for almost two hours.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_4843",
+      "turn": 4,
+      "aspect": "enjoyable experiences",
+      "text": "I'm keen on taking short trips to nearby scenic spots with friends.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_7223",
+      "turn": 4,
+      "aspect": "enjoyable experiences",
+      "text": "You can see many cows and horses there. lf you are brave enough, you can try horseback riding. it is fun.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_5897",
+      "turn": 2,
+      "aspect": "enjoyable experiences",
+      "text": "Yes, we had a wonderful time there.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_10317",
+      "turn": 11,
+      "aspect": "enjoyable experiences",
+      "text": "Well, off we go. I am sure we can have a great time.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_4843",
+      "turn": 10,
+      "aspect": "enjoyment of music, dance or film",
+      "text": "I'm fond of dancing.",
+      "supported": true,
+      "issue": null
+    },
+    {
+      "id": "train_8757",
+      "turn": 8,
+      "aspect": "enjoyment of music, dance or film",
+      "text": "I'm fond of dancing.",
+      "supported": true,
+      "issue": null
+    }
+  ]
+}
